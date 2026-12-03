@@ -1,0 +1,417 @@
+[
+ {
+  "id": "dragons-back",
+  "name_zh": "龙脊（石澳）",
+  "name_en": "Dragon's Back",
+  "region": "港岛",
+  "lat": 22.2357,
+  "lng": 114.2437,
+  "peak_m": 284,
+  "difficulty": 2,
+  "difficulty_why": "全程不算长，但前半段几乎无遮阴，最后到大浪湾有约一千级石阶下降，夏天体感偏累。",
+  "distance_km": 8.5,
+  "hours": 4,
+  "ascent_m": null,
+  "route": "土地湾（石澳道）→打烂埕顶山（石澳峰 284m）→龙脊→马塘坳→大浪湾（港岛径第八段，也可原路或由大潭峡方向下山）",
+  "transit": "港铁：高铁西九龙站连通九龙站，坐东涌线到香港站，转港岛线到筲箕湾；再坐新巴9号或小巴到「土地湾」站下车。",
+  "transit_min": 90,
+  "views": [
+   "海",
+   "山脊",
+   "岛屿"
+  ],
+  "heads_up": "前半段树荫少、全程无补给；下山往大浪湾那段石阶湿滑时要小心。",
+  "stories": [
+   {
+    "type": "影视",
+    "title": "石澳村，就是《喜剧之王》的片场",
+    "text": "石澳村那间粉红外墙的‘街坊福利会’，其实是石澳健康院，《喜剧之王》里尹天仇教柳飘飘入戏就在这里，旁边那棵树还在。洪爷那场教戏的石砖位，在石澳后滩。走完龙脊下到石澳，可以顺路对一对。",
+    "sources": [
+     "https://www.hk01.com/article/356983"
+    ],
+    "source_says": "香港01行山文章写：实际取景地是石澳健康院，旁边的树仍在；洪爷场景在石澳后滩的石砖位。",
+    "confidence": "已核"
+   },
+   {
+    "type": "粤语歌",
+    "title": "Beyond《海阔天空》MV 在大头洲拍",
+    "text": "Beyond《海阔天空》的 MV 是在石澳的大头洲拍的，四个人站在海边吹风，浪打在岩石上。那里的石头偏红黄，原因是含铁质。连着石澳后滩和大头洲的‘情人桥’，后来在2018年台风山竹里塌了。",
+    "sources": [
+     "https://www.hk01.com/article/356983"
+    ],
+    "source_says": "文章称MV拍摄地在大头洲；岩石呈红黄色因含铁质；情人桥在山竹中倒塌。",
+    "confidence": "已核"
+   },
+   {
+    "type": "冷知识",
+    "title": "龙脊旁出现过一座‘生基’",
+    "text": "龙脊附近山坡曾冒出一座水泥山坟，碑上生辰写的是‘吉年吉月吉日吉时’。行山客怀疑是‘生基’，也就是活人提前给自己立碑求长寿。2010年已有网站揭发，政府到2016年才发通告限期认领或清拆，风水师倒觉得更像真坟。",
+    "sources": [
+     "https://www.hk01.com/社會新聞/14450/龍脊驚現非法山墳-惹種生基疑雲-政府拖足6年才執法"
+    ],
+    "source_says": "香港01报道：龙脊附近有水泥山坟，碑上写吉年吉月吉日吉时，行山客疑为生基；2016年3月政府才发通告。",
+    "confidence": "已核"
+   },
+   {
+    "type": "都市传说",
+    "title": "石澳泳滩夜里有穿制服的鬼影",
+    "text": "传说石澳泳滩夜里有个穿制服的鬼影徘徊。有夜泳的人说听到浮台底下传来哭叫声；也有人说看见警察在沙滩上巡逻，报警后警方却说当时那里没有同事执勤。只是网络传闻，没找到更硬的出处。",
+    "sources": [
+     "https://www.spacious.hk/en/blog/?p=424"
+    ],
+    "source_says": "一篇生活博客称传言石澳泳滩夜间有穿制服的鬼，夜泳者听到浮台下哭声，警方称当时没人巡逻。（该页打不开，仅见于搜索摘要）",
+    "confidence": "待核"
+   }
+  ],
+  "not_found": [
+   "陈奕迅",
+   "龙脊本身的专属都市传说"
+  ],
+  "data_sources": [
+   "https://www.hiking.gov.hk/trail/info/id/UWgvZytZSlRrcnBJSU5DWVZUa2pyUT09",
+   "https://en.wikipedia.org/wiki/Dragon%27s_Back",
+   "https://en.wikipedia.org/wiki/Shek_O_Peak",
+   "https://www.hk01.com/article/356983"
+  ],
+  "data_notes": "距离8.5km/约4小时取自维基与香港01（后者含休息4.5h）；渔护署页面只列土地湾→大潭峡段4.8km/2.5h，不是同一条线。累计爬升各来源口径不一，未采用。交通时间为按路线推算的估计。"
+ },
+ {
+  "id": "peak-lugard-high-west",
+  "name_zh": "太平山·卢吉道环山 + 西高山",
+  "name_en": "Lugard Road & High West (Sai Ko Shan)",
+  "region": "港岛",
+  "lat": 22.2725,
+  "lng": 114.1363,
+  "peak_m": 494,
+  "difficulty": 1,
+  "difficulty_why": "卢吉道是平路，西高山最后约500米石级爬升约110米，新手穿运动鞋可走。",
+  "distance_km": 4.4,
+  "hours": 2,
+  "ascent_m": null,
+  "route": "山顶广场→卢吉道（观景台）→与夏力道交界凉亭→石阶登西高山（494m）→原路或经夏力道回山顶",
+  "transit": "港铁：高铁西九龙站→九龙站→东涌线到香港站，步行到中环交易广场巴士总站，坐新巴15号到山顶广场（或坐山顶缆车）。",
+  "transit_min": 60,
+  "views": [
+   "城市天际线",
+   "夜景",
+   "日落"
+  ],
+  "heads_up": "观景台无挡风位置；夏力道公厕是上山前最后一个洗手间；环山可走全程，夜间夏力道有街灯。",
+  "stories": [
+   {
+    "type": "都市传说",
+    "title": "卢吉道32号‘龙屋’，传说是香港最凶的屋之一",
+    "text": "卢吉道32号的 Dragon Lodge 被传是香港最凶的屋之一。据说第一个业主破产，后来的屋主死在里面，日占时期还有几位修女在院子里被斩首。翻新的工人则说听过看不见的小孩在哭。这些都是传闻，文章也没给出处。",
+    "sources": [
+     "https://www.thebeijinger.com/node/1420372"
+    ],
+    "source_says": "The Beijinger 称该屋‘据说’业主破产、屋主死亡、日占时有修女被斩首，翻新工人相信闹鬼；全程使用 reputed、apparently 等措辞，无出处。",
+    "confidence": "已核"
+   },
+   {
+    "type": "冷知识",
+    "title": "西高山路上有块1903年的‘维多利亚城’界石",
+    "text": "从港大站上西高山，会经过克顿道一块刻着 ‘CITY BOUNDARY 1903’ 的界石。它是1903年立的六块‘维多利亚城’界石之一，意思是那时候香港岛的‘城’，大概就划到这一带为止。",
+    "sources": [
+     "https://www.hk01.com/article/433077"
+    ],
+    "source_says": "香港01写：克顿道上有一块‘维多利亚城’界石，属1903年设立的六块之一，刻有CITY BOUNDARY 1903。",
+    "confidence": "已核"
+   }
+  ],
+  "not_found": [
+   "陈奕迅",
+   "粤语歌",
+   "影视取景（搜到的只有未点名的论坛帖，不采用）"
+  ],
+  "data_sources": [
+   "https://en.wikipedia.org/wiki/High_West",
+   "https://en.wikipedia.org/wiki/Lugard_Road",
+   "https://www.hk01.com/article/433077",
+   "https://hk.trip.com/blog/hiking-with-beautiful-view"
+  ],
+  "data_notes": "距离时间各来源不一：香港01西高山线5.5km/2h，Trip.com约4km/2h，Hikipedia环线4.4km/2h；取4.4/2。卢吉道全长2.46km（维基）。山顶本身552m，这里peak_m取路线最高点西高山494m。"
+ },
+ {
+  "id": "the-twins-violet-hill",
+  "name_zh": "孖岗山（紫罗兰山径 / 卫奕信径第一段）",
+  "name_en": "The Twins (Pun Kong Shan) / Wilson Trail Section 1",
+  "region": "港岛",
+  "lat": 22.2307,
+  "lng": 114.2053,
+  "peak_m": 386,
+  "difficulty": 3,
+  "difficulty_why": "全程近六成是上坡，开段就是1369级又窄又陡的石阶，没有补给点，腿力要求高。",
+  "distance_km": 4.8,
+  "hours": 4,
+  "ascent_m": null,
+  "route": "赤柱峡道（卫奕信径起点）→孖岗山南峰（386m）、北峰→紫罗兰山（433m）→阳明山庄（黄泥涌水塘）",
+  "transit": "巴士：高铁西九龙站→港铁到香港/中环，在中环交易广场坐城巴6或260号到「赤柱峡道」站，约1小时；或6A（仅平日繁忙时段）。",
+  "transit_min": 75,
+  "views": [
+   "水库",
+   "山脊",
+   "海"
+  ],
+  "heads_up": "全程没有补给，天热要带2L以上水；第一出口紫岗桥可提前撤退；阳明山庄与黄泥涌水塘公园有厕所。",
+  "stories": [
+   {
+    "type": "冷知识",
+    "title": "那条天梯一共1369级，上去20分钟，下来要将近一小时",
+    "text": "孖岗山这段石阶，有人数过共1369级，每级窄到只放得下半只脚掌。作者说上去大约20分钟，下来却要接近一小时。所以别用爬山的心情估时间，下山才是考验膝盖的部分。",
+    "sources": [
+     "https://www.hk01.com/即時體育/362077/衛奕信徑行山路線-登孖崗紫羅蘭三上三落-行天梯放眼大潭水塘"
+    ],
+    "source_says": "香港01写：石阶1369级，每级仅容脚掌前部，上山约20分钟、下山约1小时。",
+    "confidence": "已核"
+   },
+   {
+    "type": "冷知识",
+    "title": "石碑上写着‘鸿燊段’，据说是何鸿燊出的钱",
+    "text": "卫奕信径这一段的起点和终点石碑上，刻的是‘鸿燊段’三个字。游记引网上说法，称这段由何鸿燊旗下的基金出资兴建。一个澳门赌王的名字，就这样挂在港岛行山客的脚下。",
+    "sources": [
+     "https://www.hk01.com/即時體育/362077/衛奕信徑行山路線-登孖崗紫羅蘭三上三落-行天梯放眼大潭水塘"
+    ],
+    "source_says": "香港01写：起终点石碑标‘鸿燊段’，网上资料称由何鸿燊相关基金兴建。",
+    "confidence": "已核"
+   }
+  ],
+  "not_found": [
+   "陈奕迅",
+   "粤语歌",
+   "影视",
+   "都市传说",
+   "孖崗山名字由来（搜了没有可靠解释）"
+  ],
+  "data_sources": [
+   "https://en.wikipedia.org/wiki/The_Twins,_Hong_Kong",
+   "https://en.wikipedia.org/wiki/Wilson_Trail",
+   "https://www.hk01.com/即時體育/362077/衛奕信徑行山路線-登孖崗紫羅蘭三上三落-行天梯放眼大潭水塘",
+   "https://www.hk01.com/即時體育/685055/衛奕信徑行山-紫羅蘭山孖崗山連走-挑戰天梯盡覽赤柱半島靚景"
+  ],
+  "data_notes": "卫奕信径第一段官方4.8km约2小时，香港01实走4.5-5小时含休息，取4小时折中。坐标为维基南峰坐标。"
+ },
+ {
+  "id": "jardines-lookout-siu-ma-shan",
+  "name_zh": "渣甸山—小马山",
+  "name_en": "Jardine's Lookout – Siu Ma Shan (Wilson Trail Section 2)",
+  "region": "港岛",
+  "lat": 22.2683,
+  "lng": 114.1924,
+  "peak_m": 433,
+  "difficulty": 2,
+  "difficulty_why": "两座四百多米的山连着上，段落多、石级多，但路径清晰；比孖岗山一段轻。",
+  "distance_km": 6.6,
+  "hours": 2.5,
+  "ascent_m": null,
+  "route": "黄泥涌峡→渣甸山（433m）→小马山（424m）→鲗鱼涌（卫奕信径第二段）",
+  "transit": "巴士：高铁西九龙站→港铁到湾仔A3出口，步行到厦门街坐6号巴士，在「黄泥涌水塘」站下车，沿卫奕信径上山。",
+  "transit_min": 70,
+  "views": [
+   "城市天际线",
+   "海",
+   "山脊"
+  ],
+  "heads_up": "小马山附近有警察靶场，上山前留意警示牌；全程树荫时有时无，夏天要多带水。",
+  "stories": [
+   {
+    "type": "冷知识",
+    "title": "渣甸山是怡和用来‘抢跑’的瞭望台",
+    "text": "渣甸山的名字来自怡和创办人渣甸。据说公司当年在山上设哨，盯着从印度和伦敦回来的快船，一看到就派小艇把邮件抢先送回办公室。传闻1866年他们因此比别人早约一小时听到一家英国银行倒闭，抢先把存款提走。",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Jardine%27s_Lookout"
+    ],
+    "source_says": "维基写：山上的瞭望哨替怡和盯快船；公司据称1866年用这套预警系统，比别人早约一小时得知Overend, Gurney倒闭并先撤出存款。",
+    "confidence": "已核"
+   }
+  ],
+  "not_found": [
+   "陈奕迅",
+   "粤语歌",
+   "影视",
+   "都市传说",
+   "小马山（搜了没有故事）"
+  ],
+  "data_sources": [
+   "https://en.wikipedia.org/wiki/Wilson_Trail",
+   "https://en.wikipedia.org/wiki/Jardine%27s_Lookout",
+   "https://en.wikipedia.org/wiki/Siu_Ma_Shan",
+   "https://www.hk01.com/即時體育/685055/衛奕信徑行山-紫羅蘭山孖崗山連走-挑戰天梯盡覽赤柱半島靚景"
+  ],
+  "data_notes": "距离时间取维基卫奕信径第二段（黄泥涌峡→鲗鱼涌，6.6km/2.5h）；有活动记录写该段11.7km（终点到油塘），切分方式不同，别混用。坐标为渣甸山维基坐标；小马山424m，22.2722,114.2066。"
+ },
+ {
+  "id": "hung-heung-lo-fung",
+  "name_zh": "红香炉峰（宝马山）",
+  "name_en": "Hung Heung Lo Fung (Braemar Hill)",
+  "region": "港岛",
+  "lat": 22.2822,
+  "lng": 114.1968,
+  "peak_m": 228,
+  "difficulty": 1,
+  "difficulty_why": "从宝马山起步十几分钟就到顶，是港岛拍维港日落和夜景最省力的一座。",
+  "distance_km": null,
+  "hours": 0.5,
+  "ascent_m": null,
+  "route": "宝马山公共运输交汇处→圣贞德中学旁小径拾级而上→红香炉峰山顶",
+  "transit": "港铁：高铁西九龙站→九龙站→香港站转港岛线到天后站，换小巴到宝马山，在圣贞德中学旁下车。",
+  "transit_min": 60,
+  "views": [
+   "城市天际线",
+   "夜景",
+   "日落"
+  ],
+  "heads_up": "山顶很小，日落前就会被摄影的人占满；山径无路灯，夜里下山必须带头灯。",
+  "stories": [
+   {
+    "type": "冷知识",
+    "title": "这座山的名字，曾经是整个香港岛的名字",
+    "text": "红香炉峰的名字来自铜锣湾东边山脚天后庙里的一个红香炉，清代附近还设了‘红香炉营汛’。《香港地理》说，‘红香炉’曾是整个香港岛的官方称呼。所以这座小山，用的是香港岛的旧名。",
+    "sources": [
+     "https://fitz.hk/?p=46869"
+    ],
+    "source_says": "fitz.hk引《香港地理》：名称来自天后庙内红香炉，清代设红香炉营汛，当时红香炉也是整个香港岛的官方名称。",
+    "confidence": "已核"
+   }
+  ],
+  "not_found": [
+   "陈奕迅",
+   "粤语歌",
+   "影视",
+   "都市传说"
+  ],
+  "data_sources": [
+   "https://en.wikipedia.org/wiki/Hung_Heung_Lo_Fung",
+   "https://peakvisor.com/peak/hung-heung-lo-fung.html",
+   "https://www.dcfever.com/column/read.php?id=5955",
+   "https://fitz.hk/sports/hiking/慢活主義-紅香爐峰-十幾分鐘登頂-無敵港九維港景"
+  ],
+  "data_notes": "坐标取PeakVisor 22.282157,114.196776，与维基infobox一致（维基页首另一组坐标疑为抄错，未用）。距离、爬升没查到可靠数字，用时取「十几分钟登顶」的文章标题，往返约半小时为估计。"
+ },
+ {
+  "id": "mount-davis",
+  "name_zh": "摩星岭",
+  "name_en": "Mount Davis",
+  "region": "港岛",
+  "lat": 22.277,
+  "lng": 114.1248,
+  "peak_m": 269,
+  "difficulty": 1,
+  "difficulty_why": "沿着铺好的山路上去，约2小时来回，坡度缓，新手可走。",
+  "distance_km": null,
+  "hours": 2,
+  "ascent_m": 223,
+  "route": "坚尼地城→摩星岭道/Mount Davis Path→炮台遗迹→山顶（日落亭）→原路或经山腰下山",
+  "transit": "港铁：高铁西九龙站→九龙站→东涌线到香港站→转港岛线到坚尼地城站（步行约15-20分钟到摩星岭道）；或巴士5B、43M、47P、971到Mount Davis Path站。",
+  "transit_min": 65,
+  "views": [
+   "海",
+   "日落",
+   "岛屿"
+  ],
+  "heads_up": "山上有大量荒废军事遗迹，部分地方杂草丛生；日落后路灯少，下山要带电筒。",
+  "stories": [
+   {
+    "type": "冷知识",
+    "title": "被拆的公民村地底，可能埋着鼠疫坟场",
+    "text": "摩星岭山上的公民村在2002年拆掉后荒废，2017年有保育人士在遗址发现刻着编号的碑石，怀疑是1894年鼠疫后的坟场遗物。官方顾问却说证明不了，碑石形状年份各异，也可能是拆迁后被拿去当建材。",
+    "sources": [
+     "https://www.hk01.com/18區新聞/799358/中西區新公屋地盤現百年鼠疫墳場遺址-區議員倡妥善保育"
+    ],
+    "source_says": "香港01写：保育团体在前公民村遗址发现编号碑石，疑为鼠疫坟场；顾问公司称无法确立两者直接关系，碑石可能是拆迁后用作建材。",
+    "confidence": "已核"
+   },
+   {
+    "type": "冷知识",
+    "title": "山脚铁丝网后的‘摩星岭集中营’",
+    "text": "摩星岭山脚铁丝网后有栋混凝土建筑，有人叫它‘摩星岭集中营’。据一篇导览说，五十年代是皇家工兵的饭堂，后来关过台湾间谍，1967年暴动时也关过人。一位前被关者说自己单独囚禁半年，牢房才1.8乘1.2米。",
+    "sources": [
+     "https://gwulo.com/node/890"
+    ],
+    "source_says": "Gwulo导览写：该建筑据称是皇家工兵饭堂，后用于关押台湾间谍及1967年被拘者，一名前囚犯称单独囚禁六个月，牢房约1.8m×1.2m。",
+    "confidence": "已核"
+   },
+   {
+    "type": "冷知识",
+    "title": "公民村遗址旁的跌打馆，破归破，天天排队",
+    "text": "公民村拆了以后，还留着一间老跌打馆，外表简陋，但多数日子门口都有人排队。作者说它是山脚那片寮屋区仅存的建筑，以前还开过补鞋档和茶楼。",
+    "sources": [
+     "https://gwulo.com/node/890"
+    ],
+    "source_says": "Gwulo导览写：摩星岭寮屋区最后残存的建筑里有一间跌打馆，外观简陋但多数日子有病人排队，该建筑原为鞋匠和茶楼。",
+    "confidence": "已核"
+   }
+  ],
+  "not_found": [
+   "陈奕迅",
+   "粤语歌",
+   "影视取景",
+   "都市传说（搜了没有关于摩星岭的有出处的鬼故事）"
+  ],
+  "data_sources": [
+   "https://en.wikipedia.org/wiki/Mount_Davis,_Hong_Kong",
+   "https://zh.wikipedia.org/wiki/摩星嶺",
+   "https://www.localiiz.com/post/living-hiking-mount-davis-path",
+   "https://gwulo.com/node/890"
+  ],
+  "data_notes": "海拔：英文维基269m，中文维基260m，取269。累计爬升223m、约2小时来自搜索摘要中的一篇行山文（未打开核实），标待核。距离没查到。坐标取中文维基。"
+ },
+ {
+  "id": "cape-daguilar",
+  "name_zh": "鹤咀",
+  "name_en": "Cape D'Aguilar (Hok Tsui)",
+  "region": "港岛",
+  "lat": 22.2092,
+  "lng": 114.2592,
+  "peak_m": 325,
+  "difficulty": 2,
+  "difficulty_why": "不陡但路程长、夏天暴晒，若加上鹤咀山和海岸保护区要走半天。",
+  "distance_km": 10,
+  "hours": 5,
+  "ascent_m": null,
+  "route": "筲箕湾坐9号巴士到鹤咀道→鹤咀山（约325m）→电台车道→鹤咀灯塔→海岸保护区（雷音洞、蟹洞、鲸鱼骨）→鹤咀村→原路返",
+  "transit": "港铁：高铁西九龙站→九龙站→东涌线到香港站→转港岛线到筲箕湾；再坐9号巴士到「鹤咀」站（部分往石澳班次以鹤咀为终点）。",
+  "transit_min": 100,
+  "views": [
+   "海",
+   "岛屿",
+   "奇石"
+  ],
+  "heads_up": "夏天无遮挡易中暑；蟹洞一带岩坡碎石多，下去要留意；回程要在车路回旋处搭车，先查好班次。",
+  "stories": [
+   {
+    "type": "冷知识",
+    "title": "那副鲸鱼骨，是1955年误入维港的小鲸鱼",
+    "text": "鹤咀海洋研究所门口那副鲸鱼骨，据港大海洋所说，是1955年误闯维港的小长须鲸，不到两个月大，大概跟妈妈走散、快饿死了。它花近四天才漂到上环，最后被人道处理，骨头后来立到了鹤咀。",
+    "sources": [
+     "https://www.swims.hku.hk/post/the-story-of-hong-kong-s-whale-on-world-whale-day"
+    ],
+    "source_says": "SWIMS官方文章：一头幼年长须鲸1955年4月死于维港，近四天才到上环明华码头，被人道处理，港大师生解剖，1990年骨架安置于鹤咀至今。",
+    "confidence": "已核"
+   },
+   {
+    "type": "冷知识",
+    "title": "‘鹤咀’的‘咀’，有人说写错了",
+    "text": "鹤咀英文叫 Cape D'Aguilar，也译德忌笠角。有篇行山文章认为，‘嘴’是名词、‘咀’是动词，伸出海的地形应写成‘鹤嘴’，所以通行的‘鹤咀’是个沿用下来的错字。这只是这位作者的看法。",
+    "sources": [
+     "https://www.hk01.com/即時體育/347766/港島行山路線-鶴嘴-搭巴士去行鶴咀-訪蟹洞-雷音洞-博加拉炮台"
+    ],
+    "source_says": "香港01文章认为‘嘴’为名词、‘咀’为动词，地名本应写鹤嘴，‘鹤咀’写法有误。",
+    "confidence": "已核"
+   }
+  ],
+  "not_found": [
+   "陈奕迅",
+   "粤语歌",
+   "影视取景",
+   "都市传说（只在集邮网站看到无出处的‘幽灵水手守灯塔’一句，不采用）"
+  ],
+  "data_sources": [
+   "https://en.wikipedia.org/wiki/Cape_D%27Aguilar",
+   "https://en.wikipedia.org/wiki/Cape_D%27Aguilar_Lighthouse",
+   "https://www.hk01.com/即時體育/624708/港島行山路線-落巴士即上攀鶴咀山-午後閒遊燈塔古蹟兼探洞",
+   "https://www.hk01.com/即時體育/347766/港島行山路線-鶴嘴-搭巴士去行鶴咀-訪蟹洞-雷音洞-博加拉炮台"
+  ],
+  "data_notes": "距离约10km/5小时+来自香港01的鹤咀山+海岸保护区全程；只走灯塔与洞穴的话约2-3小时（未量化）。鹤咀山约325m为该文章写的标高柱数据，未找到官方数值。坐标为鹤咀灯塔（维基）。"
+ }
+]

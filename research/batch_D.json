@@ -1,0 +1,498 @@
+[
+  {
+    "id": "lantau-peak",
+    "name_zh": "凤凰山",
+    "name_en": "Lantau Peak",
+    "region": "大屿山离岛",
+    "lat": 22.2493,
+    "lng": 113.9199,
+    "peak_m": 934,
+    "difficulty": 3,
+    "difficulty_why": "从约340米的伯公坳一路爬到934米，石阶又高又窄，几乎全程无遮挡，绿色和平的介绍给了5星里的4星。",
+    "distance_km": 5.7,
+    "hours": 5,
+    "ascent_m": 600,
+    "route": "伯公坳→南天门→凤凰山顶→斩柴坳→心经简林→昂坪市集",
+    "transit": "西九龙站步行转港铁东涌线（九龙站）到东涌站，再乘屿巴3M（往梅窩）、11（往大澳）或23（往昂坪）在伯公坳下车，下车前要跟司机说一声。",
+    "transit_min": 70,
+    "views": [
+      "山脊",
+      "水塘",
+      "海"
+    ],
+    "heads_up": "几乎全程没有树荫，也没有补给，石阶又高又窄；游记反复提醒别独行、别夜行，山顶风大且冷。",
+    "ascent_note": "ascent_m 是用起点约340米和山顶934米相减估算的，不是官方数字。",
+    "stories": [
+      {
+        "type": "冷知识",
+        "title": "「鳳凰」台风，其实是这座山",
+        "text": "每次天文台说「鳳凰」要来，很多人以为是神话里那只鸟。其实这个台风名是香港提供的，来源就是大屿山这座凤凰山。名字是山的，风是借来用的。",
+        "sources": [
+          "https://zh.wikipedia.org/wiki/鳳凰山_(香港)"
+        ],
+        "source_says": "中文维基的凤凰山条目写明，香港的台风名「鳳凰」来源于凤凰山，并引用香港天文台为出处。",
+        "confidence": "已核"
+      },
+      {
+        "type": "冷知识",
+        "title": "Lantau 这个英文名，是外国人听错「爛頭」",
+        "text": "凤凰山还有个土名叫「爛頭山」。据说早年英国人听当地人这么叫，音译成了 Lantau，山叫 Lantau Peak，整个大屿山的英文名也跟着这么来。「爛頭」的原意不太好听，但这座岛的英文名就这样留下来了。",
+        "sources": [
+          "https://zh.wikipedia.org/wiki/鳳凰山_(香港)"
+        ],
+        "source_says": "维基写凤凰山别称爛頭山，并成为英文名 Lantau Peak 的来源，大屿山的英文名也可追溯到这座山。",
+        "confidence": "已核"
+      },
+      {
+        "type": "冷知识",
+        "title": "远看像张开嘴的乌鸦，所以叫「鴉雀口山」",
+        "text": "从远处看，凤凰山的轮廓像一只张着嘴的乌鸦，所以它还有个别名叫「鴉雀口山」。下次从东涌那边回头看，可以对着山顶找找那张嘴。至于这个形状你看不看得出来，因人而异。",
+        "sources": [
+          "https://zh.wikipedia.org/wiki/鳳凰山_(香港)"
+        ],
+        "source_says": "维基写凤凰山的轮廓从远处看像乌鸦张开嘴，因此别称鴉雀口山。",
+        "confidence": "已核"
+      }
+    ],
+    "not_found": [
+      "陈奕迅",
+      "粤语歌",
+      "影视",
+      "都市传说"
+    ],
+    "not_found_note": "搜了凤凰山 歌词/MV 取景、凤凰山 鬼故事/灵异/电影取景，香港凤凰山没找到任何出处；搜到的靈異文章都是台湾高雄凤凰山或其他地方，已排除。",
+    "data_sources": [
+      "https://fitz.hk/?p=57089",
+      "https://zh.wikipedia.org/wiki/鳳凰山_(香港)",
+      "https://www.afcd.gov.hk/tc_chi/country/cou_vis/cou_vis_cou/cou_vis_cou_ls/cou_vis_cou_ls.html",
+      "https://www.hiking.gov.hk/promote/info/id/NHJCWmlmZFNNcWRVVWVTYVBJZVh1UT09"
+    ],
+    "transit_note": "交通线路和耗时多为我按公开线路估算，除正文明写的来源（hk01 等）外未逐条核实，出发前请查最新班次。"
+  },
+  {
+    "id": "sunset-peak",
+    "name_zh": "大东山（烂头营）",
+    "name_en": "Sunset Peak (Lan Tau Ying)",
+    "region": "大屿山离岛",
+    "lat": 22.2572,
+    "lng": 113.9527,
+    "peak_m": 869,
+    "difficulty": 2,
+    "difficulty_why": "伯公坳到烂头营约2.2公里就要爬约480米，石阶不少，但在几条上大东山的路线里算最好走的一条。",
+    "distance_km": 6,
+    "hours": 4,
+    "ascent_m": 529,
+    "route": "伯公坳→凤凰径第2段→烂头营石屋→大东山顶→原路回伯公坳",
+    "transit": "西九龙站步行转港铁东涌线到东涌站（B出口），乘屿巴3M往梅窩约20分钟在伯公坳下车；回程在对面乘11、3M或23回东涌。",
+    "transit_min": 70,
+    "views": [
+      "山脊",
+      "日落",
+      "海"
+    ],
+    "heads_up": "山上没有补给，至少带两公升水；秋冬日落约下午5点多，没夜山经验的话下午3点左右就该离开，芒草季周末公交回程要排队。",
+    "stories": [
+      {
+        "type": "粤语歌",
+        "title": "为什么网上叫它「陈奕迅山」",
+        "text": "大东山被叫做「陈奕迅山」，是因为陈奕迅2010年一张专辑《Taste the Atmosphere》的封面，据报道拍的是这里的芒草。十几年后，内地游客拿着小红书上的封面图来原地复刻，芒草季人多得很。",
+        "sources": [
+          "https://www.dcfever.com/column/read.php?id=5974",
+          "https://www.thestandard.com.hk/news/article/316965/Xiaohongshu-trend-sparks-tourist-influx-at-Sunset-Peak-coinciding-with-trail-running-race"
+        ],
+        "source_says": "DCFever 作者写对大东山的第一印象来自2010年初陈奕迅的一张专辑封面；The Standard 写小红书热潮让人来复刻陈奕迅专辑《Taste of the Atmosphere》封面上的芒草景。",
+        "confidence": "已核"
+      },
+      {
+        "type": "粤语歌",
+        "title": "封面是凌晨三点上山赶出来的",
+        "text": "据说封面是摄影师夏永康带着团队凌晨3点出发，爬了两个半小时才赶到爛頭營，就为了等日出时的山雾。大东山整面山坡朝东，早上光线最好看，起雾的机会也大。这条出处只在搜索摘要里看到，没打开核实。",
+        "sources": [
+          "https://www.cool3c.com/article/79460"
+        ],
+        "source_says": "搜索摘要显示 cool3c 文章称EP《Taste the Atmosphere》封面在爛頭營拍摄，团队凌晨3时出发爬山约2.5小时赶日出雾气，摄影师为夏永康。该页面打开返回403，未能核实原文。",
+        "confidence": "待核"
+      },
+      {
+        "type": "冷知识",
+        "title": "Sunset Peak 的名字是「相传」来的",
+        "text": "英文名叫日落山，说法是欧洲人占了香港以后，在港岛西边（山顶、西高山一带）看到的日落，正好落在大东山那一带。这是维基写的「相传」，不是板上钉钉的考证；中文原名是大崠山，崠和峒都是指山脊参差不齐。",
+        "sources": [
+          "https://zh.wikipedia.org/wiki/大東山"
+        ],
+        "source_says": "维基用「相传」写欧洲人占据香港后，可从港岛西部望见大东山一带的日落，因此英文名叫 Sunset Peak；并写大东山原称大崠山或大峒山，崠、峒指山脊不齐整。",
+        "confidence": "已核"
+      },
+      {
+        "type": "冷知识",
+        "title": "烂头营的石屋墙上，有树蛙的泡泡窝",
+        "text": "爛頭營那二十多间百年石屋里，有记者去的时候在墙上、地上、树上看到一团团泡沫，是斑腿泛树蛙的卵泡，还撞见一对正在交配，完全不理会围观的人。另外，一块被凿平的大石头顶上有个像「魔法阵」的刻痕，向导猜可能是日晷或指方向用的。",
+        "sources": [
+          "https://www.hk01.com/article/60233542"
+        ],
+        "source_says": "01山记写爛頭營石屋墙壁、地面和树上有斑腿泛树蛙的卵泡，并看到一对在交配；大石头平面上有「魔法阵」般的石刻，向导推测可能是方向标记或日晷。",
+        "confidence": "已核"
+      }
+    ],
+    "not_found": [
+      "都市传说"
+    ],
+    "not_found_note": "搜了爛頭營/大東山 鬼故事、靈異、傳說，没找到香港这座山的任何出处（返回的都是台湾或外国的鬼故事）。",
+    "data_sources": [
+      "https://www.hk01.com/article/395252",
+      "https://fitz.hk/?p=1803",
+      "https://zh.wikipedia.org/wiki/大東山",
+      "https://www.hiking.gov.hk/promote/info/id/NHJCWmlmZFNNcWRVVWVTYVBJZVh1UT09"
+    ],
+    "transit_note": "交通线路和耗时多为我按公开线路估算，除正文明写的来源（hk01 等）外未逐条核实，出发前请查最新班次。"
+  },
+  {
+    "id": "kau-nga-ling",
+    "name_zh": "狗牙岭",
+    "name_en": "Kau Nga Ling (Dog's Teeth Ridge)",
+    "region": "大屿山离岛",
+    "lat": 22.2422,
+    "lng": 113.9174,
+    "peak_m": 539,
+    "difficulty": 3,
+    "difficulty_why": "不是正式行山径，山脊起伏很大，要手脚并用爬岩缝，「一线生机」一段多年出过严重事故。",
+    "distance_km": null,
+    "hours": 6,
+    "ascent_m": null,
+    "route": "石壁警岗→西狗牙（经西狗牙坑）→一线生机→阎王壁→斩柴坳→心经简林→昂坪",
+    "transit": "西九龙站步行转港铁东涌线到东涌站，再乘屿巴11（往大澳）到石壁一带下车走到石壁警岗；线路和下车站名没有核实，出发前需自行确认。",
+    "transit_min": 80,
+    "views": [
+      "山脊",
+      "海",
+      "岛屿"
+    ],
+    "heads_up": "不适合新手，也别独自去；全程没有补给、没有快速撤离点，要结伴并带够水和干粮。",
+    "distance_note": "找到的资料只写了用时约6小时，没有可靠的距离和爬升数字。",
+    "stories": [
+      {
+        "type": "冷知识",
+        "title": "名字就是「狗牙」，而且是三排牙",
+        "text": "狗牙岭因为山脊高低不齐、又窄又尖，像狗的牙齿而得名。它分西、中、东三条山脊，主峰539米在中狗牙。把三条山脊一口气走完叫「三牙全走」，是香港山友心里「四大考牌路线」之一。",
+        "sources": [
+          "https://zh.wikipedia.org/wiki/狗牙嶺",
+          "https://www.dcfever.com/column/read.php?id=5616"
+        ],
+        "source_says": "维基写狗牙岭因形状似狗牙而得名，三条山脊的最高点在中狗牙539米；DCFever 作者写走完三条山脊叫「三牙全走」，属四大考牌路线之一。",
+        "confidence": "已核"
+      },
+      {
+        "type": "冷知识",
+        "title": "「一线生机」：窄到只容一个人",
+        "text": "西狗牙和中狗牙交接的那一段，窄得只能容一个人通过，山友给它起了个名字叫「一线生机」。名字听着像玩笑，但它也是这座山最险的地方，2017年11月有山友在这里失足坠崖身亡。",
+        "sources": [
+          "https://zh.wikipedia.org/wiki/狗牙嶺",
+          "https://www.hk01.com/%E8%B7%91%E6%AD%A5/467959/%E7%8B%97%E7%89%99%E5%B6%BA-%E8%A1%8C%E5%B1%B1%E6%84%8F%E5%A4%96%E9%A0%BB%E7%94%9F-%E7%B6%93%E9%A9%97%E5%B1%B1%E5%8F%8B%E9%83%BD%E8%A6%81%E5%9A%B4%E5%AE%88%E5%85%AB%E5%A4%A7%E6%BA%96%E5%89%87-hikipedia"
+        ],
+        "source_says": "维基写西、中狗牙交接处窄得仅容一人，被山友称为「一线生机」，2017年11月有山友在此坠落30米身亡；01 Hikipedia 说一线生机位于上牙罅之后，是最险要的位置之一。",
+        "confidence": "已核"
+      },
+      {
+        "type": "冷知识",
+        "title": "有山友说，上狗牙岭有「50种走法」",
+        "text": "Hikipedia 的作者听山友说，狗牙岭光是上山就有50种走法，其中从西狗牙坑上去算是最难的一种。那条路要挤进窄窄的石缝，往峭壁的缝隙里往上爬，路况有点像「行涧」，作者建议穿防滑好的鞋。",
+        "sources": [
+          "https://www.hk01.com/%E8%B7%91%E6%AD%A5/467959/%E7%8B%97%E7%89%99%E5%B6%BA-%E8%A1%8C%E5%B1%B1%E6%84%8F%E5%A4%96%E9%A0%BB%E7%94%9F-%E7%B6%93%E9%A9%97%E5%B1%B1%E5%8F%8B%E9%83%BD%E8%A6%81%E5%9A%B4%E5%AE%88%E5%85%AB%E5%A4%A7%E6%BA%96%E5%89%87-hikipedia"
+        ],
+        "source_says": "文章写山友说登狗牙岭有「50种走法」，西狗牙坑是难度最高的方法之一，要挤进狭窄石隙、从峭壁罅隙攀越，路况有点像行涧。",
+        "confidence": "已核"
+      }
+    ],
+    "not_found": [
+      "陈奕迅",
+      "粤语歌",
+      "影视",
+      "都市传说"
+    ],
+    "not_found_note": "搜了狗牙嶺 名字由来/传说/电影取景/灵异/鬼，没有找到香港这座山的任何传说或影视出处（返回的是英国民间传说、台湾地名等无关内容，已排除）。",
+    "data_sources": [
+      "https://zh.wikipedia.org/wiki/狗牙嶺",
+      "https://www.dcfever.com/column/read.php?id=5616",
+      "https://www.hk01.com/%E8%B7%91%E6%AD%A5/467959/%E7%8B%97%E7%89%99%E5%B6%BA-%E8%A1%8C%E5%B1%B1%E6%84%8F%E5%A4%96%E9%A0%BB%E7%94%9F-%E7%B6%93%E9%A9%97%E5%B1%B1%E5%8F%8B%E9%83%BD%E8%A6%81%E5%9A%B4%E5%AE%88%E5%85%AB%E5%A4%A7%E6%BA%96%E5%89%87-hikipedia"
+    ],
+    "transit_note": "交通线路和耗时多为我按公开线路估算，除正文明写的来源（hk01 等）外未逐条核实，出发前请查最新班次。"
+  },
+  {
+    "id": "tai-o-fu-shan",
+    "name_zh": "大澳虎山",
+    "name_en": "Fu Shan (Tiger Hill), Tai O",
+    "region": "大屿山离岛",
+    "lat": 22.2593,
+    "lng": 113.8572,
+    "peak_m": 75,
+    "difficulty": 1,
+    "difficulty_why": "只有75米高，来回一个小时内，是石砌山径加红色栏杆，运动鞋就行。",
+    "distance_km": 1.3,
+    "hours": 1,
+    "ascent_m": null,
+    "route": "大澳石仔埗街→少林武术文化中心后山径→虎山观景台→原路折返",
+    "transit": "西九龙站步行转港铁东涌线到东涌站，再乘屿巴11到大澳，沿石仔埗街走到少林武术文化中心后面上山。",
+    "transit_min": 100,
+    "views": [
+      "日落",
+      "海",
+      "岛屿"
+    ],
+    "heads_up": "虎山不在北大屿郊野公园内，路上没补给；想看日落要自己算好回大澳巴士站的时间，回程别摸黑下山。",
+    "distance_note": "1.3公里来自游记摘要，没打开原文核实；渔护署未给官方数字。75米高度和来回约1小时有 hk01 原文支持。",
+    "stories": [
+      {
+        "type": "影视",
+        "title": "大澳是TVB和港片的老熟客",
+        "text": "站在虎山上看下去的这片水乡，拍过周星驰的《龙的传人》，也是TVB《大澳的天空》（1998年首播）的外景，2021年ViuTV的《大叔的爱》也在这里拍。你在山上看到的棚屋，不少人早在荧幕上见过。",
+        "sources": [
+          "https://zh.wikipedia.org/wiki/大澳"
+        ],
+        "source_says": "维基列出《龙的传人》（1991，周星驰）、TVB《大澳的天空》（1998-02-09首播）、ViuTV《大叔的爱》（2021）都在大澳取景。",
+        "confidence": "已核"
+      },
+      {
+        "type": "冷知识",
+        "title": "「没有老虎的虎山」",
+        "text": "游记作者拿「明知山有虎，偏向虎山行」开玩笑，说这座虎山没有老虎。至于为什么叫虎山，维基和 hk01 都没解释过，我也没找到可靠说法，就不编了。",
+        "sources": [
+          "https://www.dcfever.com/column/read.php?id=4447"
+        ],
+        "source_says": "DCFever 作者用「明知山有虎，偏向虎山行」调侃这座虎山没有老虎，没有解释名字由来。",
+        "confidence": "已核"
+      },
+      {
+        "type": "冷知识",
+        "title": "虎山西北那块「将军石」",
+        "text": "维基大澳条目的配图写，大澳地标「将军石」位于虎山西北部的海崖，前面就是伶仃洋。顺带，从山上往北能看到港珠澳大桥。",
+        "sources": [
+          "https://zh.wikipedia.org/wiki/大澳",
+          "https://www.hk01.com/即時體育/727365/虎年行山-香港-虎-山大集合-老虎頭景色最正-有座1個鐘行完"
+        ],
+        "source_says": "维基图注说将军石位于虎山西北部的海崖、前临伶仃洋；hk01 写从虎山往北可眺港珠澳大桥、往南望大澳海湾。",
+        "confidence": "待核"
+      }
+    ],
+    "not_found": [
+      "陈奕迅",
+      "粤语歌",
+      "都市传说"
+    ],
+    "not_found_note": "搜了大澳 MV 取景/粤语歌、虎山 由来/传说，没找到有出处的粤语歌或传说；虎山名字由来也没找到出处。",
+    "data_sources": [
+      "https://www.hk01.com/即時體育/727365/虎年行山-香港-虎-山大集合-老虎頭景色最正-有座1個鐘行完",
+      "https://en.wikipedia.org/wiki/Fu_Shan",
+      "https://www.dcfever.com/column/read.php?id=4447"
+    ],
+    "transit_note": "交通线路和耗时多为我按公开线路估算，除正文明写的来源（hk01 等）外未逐条核实，出发前请查最新班次。"
+  },
+  {
+    "id": "lamma-family-trail",
+    "name_zh": "南丫岛家乐径（榕树湾—索罟湾）",
+    "name_en": "Lamma Island Family Trail (Yung Shue Wan – Sok Kwu Wan)",
+    "region": "大屿山离岛",
+    "lat": 22.205,
+    "lng": 114.1317,
+    "peak_m": 353,
+    "difficulty": 1,
+    "difficulty_why": "沿海和小山坡的乡村步道，有少量上坡和阶梯，穿运动鞋就能走。",
+    "distance_km": 6,
+    "hours": 2.5,
+    "ascent_m": null,
+    "route": "榕树湾码头→榕树湾大街→大风车/观景亭→洪圣爷湾→索罟湾（神风洞一带）→索罟湾码头",
+    "transit": "西九龙站走到九龙站乘机场快线到香港站，步行到中环4号码头乘渡轮到榕树湾，船程约25到30分钟；回程可从索罟湾上船，班次比榕树湾疏。",
+    "transit_min": 80,
+    "views": [
+      "海",
+      "岛屿"
+    ],
+    "heads_up": "索罟湾回中环的船比榕树湾疏落，先看好末班船；沿路有暴晒路段，榕树湾大街是主要补给点。",
+    "peak_note": "353米是南丫岛最高点山地塘，不在家乐径上；家乐径本身没有查到最高点。",
+    "distance_note": "各来源不一致：hk01 一篇写约6到7公里、约3小时，另一篇路线写约8公里、2.5小时，英文维基写走榕树湾到索罟湾约1小时。出发前以现场告示牌为准。",
+    "stories": [
+      {
+        "type": "冷知识",
+        "title": "「Lamma」其实是地图上被抄错的一句话",
+        "text": "英文维基写，Lamma 这个名字来自18世纪60年代 Dalrymple 一张海图被误读：那个「Lama」原本是葡萄牙语写海底泥的批注，不是岛名。一个笔误，让这座岛有了今天的英文名。",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Lamma_Island"
+        ],
+        "source_says": "英文维基写，名字来自 Alexander Dalrymple 1760年代海图的误读，「Lama」是葡萄牙语关于海底泥的备注，不是岛名。",
+        "confidence": "已核"
+      },
+      {
+        "type": "冷知识",
+        "title": "周润发是在这座岛长大的",
+        "text": "周润发就是南丫岛人。英文维基写他在榕树湾附近的横龙村长大，家里亲戚开过一家叫「秀记」的海鲜店；中文维基说他1955年生在这座岛上。",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Lamma_Island",
+          "https://zh.wikipedia.org/wiki/南丫島"
+        ],
+        "source_says": "英文维基写周润发在榕树湾附近的 Wang Long 村长大，亲戚开过名叫 Shau Kee 的海鲜店；中文维基写他1955年生于南丫岛。",
+        "confidence": "已核"
+      },
+      {
+        "type": "都市传说",
+        "title": "索罟湾山边的「神风洞」",
+        "text": "索罟湾附近山边有几个洞，被叫做「神风洞」，传说是二战时日军挖的，用来藏放震洋自杀艇。这只是一个流传的说法：英文维基写的是日军挖来放弹药和自杀艇的洞，但具体是不是都有用过，没有更多证据。",
+        "sources": [
+          "https://zh.wikipedia.org/wiki/南丫島",
+          "https://en.wikipedia.org/wiki/Lamma_Island"
+        ],
+        "source_says": "中文维基用「相传」写神风洞是日军神风队员挖的，与驻守的震洋自杀艇有关；英文维基写游客标示牌上的 kamikaze grottos 是日军战时挖来存放弹药和自杀艇的。",
+        "confidence": "已核"
+      }
+    ],
+    "not_found": [
+      "陈奕迅",
+      "粤语歌"
+    ],
+    "not_found_note": "搜了南丫岛/榕树湾/索罟湾 MV 取景、歌词，没找到有出处的粤语歌或MV；也没找到有出处的影视取景记录。",
+    "data_sources": [
+      "https://www.hk01.com/跑步/438927/行山-即興慢活南丫島-睡到自然醒再出發-hikipedia",
+      "https://www.hk01.com/旅遊/744434/離島行山好去處-8大離島行山路線-長洲-蒲台島避人潮-附交通路線",
+      "https://en.wikipedia.org/wiki/Lamma_Island",
+      "https://zh.wikipedia.org/wiki/南丫島",
+      "https://en.wikipedia.org/wiki/Sok_Kwu_Wan"
+    ],
+    "transit_note": "交通线路和耗时多为我按公开线路估算，除正文明写的来源（hk01 等）外未逐条核实，出发前请查最新班次。"
+  },
+  {
+    "id": "po-toi",
+    "name_zh": "蒲台岛",
+    "name_en": "Po Toi Island",
+    "region": "大屿山离岛",
+    "lat": 22.1691,
+    "lng": 114.2634,
+    "peak_m": 242,
+    "difficulty": 2,
+    "difficulty_why": "全程约4公里、约3小时，几乎没有树荫，岩石路和阶梯多，加上要赶船。",
+    "distance_km": 4,
+    "hours": 3,
+    "ascent_m": null,
+    "route": "蒲台码头→蒲台石刻→佛手岩→南角咀→126灯塔→灵龟上山石→僧人石→牛湖顶→巫氏古宅→天后庙→响螺石→码头",
+    "transit": "港铁到香港仔一带，在香港仔码头乘渡轮到蒲台岛（周二、四、六、日及公众假期，约1小时；赤柱卜公码头只有周六日及假期，约30分钟）。西九龙站到香港仔码头的公交接驳我没核实。",
+    "transit_min": 150,
+    "views": [
+      "奇石",
+      "海",
+      "岛屿"
+    ],
+    "heads_up": "船期很少、只在部分日子开，来回票买当日回程的；先查运输署最新船期和末班时间，几乎没有树荫要带足水，",
+    "peak_note": "242米是中文维基写的东头顶，路线上的牛湖顶观日亭另算；lat/lng 是岛的坐标，不是山顶。",
+    "stories": [
+      {
+        "type": "都市传说",
+        "title": "巫家大屋：据说一家人一夜之间不见了",
+        "text": "岛上有间废弃的巫氏大屋，被叫做「鬼屋」。据说主人巫少棠建好大屋后，一家人有一天离奇失踪，屋后还有块像棺材的石头。这是行山文章里流传的说法，我没找到任何官方记录。",
+        "sources": [
+          "https://www.hk01.com/旅遊/466426/蒲台島一日遊-9大好去處-行山睇奇石-蒲台島燈塔-附交通船期",
+          "https://en.wikipedia.org/wiki/Po_Toi_Island"
+        ],
+        "source_says": "hk01 写1920年代巫少棠建的大屋，一家「离奇失踪」，据说闹鬼，屋后有块像棺材的棺材石；英文维基写 Mo's Old House 又叫 Haunted House，1930年代建，现已破败。",
+        "confidence": "已核"
+      },
+      {
+        "type": "冷知识",
+        "title": "香港最南的岛，却不接电网",
+        "text": "蒲台岛有「香港南极」的外号，是香港最南、有常住人口的岛。中文维基还写，它是香港唯一没接上电网的有人岛，岛上靠柴油发电机。",
+        "sources": [
+          "https://zh.wikipedia.org/wiki/蒲台島"
+        ],
+        "source_says": "维基写蒲台岛被称为「香港南极」，是香港唯一没有接入电网的有人居住岛屿，靠柴油发电机供电。hk01 另写该岛以观星和日出闻名。",
+        "confidence": "已核"
+      },
+      {
+        "type": "影视",
+        "title": "间谍小说《荣誉学生》的高潮就在这里",
+        "text": "英国作家约翰·勒卡雷的间谍小说《The Honourable Schoolboy》，故事高潮写在蒲台岛上。不是电影，是书；你在岛上走的这些路，被写进了英国的冷战小说里。",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Po_Toi_Island"
+        ],
+        "source_says": "英文维基的 Trivia 写 John le Carré 的小说 The Honourable Schoolboy 的高潮发生在蒲台岛。",
+        "confidence": "已核"
+      }
+    ],
+    "not_found": [
+      "陈奕迅",
+      "粤语歌",
+      "港片取景"
+    ],
+    "not_found_note": "搜了蒲台岛 MV/歌曲/港片取景，没找到有出处的记录。",
+    "data_sources": [
+      "https://www.hk01.com/旅遊/466426/蒲台島一日遊-9大好去處-行山睇奇石-蒲台島燈塔-附交通船期",
+      "https://fitz.hk/?p=12173",
+      "https://zh.wikipedia.org/wiki/蒲台島",
+      "https://en.wikipedia.org/wiki/Po_Toi_Island"
+    ],
+    "transit_note": "交通线路和耗时多为我按公开线路估算，除正文明写的来源（hk01 等）外未逐条核实，出发前请查最新班次。"
+  },
+  {
+    "id": "cheung-chau",
+    "name_zh": "长洲（环岛 / 张保仔洞 / 小长城）",
+    "name_en": "Cheung Chau (Cheung Po Tsai Cave / Mini Great Wall)",
+    "region": "大屿山离岛",
+    "lat": 22.2003,
+    "lng": 114.0175,
+    "peak_m": 95,
+    "difficulty": 1,
+    "difficulty_why": "岛上最高才95米，大部分是水泥路和海边步道，hk01 说适合新手；张保仔洞要爬铁梯，小长城路段有石阶。",
+    "distance_km": 2,
+    "hours": 2,
+    "ascent_m": null,
+    "route": "长洲码头→东湾泳滩→小长城→花瓶石→玉玺石→南氹湾；西湾那边是张保仔洞，可接环岛",
+    "transit": "西九龙站走到九龙站乘机场快线到香港站，步行到中环5号码头乘渡轮到长洲；船程快慢不同，我没核实具体分钟和班次。",
+    "transit_min": 100,
+    "views": [
+      "奇石",
+      "海",
+      "岛屿"
+    ],
+    "heads_up": "周末和太平清醮期间回程的船很挤；张保仔洞里面窄又黑，要带手电筒，要踩铁梯往下。",
+    "distance_note": "distance_km 和 hours 是 hk01 的小长城路线（约2公里、约2小时）；环岛全程距离我没找到可靠出处。张保仔洞坐标来自英文维基，lat/lng 取该洞。",
+    "stories": [
+      {
+        "type": "影视",
+        "title": "「长洲就是马尔代夫」",
+        "text": "《麦兜故事》里，麦兜想去马尔代夫，麦太太哄他说「长洲就是马尔代夫」。这句善意的谎话，让长洲在香港人心里多了一层「蓝天白云、椰林树影」的滤镜。下次坐船去，可以想想这句话。",
+        "sources": [
+          "https://www.36kr.com/p/3705178627846529"
+        ],
+        "source_says": "36氪文章写动画《麦兜故事》里，麦兜妈妈对想去马尔代夫的儿子说「长洲就是马尔代夫」，称这个善意的谎言让长洲有了温暖的光。",
+        "confidence": "已核"
+      },
+      {
+        "type": "影视",
+        "title": "TVB《正义女神》在长洲码头拍过",
+        "text": "TVB剧集《正义女神》曾在长洲码头取景，剧里唐诗咏饰演的言官来长洲查案，在码头外遇到蒋祖曼饰演的 Amber。2026年4月还有内地游客专门到码头外朝圣。",
+        "sources": [
+          "https://global.hk01.com/18区新闻/60339474/长洲市道-东莞客首访长洲感受慢生活-到-正义女神-取景地朝圣"
+        ],
+        "source_says": "hk01 2026年4月的文章写TVB剧集《正义女神》曾在长洲码头取景，唐诗咏饰演的官员来长洲调查，在码头外偶遇蒋祖曼饰演的 Amber。",
+        "confidence": "已核"
+      },
+      {
+        "type": "都市传说",
+        "title": "张保仔的宝藏，据说就藏在这个洞里",
+        "text": "西湾崖边的张保仔洞，传说清朝海盗张保仔曾躲在这里藏宝。洞大约90米长，要顺着铁梯单人一个一个下去，里面有蝙蝠和蚊子。至今没有人在里面找到过宝藏。",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Cheung_Po_Tsai_Cave",
+          "https://zh.wikipedia.org/wiki/長洲_(香港)"
+        ],
+        "source_says": "英文维基写传说张保仔在虎门之战期间曾躲在洞里并藏宝，洞约90米长，要顺梯单人下，里面有蝙蝠蚊子，no treasures have been found；中文维基写传说他在西湾崖洞藏宝，现无宝藏。",
+        "confidence": "已核"
+      }
+    ],
+    "not_found": [
+      "陈奕迅",
+      "粤语歌"
+    ],
+    "not_found_note": "搜了长洲 歌曲/MV 取景/陈奕迅，没找到有出处的粤语歌或MV。",
+    "data_sources": [
+      "https://www.hk01.com/旅遊/744434/離島行山好去處-8大離島行山路線-長洲-蒲台島避人潮-附交通路線",
+      "https://en.wikipedia.org/wiki/Cheung_Po_Tsai_Cave",
+      "https://zh.wikipedia.org/wiki/長洲_(香港)"
+    ],
+    "transit_note": "交通线路和耗时多为我按公开线路估算，除正文明写的来源（hk01 等）外未逐条核实，出发前请查最新班次。"
+  }
+]

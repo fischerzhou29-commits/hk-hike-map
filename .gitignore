@@ -1,0 +1,6 @@
+img_cand/*
+!img_cand/cand.json
+img_raw/
+geo_raw/
+__pycache__/
+.DS_Store

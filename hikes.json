@@ -1,0 +1,2819 @@
+[
+ {
+  "id": "dragons-back",
+  "name_zh": "龙脊",
+  "name_full": "龙脊（石澳）",
+  "name_en": "Dragon's Back",
+  "region": "港岛",
+  "lat": 22.2357,
+  "lng": 114.2437,
+  "peak_m": 284,
+  "views": [
+   "海",
+   "山脊",
+   "岛屿"
+  ],
+  "stories": [
+   {
+    "type": "影视",
+    "title": "石澳村，就是《喜剧之王》的片场",
+    "text": "石澳村那间粉红外墙的「街坊福利会」，其实是石澳健康院，《喜剧之王》里尹天仇教柳飘飘入戏就在这里，旁边那棵树还在。洪爷那场教戏的石砖位，在石澳后滩。走完龙脊下到石澳，可以顺路对一对。",
+    "sources": [
+     "https://www.hk01.com/article/356983"
+    ],
+    "confidence": "已核"
+   },
+   {
+    "type": "粤语歌",
+    "title": "Beyond《海阔天空》MV 在大头洲拍",
+    "text": "Beyond《海阔天空》的 MV 是在石澳的大头洲拍的，四个人站在海边吹风，浪打在岩石上。那里的石头偏红黄，原因是含铁质。连着石澳后滩和大头洲的「情人桥」，后来在2018年台风山竹里塌了。",
+    "sources": [
+     "https://www.hk01.com/article/356983"
+    ],
+    "confidence": "已核"
+   },
+   {
+    "type": "冷知识",
+    "title": "龙脊旁出现过一座「生基」",
+    "text": "龙脊附近山坡曾冒出一座水泥山坟，碑上生辰写的是「吉年吉月吉日吉时」。行山客怀疑是「生基」，也就是活人提前给自己立碑求长寿。2010年已有网站揭发，政府到2016年才发通告限期认领或清拆，风水师倒觉得更像真坟。",
+    "sources": [
+     "https://www.hk01.com/社會新聞/14450/龍脊驚現非法山墳-惹種生基疑雲-政府拖足6年才執法"
+    ],
+    "confidence": "已核"
+   }
+  ],
+  "photos": [
+   {
+    "src": "img/dragons-back-1.jpg",
+    "t": "山脊上的路",
+    "cap": "龙脊的招牌画面：一条土路沿着山脊起伏，两边都是海。全程大半是这样的路，没有树荫。",
+    "page": "https://commons.wikimedia.org/wiki/File:USS_Essex_visit_to_Hong_Kong_150610-N-FV739-266.jpg",
+    "credit": "Seaman Christopher Veloicaza · Public domain · 维基共享资源",
+    "big": "img/big/dragons-back-1.jpg"
+   },
+   {
+    "src": "img/dragons-back-2.jpg",
+    "t": "最高点 284 米",
+    "cap": "牌子上写的「打烂埕顶山」才是这座山头的本名，龙脊是这一整条山脊的叫法。",
+    "page": "https://commons.wikimedia.org/wiki/File:Shek_O_Peak_-_at_the_Dragons_Back_(8117559516).jpg",
+    "credit": "Roger Price from Hong Kong,  · CC BY 2.0 · 维基共享资源",
+    "big": "img/big/dragons-back-2.jpg"
+   },
+   {
+    "src": "img/dragons-back-3.jpg",
+    "t": "起点长这样",
+    "cap": "巴士在土地湾下车，找到这个路口和邮筒就对了，从这里进山。",
+    "page": "https://commons.wikimedia.org/wiki/File:%E9%BE%99%E8%84%8A%E5%BE%84%E8%B5%B7%E7%82%B9_-_Starting_Point_of_Dragon%27s_Back_Trail_-_2015.01_-_panoramio.jpg",
+    "credit": "rheins · CC BY 3.0 · 维基共享资源",
+    "big": "img/big/dragons-back-3.jpg"
+   },
+   {
+    "src": "img/dragons-back-4.jpg",
+    "t": "终点：大浪湾",
+    "cap": "下山走到这片沙滩，有冲浪的人，也有吃的和回筲箕湾的小巴。",
+    "page": "https://commons.wikimedia.org/wiki/File:Big_wave_bay_2025.jpg",
+    "credit": "Thehistorianisaac · CC0 · 维基共享资源",
+    "big": "img/big/dragons-back-4.jpg"
+   },
+   {
+    "src": "img/dragons-back-5.jpg",
+    "t": "石澳村",
+    "cap": "另一个下山方向。彩色小屋的村子，《喜剧之王》就在这条村取景。",
+    "page": "https://commons.wikimedia.org/wiki/File:Shek_O_Village_Road_2024.jpg",
+    "credit": "Tombus20032000 · CC BY-SA 4.0 · 维基共享资源",
+    "big": "img/big/dragons-back-5.jpg"
+   }
+  ],
+  "thumb": "img/t-dragons-back.jpg",
+  "hook": "港岛最经典的入门线，走在山脊上两边看海，下山直接到沙滩。",
+  "routes": [
+   {
+    "name": "经典线",
+    "tag": "经典",
+    "one_line": "港岛招牌山脊，一路看海，第一次去就走这条。",
+    "route": "土地湾→打烂埕顶山（284m）→龙脊→马塘坳→大浪湾",
+    "distance_km": 8.5,
+    "hours": 4,
+    "ascent_m": null,
+    "difficulty": 2,
+    "difficulty_why": "山脊开阔但前半段少遮阴，最后下大浪湾有约一千级石阶，下山比上山累。",
+    "transit": "港铁东涌线到香港站，转港岛线到筲箕湾；A3出口坐9 号巴士，或A2出口坐红色小巴，到「土地湾」下车。",
+    "transit_min": 90,
+    "back": "下到大浪湾后，在大浪湾道坐巴士回市区（也可坐红色小巴或9 号巴士去石澳泳滩）。",
+    "heads_up": "假日宜早出发避开人潮；哥连臣山食水定压缸附近的分叉路向西是大潭峡，别走错；雨后大浪湾一带石阶湿滑，可带行山杖。"
+   }
+  ]
+ },
+ {
+  "id": "peak-lugard-high-west",
+  "name_zh": "太平山·西高山",
+  "name_full": "太平山·卢吉道环山 + 西高山",
+  "name_en": "Lugard Road & High West (Sai Ko Shan)",
+  "region": "港岛",
+  "lat": 22.2725,
+  "lng": 114.1363,
+  "peak_m": 494,
+  "views": [
+   "城市天际线",
+   "夜景",
+   "日落"
+  ],
+  "stories": [
+   {
+    "type": "都市传说",
+    "title": "卢吉道32号「龙屋」，传说是香港最凶的屋之一",
+    "text": "卢吉道32号的 Dragon Lodge 被传是香港最凶的屋之一。据说第一个业主破产，后来的屋主死在里面，日占时期还有几位修女在院子里被斩首。翻新的工人则说听过看不见的小孩在哭。这些都只是传闻。",
+    "sources": [
+     "https://www.thebeijinger.com/node/1420372"
+    ],
+    "confidence": "已核"
+   },
+   {
+    "type": "冷知识",
+    "title": "西高山路上有块1903年的「维多利亚城」界石",
+    "text": "从港大站上西高山，会经过克顿道一块刻着 「CITY BOUNDARY 1903」 的界石。它是1903年立的六块「维多利亚城」界石之一，意思是那时候香港岛的「城」，大概就划到这一带为止。",
+    "sources": [
+     "https://www.hk01.com/article/433077"
+    ],
+    "confidence": "已核"
+   }
+  ],
+  "photos": [
+   {
+    "src": "img/peak-lugard-high-west-1.jpg",
+    "t": "卢吉道",
+    "cap": "一条挂在山腰的平路，有栏杆，推婴儿车都能走。",
+    "page": "https://commons.wikimedia.org/wiki/File:Lugard_road.jpg",
+    "credit": "Ngchikit at English Wikipedi · Public domain · 维基共享资源",
+    "big": "img/big/peak-lugard-high-west-1.jpg"
+   },
+   {
+    "src": "img/peak-lugard-high-west-2.jpg",
+    "t": "路上看出去",
+    "cap": "卢吉道最有名的一段：中环的楼就在脚下，对面是九龙。",
+    "page": "https://commons.wikimedia.org/wiki/File:View_from_Lugard_Road_Victoria_Peak_Hong_Kong_-_panoramio.jpg",
+    "credit": "Hiroki Ogawa · CC BY 3.0 · 维基共享资源",
+    "big": "img/big/peak-lugard-high-west-2.jpg"
+   },
+   {
+    "src": "img/peak-lugard-high-west-3.jpg",
+    "t": "晚上",
+    "cap": "同一个位置的夜景。想看这个的话，傍晚上山、天黑后再走。",
+    "page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Night_Skyline.jpg",
+    "credit": "Base64, retouched by CarolSp · CC BY-SA 3.0 · 维基共享资源",
+    "big": "img/big/peak-lugard-high-west-3.jpg"
+   },
+   {
+    "src": "img/peak-lugard-high-west-4.jpg",
+    "t": "西高山",
+    "cap": "走完卢吉道，要爬的就是这个山头，最后一段是石级。",
+    "page": "https://commons.wikimedia.org/wiki/File:High_West_3.jpg",
+    "credit": "Minghong · CC BY-SA 3.0 · 维基共享资源",
+    "big": "img/big/peak-lugard-high-west-4.jpg"
+   },
+   {
+    "src": "img/peak-lugard-high-west-5.jpg",
+    "t": "1903 年的界石",
+    "cap": "克顿道边上这块石头刻着 CITY BOUNDARY 1903，当年「维多利亚城」就划到这里。",
+    "page": "https://commons.wikimedia.org/wiki/File:Victoria_City_boundary_stone.JPG",
+    "credit": "Clément Bucco-Lechat · CC BY-SA 3.0 · 维基共享资源",
+    "big": "img/big/peak-lugard-high-west-5.jpg"
+   }
+  ],
+  "thumb": "img/t-peak-lugard-high-west.jpg",
+  "hook": "不用爬就能看维港全景的平路，再加一个看日落的小山头。",
+  "routes": [
+   {
+    "name": "山顶环线",
+    "tag": "看夜景",
+    "one_line": "平路加一小段石阶，登西高山看维港，黄昏上去最好。",
+    "route": "山顶广场→卢吉道→凉亭→西高山（494m）→夏力道→山顶广场",
+    "distance_km": 4.4,
+    "hours": 2,
+    "ascent_m": null,
+    "difficulty": 1,
+    "difficulty_why": "路面铺好，卢吉道是平路，只有登西高山最后一段石阶要使点劲。",
+    "transit": "港铁东涌线到香港站，步行到中环交易广场巴士总站，坐15号巴士到山顶；或坐专线小巴1号。",
+    "transit_min": 60,
+    "back": "回到山顶广场，坐15号巴士或小巴1号回中环。",
+    "heads_up": "日落后天黑得快，带头灯；夏力道有街灯，可走回山顶广场；观景台无挡风位置。"
+   },
+   {
+    "name": "港大站上山",
+    "tag": "进阶",
+    "one_line": "从港大站爬到西高山再走夏力道下山顶，多走一段上坡。",
+    "route": "港铁香港大学站→克顿道→西高山（494m）→夏力道→山顶广场",
+    "distance_km": 5.5,
+    "hours": 2,
+    "ascent_m": null,
+    "difficulty": 2,
+    "difficulty_why": "一路上坡，克顿道升约100米，最后约500米石阶再升约110米。",
+    "transit": "港铁东涌线到香港站，转港岛线到香港大学站；从C1出口入校。",
+    "transit_min": 55,
+    "back": "夏力道步行约20分钟到山顶广场，坐15号巴士或小巴1号回中环。",
+    "heads_up": "克顿道后段的公厕之后就没厕所了；经港大校园上山，曾要求向保安出示证件登记；克顿道有车，走行人路。"
+   }
+  ]
+ },
+ {
+  "id": "the-twins-violet-hill",
+  "name_zh": "孖岗山",
+  "name_full": "孖岗山（紫罗兰山径 / 卫奕信径第一段）",
+  "name_en": "The Twins (Pun Kong Shan) / Wilson Trail Section 1",
+  "region": "港岛",
+  "lat": 22.2307,
+  "lng": 114.2053,
+  "peak_m": 386,
+  "views": [
+   "水塘",
+   "山脊",
+   "海"
+  ],
+  "stories": [
+   {
+    "type": "冷知识",
+    "title": "那条天梯一共1369级，上去20分钟，下来要将近一小时",
+    "text": "孖岗山这段石阶，有人数过共1369级，每级窄到只放得下半只脚掌。作者说上去大约20分钟，下来却要接近一小时。所以别用爬山的心情估时间，下山才是考验膝盖的部分。",
+    "sources": [
+     "https://www.hk01.com/即時體育/362077/衛奕信徑行山路線-登孖崗紫羅蘭三上三落-行天梯放眼大潭水塘"
+    ],
+    "confidence": "已核"
+   },
+   {
+    "type": "冷知识",
+    "title": "石碑上写着「鸿燊段」，据说是何鸿燊出的钱",
+    "text": "卫奕信径这一段的起点和终点石碑上，刻的是「鸿燊段」三个字。游记引网上说法，称这段由何鸿燊旗下的基金出资兴建。一个澳门赌王的名字，就这样挂在港岛行山客的脚下。",
+    "sources": [
+     "https://www.hk01.com/即時體育/362077/衛奕信徑行山路線-登孖崗紫羅蘭三上三落-行天梯放眼大潭水塘"
+    ],
+    "confidence": "已核"
+   }
+  ],
+  "photos": [
+   {
+    "src": "img/the-twins-violet-hill-1.jpg",
+    "t": "两个山头",
+    "cap": "孖岗山的「孖」就是成双的意思，南峰北峰挨在一起，要连着翻。",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Twins_Ma_Kong_Shan.jpg",
+    "credit": "Nhk9 · CC BY-SA 4.0 · 维基共享资源",
+    "big": "img/big/the-twins-violet-hill-1.jpg"
+   },
+   {
+    "src": "img/the-twins-violet-hill-2.jpg",
+    "t": "山上的观景台",
+    "cap": "有一块指认风景的牌子，望出去是赤柱那边的半岛和海。",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Twins.jpg",
+    "credit": "Tohtoh · CC BY-SA 3.0 · 维基共享资源",
+    "big": "img/big/the-twins-violet-hill-2.jpg"
+   },
+   {
+    "src": "img/the-twins-violet-hill-3.jpg",
+    "t": "起点的石碑",
+    "cap": "卫奕信径第一段的起点，就在赤柱峡道巴士站旁边。",
+    "page": "https://commons.wikimedia.org/wiki/File:Wilson_Trail_Stage_One_1.jpg",
+    "credit": "Minghong · CC BY-SA 3.0 · 维基共享资源",
+    "big": "img/big/the-twins-violet-hill-3.jpg"
+   },
+   {
+    "src": "img/the-twins-violet-hill-4.jpg",
+    "t": "紫岗桥",
+    "cap": "两座山之间的山坳。体力不够的话，可以在这里提前下山。",
+    "page": "https://commons.wikimedia.org/wiki/File:Tze_Kong_Bridge.JPG",
+    "credit": "Tohtoh · CC BY-SA 3.0 · 维基共享资源",
+    "big": "img/big/the-twins-violet-hill-4.jpg"
+   },
+   {
+    "src": "img/the-twins-violet-hill-5.jpg",
+    "t": "紫罗兰山",
+    "cap": "翻过孖岗山之后的下一座，山坡上那条线就是路。",
+    "page": "https://commons.wikimedia.org/wiki/File:Violet_Hill_1.jpg",
+    "credit": "Minghong · CC BY-SA 4.0 · 维基共享资源",
+    "big": "img/big/the-twins-violet-hill-5.jpg"
+   }
+  ],
+  "thumb": "img/t-the-twins-violet-hill.jpg",
+  "hook": "一千多级石阶直上直下，港岛最练腿的一段。",
+  "routes": [
+   {
+    "name": "全程天梯",
+    "tag": "经典",
+    "one_line": "卫奕信径第一段，先爬1369级天梯，腿力够再来。",
+    "route": "赤柱峡道→孖岗山南峰（386m）→北峰（363m）→紫罗兰山（433m）→阳明山庄",
+    "distance_km": 4.8,
+    "hours": 4.5,
+    "ascent_m": null,
+    "difficulty": 3,
+    "difficulty_why": "约六成是上坡，开头1369级窄陡石阶，全程无补给，不建议新手单独走。",
+    "transit": "港铁东涌线到香港站，到中环交易广场巴士总站坐城巴6号或260号到「赤柱峡道」（6A只在周一至周六繁忙时段行驶）。",
+    "transit_min": 75,
+    "back": "走到阳明山庄，在对面黄泥涌水塘公园站坐6号、41A、76号等巴士；也可在紫岗桥提早撤出。",
+    "heads_up": "全程没补给，夏天每人要带2L以上水；起点附近陡坡先热身；天梯下行格外伤膝。"
+   }
+  ]
+ },
+ {
+  "id": "jardines-lookout-siu-ma-shan",
+  "name_zh": "渣甸山·小马山",
+  "name_full": "渣甸山—小马山",
+  "name_en": "Jardine's Lookout – Siu Ma Shan (Wilson Trail Section 2)",
+  "region": "港岛",
+  "lat": 22.2683,
+  "lng": 114.1924,
+  "peak_m": 433,
+  "views": [
+   "城市天际线",
+   "海",
+   "山脊"
+  ],
+  "stories": [
+   {
+    "type": "冷知识",
+    "title": "渣甸山是怡和用来「抢跑」的瞭望台",
+    "text": "渣甸山的名字来自怡和创办人渣甸。据说公司当年在山上设哨，盯着从印度和伦敦回来的快船，一看到就派小艇把邮件抢先送回办公室。传闻1866年他们因此比别人早约一小时听到一家英国银行倒闭，抢先把存款提走。",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Jardine%27s_Lookout"
+    ],
+    "confidence": "已核"
+   }
+  ],
+  "photos": [
+   {
+    "src": "img/jardines-lookout-siu-ma-shan-1.jpg",
+    "t": "从海上看渣甸山",
+    "cap": "后面那座山就是渣甸山，山脚密密麻麻的楼是大坑和铜锣湾。",
+    "page": "https://commons.wikimedia.org/wiki/File:Jardine%27s_Lookout_Tai_Hang.jpg",
+    "credit": "Baycrest · CC BY-SA 2.5 · 维基共享资源",
+    "big": "img/big/jardines-lookout-siu-ma-shan-1.jpg"
+   },
+   {
+    "src": "img/jardines-lookout-siu-ma-shan-2.jpg",
+    "t": "起点：黄泥涌水塘",
+    "cap": "从这个小水塘旁边上山，水塘里可以踩水上单车。",
+    "page": "https://commons.wikimedia.org/wiki/File:Wong_Nai_Chung_Reservoir_2017.jpg",
+    "credit": "Wpcpey · CC BY-SA 4.0 · 维基共享资源",
+    "big": "img/big/jardines-lookout-siu-ma-shan-2.jpg"
+   },
+   {
+    "src": "img/jardines-lookout-siu-ma-shan-3.jpg",
+    "t": "路是这样的",
+    "cap": "一段接一段的石级，不算陡，但没什么遮挡。",
+    "page": "https://commons.wikimedia.org/wiki/File:Stairs-Siu_Ma_Shan.JPG",
+    "credit": "Tohtoh · CC BY-SA 3.0 · 维基共享资源",
+    "big": "img/big/jardines-lookout-siu-ma-shan-3.jpg"
+   },
+   {
+    "src": "img/jardines-lookout-siu-ma-shan-4.jpg",
+    "t": "小马山顶",
+    "cap": "山顶有一座发射塔，旁边是一根已经废弃的测量柱。",
+    "page": "https://commons.wikimedia.org/wiki/File:Siu_Ma_Shan_Trigo.JPG",
+    "credit": "Tohtoh · CC BY-SA 3.0 · 维基共享资源",
+    "big": "img/big/jardines-lookout-siu-ma-shan-4.jpg"
+   },
+   {
+    "src": "img/jardines-lookout-siu-ma-shan-5.jpg",
+    "t": "毕拿山的石矿场",
+    "cap": "路上会看到这个被挖开的山，现在是警察的靶场，附近的警示牌就是因为它。",
+    "page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Police_Mount_Butler_Firing_Range.jpg",
+    "credit": "Starcopter · CC BY-SA 4.0 · 维基共享资源",
+    "big": "img/big/jardines-lookout-siu-ma-shan-5.jpg"
+   }
+  ],
+  "thumb": "img/t-jardines-lookout-siu-ma-shan.jpg",
+  "hook": "城市边上的两座小山，一路回头都是维港和港岛东。",
+  "routes": [
+   {
+    "name": "经典线",
+    "tag": "经典",
+    "one_line": "卫奕信径第二段，连登两座四百多米的山，直下鲗鱼涌。",
+    "route": "黄泥涌峡→渣甸山（433m）→小马山（424m）→鲗鱼涌",
+    "distance_km": 6.6,
+    "hours": 2.5,
+    "ascent_m": null,
+    "difficulty": 2,
+    "difficulty_why": "连续上下两座山、石级多，但路径清楚，比孖岗山一段轻松。",
+    "transit": "港铁到湾仔，在厦门街坐6号巴士到「黄泥涌水塘」站下车，沿卫奕信径上山。",
+    "transit_min": 70,
+    "back": "下到鲗鱼涌后坐港铁回市区。",
+    "heads_up": "小马山附近有警察靶场，留意警示牌；一路树荫时有时无，夏天多带水。"
+   },
+   {
+    "name": "三峰连走",
+    "tag": "进阶",
+    "one_line": "从鲗鱼涌起步，连登毕拿山、小马山、渣甸山，约两个半钟。",
+    "route": "鲗鱼涌柏架山道自然径入口→大风坳凉亭→毕拿山→小马山→渣甸山→黄泥涌水塘公园",
+    "distance_km": null,
+    "hours": 2.5,
+    "ascent_m": null,
+    "difficulty": 2,
+    "difficulty_why": "三座山连着走，起伏多，但文章评为新手也能走的难度。",
+    "transit": "港铁东涌线到香港站，转港岛线到鲗鱼涌站A出口，走到柏架山道自然径入口。",
+    "transit_min": 60,
+    "back": "黄泥涌水塘公园站坐6号、76号巴士，或63号（周一至六）、专线小巴5号。",
+    "heads_up": "柏架山道开头一段是车路，留意车辆；沿途没有商店，水和吃的要自带。"
+   }
+  ]
+ },
+ {
+  "id": "hung-heung-lo-fung",
+  "name_zh": "红香炉峰",
+  "name_full": "红香炉峰（宝马山）",
+  "name_en": "Hung Heung Lo Fung (Braemar Hill)",
+  "region": "港岛",
+  "lat": 22.2822,
+  "lng": 114.1968,
+  "peak_m": 228,
+  "views": [
+   "城市天际线",
+   "夜景",
+   "日落"
+  ],
+  "stories": [
+   {
+    "type": "冷知识",
+    "title": "这座山的名字，曾经是整个香港岛的名字",
+    "text": "红香炉峰的名字来自铜锣湾东边山脚天后庙里的一个红香炉，清代附近还设了「红香炉营汛」。《香港地理》说，「红香炉」曾是整个香港岛的官方称呼。所以这座小山，用的是香港岛的旧名。",
+    "sources": [
+     "https://fitz.hk/?p=46869"
+    ],
+    "confidence": "已核"
+   }
+  ],
+  "photos": [
+   {
+    "src": "img/hung-heung-lo-fung-1.jpg",
+    "t": "日落",
+    "cap": "山顶就一堆大石头，坐上去看维港日落。天气好的傍晚石头上会坐满人。",
+    "page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Sunset_Banner.jpg",
+    "credit": "https://www.flickr.com/photo · CC BY 2.0 · 维基共享资源",
+    "big": "img/big/hung-heung-lo-fung-1.jpg"
+   },
+   {
+    "src": "img/hung-heung-lo-fung-2.jpg",
+    "t": "天黑以后",
+    "cap": "从宝马山这边看出去的港岛和九龙夜景。",
+    "page": "https://commons.wikimedia.org/wiki/File:1_braemar_hill_hong_kong_panorama_2013.jpg",
+    "credit": "chensiyuan · CC BY-SA 4.0 · 维基共享资源",
+    "big": "img/big/hung-heung-lo-fung-2.jpg"
+   },
+   {
+    "src": "img/hung-heung-lo-fung-3.jpg",
+    "t": "也有人来拍天象",
+    "cap": "2020 年夏至日食那天，有人在这里拍下了太阳一路落下去的轨迹。",
+    "page": "https://commons.wikimedia.org/wiki/File:2020_Solar_Eclipse_Trail_%E7%B4%85%E9%A6%99%E7%88%90%E5%B3%B0%E5%A4%8F%E8%87%B3%E8%BB%8C%E8%B7%A1_(50034097516).jpg",
+    "credit": "Eddie Yip from Groningen, th · CC BY-SA 2.0 · 维基共享资源",
+    "big": "img/big/hung-heung-lo-fung-3.jpg"
+   }
+  ],
+  "thumb": "img/t-hung-heung-lo-fung.jpg",
+  "hook": "十几分钟登顶，坐在大石头上看维港日落。",
+  "routes": [
+   {
+    "name": "日落短线",
+    "tag": "看日落",
+    "one_line": "十几分钟登顶，坐在小山头看维港日落，最省力。",
+    "route": "北角站→宝马山道→圣贞德中学旁山径→红香炉峰（228m），原路返回",
+    "distance_km": null,
+    "hours": 1,
+    "ascent_m": null,
+    "difficulty": 1,
+    "difficulty_why": "山径短，十来分钟就到顶，有石阶和乱石，小心走就行。",
+    "transit": "港铁东涌线到香港站，转港岛线到北角站，沿宝马山道走到圣贞德中学旁入山口。",
+    "transit_min": 60,
+    "back": "原路下山回北角站。",
+    "heads_up": "山顶很小，日落前会挤满人；山径没路灯，日落后下山要带头灯；上山路段有点隐蔽茂密，建议穿长裤。"
+   },
+   {
+    "name": "夜景串走",
+    "tag": "看夜景",
+    "one_line": "黄昏上红香炉峰看夜景，再沿晨运径走到炮台山道。",
+    "route": "北角站→宝马山道→红香炉峰→东区晨运径→炮台山道",
+    "distance_km": 3,
+    "hours": 1.5,
+    "ascent_m": null,
+    "difficulty": 1,
+    "difficulty_why": "全程短，路况平易，但天黑后要靠头灯。",
+    "transit": "港铁东涌线到香港站，转港岛线到北角站，沿宝马山道走到圣贞德中学旁入山口。",
+    "transit_min": 60,
+    "back": "到炮台山道后步行到炮台山站坐港铁回市区。",
+    "heads_up": "山径没路灯，夜行必须带头灯；红香炉峰往东区晨运径那段较隐蔽，不熟路建议原路折返。"
+   }
+  ]
+ },
+ {
+  "id": "mount-davis",
+  "name_zh": "摩星岭",
+  "name_full": "摩星岭",
+  "name_en": "Mount Davis",
+  "region": "港岛",
+  "lat": 22.277,
+  "lng": 114.1248,
+  "peak_m": 269,
+  "views": [
+   "海",
+   "日落",
+   "岛屿"
+  ],
+  "stories": [
+   {
+    "type": "冷知识",
+    "title": "山脚铁丝网后的「摩星岭集中营」",
+    "text": "摩星岭山脚铁丝网后有栋混凝土建筑，有人叫它「摩星岭集中营」。据一篇导览说，五十年代是皇家工兵的饭堂，后来关过台湾间谍，1967年暴动时也关过人。一位前被关者说自己单独囚禁半年，牢房才1.8乘1.2米。",
+    "sources": [
+     "https://gwulo.com/node/890"
+    ],
+    "confidence": "已核"
+   },
+   {
+    "type": "冷知识",
+    "title": "公民村遗址旁的跌打馆，破归破，天天排队",
+    "text": "公民村拆了以后，还留着一间老跌打馆，外表简陋，但多数日子门口都有人排队。作者说它是山脚那片寮屋区仅存的建筑，以前还开过补鞋档和茶楼。",
+    "sources": [
+     "https://gwulo.com/node/890"
+    ],
+    "confidence": "已核"
+   }
+  ],
+  "photos": [
+   {
+    "src": "img/mount-davis-1.jpg",
+    "t": "摩星岭",
+    "cap": "港岛最西边的一座小山，三面是海。",
+    "page": "https://commons.wikimedia.org/wiki/File:Mount_Davis_3.jpg",
+    "credit": "Minghong · CC BY-SA 3.0 · 维基共享资源",
+    "big": "img/big/mount-davis-1.jpg"
+   },
+   {
+    "src": "img/mount-davis-2.jpg",
+    "t": "山顶的炮位",
+    "cap": "一圈圈的混凝土就是当年架大炮的地方，现在长满了树。",
+    "page": "https://commons.wikimedia.org/wiki/File:Mount_Davis_Battery_No.5_gun.jpg",
+    "credit": "Gindrinkersline · CC BY-SA 4.0 · 维基共享资源",
+    "big": "img/big/mount-davis-2.jpg"
+   },
+   {
+    "src": "img/mount-davis-3.jpg",
+    "t": "废弃的营房",
+    "cap": "山上到处是这样的旧军事建筑，可以走进去看。",
+    "page": "https://commons.wikimedia.org/wiki/File:Mount_Davis_Battery_3.jpg",
+    "credit": "Minghong · CC BY-SA 4.0 · 维基共享资源",
+    "big": "img/big/mount-davis-3.jpg"
+   },
+   {
+    "src": "img/mount-davis-4.jpg",
+    "t": "下山的路",
+    "cap": "大部分是这样的水泥车路，对着海一路往下。",
+    "page": "https://commons.wikimedia.org/wiki/File:Mount_Davis_Battery_1.jpg",
+    "credit": "Minghong · CC BY-SA 4.0 · 维基共享资源",
+    "big": "img/big/mount-davis-4.jpg"
+   }
+  ],
+  "thumb": "img/t-mount-davis.jpg",
+  "hook": "港岛最西角的小山，满山废弃炮台，傍晚看日落入海。",
+  "routes": [
+   {
+    "name": "炮台往返",
+    "tag": "经典",
+    "one_line": "从坚尼地城站走上山，探战时炮台，沿路看日落海景。",
+    "route": "坚尼地城站→摩星岭径→摩星岭炮台，原路折返",
+    "distance_km": 6,
+    "hours": 3,
+    "ascent_m": null,
+    "difficulty": 1,
+    "difficulty_why": "沿铺好的车路和石阶上山，坡度不大，新手也能走完。",
+    "transit": "港铁东涌线到香港站，转港岛线到坚尼地城站，从站步行上摩星岭径；也可坐城巴5号到总站再上山。",
+    "transit_min": 65,
+    "back": "原路下山，回坚尼地城站。",
+    "heads_up": "山上有大量荒废军事遗迹，杂草多；天黑前下山，下山后段路灯少，带电筒。炮台是二级历史建筑，别涂鸦破坏。"
+   },
+   {
+    "name": "泳棚日落线",
+    "tag": "看日落",
+    "one_line": "下午上炮台，傍晚下到西环钟声泳棚拍日落。",
+    "route": "坚尼地城站A出口→摩星岭径→炮台→域多利道石阶→钟声泳棚",
+    "distance_km": null,
+    "hours": 3,
+    "ascent_m": null,
+    "difficulty": 1,
+    "difficulty_why": "路线同样是铺好的路和石阶，下山走石阶更快。",
+    "transit": "港铁东涌线到香港站，转港岛线到坚尼地城站，A出口出站即开始走。",
+    "transit_min": 65,
+    "back": "从钟声泳棚沿域多利道步行回坚尼地城站。",
+    "heads_up": "要在天黑前离开山上；泳棚是私人搭建、会晃，假日拍照要排很久，不要一窝蜂挤上去；浪大时不建议下水。"
+   }
+  ]
+ },
+ {
+  "id": "cape-daguilar",
+  "name_zh": "鹤咀",
+  "name_full": "鹤咀",
+  "name_en": "Cape D'Aguilar (Hok Tsui)",
+  "region": "港岛",
+  "lat": 22.2092,
+  "lng": 114.2592,
+  "peak_m": 325,
+  "views": [
+   "海",
+   "岛屿",
+   "奇石"
+  ],
+  "stories": [
+   {
+    "type": "冷知识",
+    "title": "那副鲸鱼骨，是1955年误入维港的小鲸鱼",
+    "text": "鹤咀海洋研究所门口那副鲸鱼骨，据港大海洋所说，是1955年误闯维港的小长须鲸，不到两个月大，大概跟妈妈走散、快饿死了。它花近四天才漂到上环，最后被人道处理，骨头后来立到了鹤咀。",
+    "sources": [
+     "https://www.swims.hku.hk/post/the-story-of-hong-kong-s-whale-on-world-whale-day"
+    ],
+    "confidence": "已核"
+   }
+  ],
+  "photos": [
+   {
+    "src": "img/cape-daguilar-1.jpg",
+    "t": "鹤咀灯塔",
+    "cap": "白色的小灯塔立在崖顶，是香港现存最老的灯塔之一。",
+    "page": "https://commons.wikimedia.org/wiki/File:Cape_D%27Aguilar_Lighthouse1.JPG",
+    "credit": "Chingleung · Public domain · 维基共享资源",
+    "big": "img/big/cape-daguilar-1.jpg"
+   },
+   {
+    "src": "img/cape-daguilar-2.jpg",
+    "t": "海岸保护区",
+    "cap": "走到尽头是这片礁石和海湾，白房子是港大的海洋研究所，鲸鱼骨就在它门口。",
+    "page": "https://commons.wikimedia.org/wiki/File:Cape_D%27Aguilar_Marine_Reserve2.JPG",
+    "credit": "Chingleung · Public domain · 维基共享资源",
+    "big": "img/big/cape-daguilar-2.jpg"
+   },
+   {
+    "src": "img/cape-daguilar-3.jpg",
+    "t": "礁石上的旧碉堡",
+    "cap": "海边还留着战时的机枪堡，可以沿石头走过去。",
+    "page": "https://commons.wikimedia.org/wiki/File:Cape_D%27Aguilar_PB33A.jpg",
+    "credit": "Starcopter · CC BY-SA 4.0 · 维基共享资源",
+    "big": "img/big/cape-daguilar-3.jpg"
+   },
+   {
+    "src": "img/cape-daguilar-4.jpg",
+    "t": "灯塔近看",
+    "cap": "走到跟前是这个样子，门框是一块块石头砌的。",
+    "page": "https://commons.wikimedia.org/wiki/File:Cape_D%27Aguilar_Lighthouse_ph3.jpg",
+    "credit": "Starcopter · CC BY-SA 4.0 · 维基共享资源",
+    "big": "img/big/cape-daguilar-4.jpg"
+   }
+  ],
+  "thumb": "img/t-cape-daguilar.jpg",
+  "hook": "走到港岛东南的尽头，看灯塔、礁石和一副鲸鱼骨。",
+  "routes": [
+   {
+    "name": "鹤咀道平路",
+    "tag": "亲子",
+    "one_line": "大半是平路，看灯塔、蟹洞、雷音洞，新手亲子都行。",
+    "route": "鹤咀站→鹤咀道→灯塔→蟹洞、雷音洞→鹤咀村→大风坳巴士站",
+    "distance_km": 8.5,
+    "hours": 5,
+    "ascent_m": null,
+    "difficulty": 1,
+    "difficulty_why": "大部分沿马路走，坡度小，就是路程长、夏天暴晒。",
+    "transit": "港铁东涌线到香港站，转港岛线到筲箕湾，A3出口坐9 号巴士到「鹤咀」站（约20分钟车程）。",
+    "transit_min": 100,
+    "back": "从鹤咀村走约35分钟回大风坳巴士站，坐9 号巴士回筲箕湾港铁站。",
+    "heads_up": "鹤咀道有车辆出入要靠边；经无线电发射站要走旁边土路；蟹洞一带岩岸别靠近海边；沿途厕所少，鹤咀村有士多。"
+   },
+   {
+    "name": "连登鹤咀山",
+    "tag": "长线",
+    "one_line": "先登鹤咀山，再下灯塔和海岸保护区，走完整个半岛。",
+    "route": "鹤咀站→鹤咀山（约325m）→电台车道→鹤咀灯塔→海岸保护区（雷音洞、蟹洞、鲸鱼骨）→鹤咀村",
+    "distance_km": 10,
+    "hours": 5.5,
+    "ascent_m": null,
+    "difficulty": 2,
+    "difficulty_why": "一落车就上山，路程约10公里，夏天无遮挡，体力消耗比平路线大。",
+    "transit": "港铁东涌线到香港站，转港岛线到筲箕湾，坐9 号巴士到「鹤咀」站（约20分钟车程），再从电箱后入林上山。",
+    "transit_min": 100,
+    "back": "走到鹤咀村，沿车路到回旋处搭车离开；或步行回大风坳坐9 号巴士。",
+    "heads_up": "夏天易中暑；雷暴时不要留在高处山脊；蟹洞岩坡碎石多，下去留意；回程先查好班次。"
+   }
+  ]
+ },
+ {
+  "id": "lion-rock",
+  "name_zh": "狮子山",
+  "name_full": "狮子山",
+  "name_en": "Lion Rock",
+  "region": "九龙近郊",
+  "lat": 22.3531,
+  "lng": 114.1871,
+  "peak_m": 495,
+  "views": [
+   "城市天际线",
+   "山脊",
+   "奇石"
+  ],
+  "stories": [
+   {
+    "type": "冷知识",
+    "title": "狮子山清朝时叫虎头山",
+    "text": "你现在叫它狮子山，清朝时它其实叫虎头山，同一个山头换了一种猛兽。维基说「狮子山」这个名字大概是英国租借新界前后才出现的。从九龙很多角落看过去，它确实像一头伏在那里的狮子，西边那段崖壁就是狮头。",
+    "sources": [
+     "https://zh.wikipedia.org/wiki/獅子山_(香港)",
+     "https://www.hk01.com/article/274402"
+    ],
+    "confidence": "已核"
+   },
+   {
+    "type": "粤语歌",
+    "title": "黄沾一开始不想写《狮子山下》",
+    "text": "那首《狮子山下》，词人黄沾最初是不想写的，嫌「香港精神」这种题目闷，他更爱写情歌，被反复游说才动笔。歌手从头到尾就是罗文。文化研究者吴俊雄的说法是，黄沾下笔时想的是自己 1949 年逃来香港的经历。",
+    "sources": [
+     "https://zh.wikipedia.org/wiki/獅子山下_(歌曲)"
+    ],
+    "confidence": "已核"
+   },
+   {
+    "type": "粤语歌",
+    "title": "陈奕迅在《豪情》里唱过一版改词的《狮子山下》",
+    "text": "陈奕迅和《狮子山下》唯一能查到的交集在电影里：2003 年的《豪情》，他演的阿忠和古天乐演的 Andy 合唱了一版，词改得很荤。只在戏里唱过这一次，不是正式录音。",
+    "sources": [
+     "https://zh.wikipedia.org/wiki/獅子山下_(歌曲)"
+    ],
+    "confidence": "已核"
+   }
+  ],
+  "photos": [
+   {
+    "src": "img/lion-rock-1.jpg",
+    "t": "从九龙看过去",
+    "cap": "远看就是一头伏着的狮子，所以九龙很多地方抬头都认得出它。",
+    "page": "https://commons.wikimedia.org/wiki/File:CX8100_B-LXI_and_Lion_Rock_2025-03-30.jpg",
+    "credit": "British Hker · CC BY 4.0 · 维基共享资源",
+    "big": "img/big/lion-rock-1.jpg"
+   },
+   {
+    "src": "img/lion-rock-2.jpg",
+    "t": "山脊",
+    "cap": "走在狮子背上是这样的：窄窄的山脊，一边是九龙的楼，远处那座高的是飞鹅山。",
+    "page": "https://commons.wikimedia.org/wiki/File:Lion_Rock_and_Kowloon_Peak.jpg",
+    "credit": "Nhk9 · CC BY-SA 4.0 · 维基共享资源",
+    "big": "img/big/lion-rock-2.jpg"
+   },
+   {
+    "src": "img/lion-rock-3.jpg",
+    "t": "山顶望出去",
+    "cap": "整个九龙半岛都在脚下，对岸是港岛。",
+    "page": "https://commons.wikimedia.org/wiki/File:Kowloon_Peninsula_from_Lion_Rock_Summit.jpg",
+    "credit": "Nhk9 · CC BY-SA 4.0 · 维基共享资源",
+    "big": "img/big/lion-rock-3.jpg"
+   }
+  ],
+  "thumb": "img/t-lion-rock.jpg",
+  "hook": "九龙抬头就能看见的那头狮子，站上去整个九龙在脚下。",
+  "routes": [
+   {
+    "name": "经典线",
+    "tag": "经典",
+    "one_line": "乐富上狮子头再走山脊，下到黄大仙，第一次去就走这条。",
+    "route": "乐富站→天马苑→狮子山公园→九龙坳回归亭→狮子头→狮子山最高点(495m)→麦径→沙田坳→慈云山→黄大仙站",
+    "distance_km": 7.7,
+    "hours": 4,
+    "ascent_m": 500,
+    "difficulty": 2,
+    "difficulty_why": "乐富到山顶近 500 米持续上坡，狮子头一段很窄、局部要手脚并用，体力和技术各约 2.5/5。",
+    "transit": "西九龙站步行到柯士甸站，屯马线往乌溪沙方向到何文田站，转观塘线（往调景岭方向）到乐富站 A 出口，再搭专线小巴 53M 到天马苑，或步行上去。",
+    "transit_min": 45,
+    "back": "下到黄大仙站，坐观塘线（往黄埔方向）到何文田，转屯马线回柯士甸站。",
+    "heads_up": "狮子头窄到只容一人，假日要排队；山脊拍照小心，有人因此坠亡；公园里的厕所和饮品机是全程唯一补给点。"
+   },
+   {
+    "name": "回归亭观景",
+    "tag": "轻松",
+    "one_line": "只走到回归亭看九龙，不上狮子头，半天不到，适合带家人。",
+    "route": "乐富站→天马苑→狮子山公园→九龙坳回归亭（原路折返）",
+    "distance_km": null,
+    "hours": 1,
+    "ascent_m": 200,
+    "difficulty": 1,
+    "difficulty_why": "只爬公园到回归亭这一段约 200 米石级，不碰狮子头的窄路，运动鞋也行。",
+    "transit": "西九龙站步行到柯士甸站，屯马线往乌溪沙方向到何文田站，转观塘线（往调景岭方向）到乐富站 A 出口，再搭专线小巴 53M 到天马苑，或步行上去。",
+    "transit_min": 45,
+    "back": "原路下到天马苑，搭 53M 或步行回乐富站，再坐港铁回市区。",
+    "heads_up": "回归亭之后往狮子头那段才是窄路和悬崖，这条线到亭就停；公园里有厕所和饮品机。"
+   }
+  ]
+ },
+ {
+  "id": "fei-ngo-shan",
+  "name_zh": "飞鹅山·自杀崖",
+  "name_full": "飞鹅山·自杀崖",
+  "name_en": "Kowloon Peak (Fei Ngo Shan)",
+  "region": "九龙近郊",
+  "lat": 22.3409,
+  "lng": 114.2232,
+  "peak_m": 603,
+  "views": [
+   "城市天际线",
+   "山脊",
+   "海"
+  ],
+  "stories": [
+   {
+    "type": "粤语歌",
+    "title": "谭咏麟的专辑封套和方丽盈的 MV，都在这一带拍过",
+    "text": "飞鹅山这一带是港式歌星的老布景：谭咏麟 1984 年《爱的根源》的封套，据维基是在东山附近的「飞鹅山观景台」拍的；方丽盈 1988 年的《伤感雨天》MV 则拍在基维尔营地入口。维基特别补了一句，那个观景台其实不在飞鹅山上。",
+    "sources": [
+     "https://zh.wikipedia.org/wiki/飛鵝山"
+    ],
+    "confidence": "已核"
+   },
+   {
+    "type": "冷知识",
+    "title": "小猪石：猪鼻猪耳猪眼都齐",
+    "text": "从飞鹅山观景台沿象山山脊走，在「328 梯级」入口左边有块石头，真的像头猪，猪鼻、猪耳、猪眼都有，叫小猪石。顺带一提，328 不是梯级数，是入口的海拔 328 米。这一段是东洋山象山线，不是自杀崖那条。",
+    "sources": [
+     "https://www.hk01.com/article/265141"
+    ],
+    "confidence": "已核"
+   },
+   {
+    "type": "冷知识",
+    "title": "先有一张国家地理冠军照，才有人知道自杀崖",
+    "text": "很多人是先看到一张照片，才知道有这块悬崖的：2015 年国家地理摄影大赛青年组冠军，作者 Kelvin Yuen。hk01 那组作者后来亲自爬上去，说本人看起来没照片那么霸气。照片会让悬崖显得比实际更险，也更诱人，这就是它成为打卡点的原因之一。",
+    "sources": [
+     "https://www.hk01.com/article/450457"
+    ],
+    "confidence": "已核"
+   }
+  ],
+  "photos": [
+   {
+    "src": "img/fei-ngo-shan-1.jpg",
+    "t": "飞鹅山",
+    "cap": "九龙最高的山，山顶有发射站。这张是从旁边的象山看过去。",
+    "page": "https://commons.wikimedia.org/wiki/File:Kowloon_Peak_in_2020.jpg",
+    "credit": "方畢可 · CC0 · 维基共享资源",
+    "big": "img/big/fei-ngo-shan-1.jpg"
+   },
+   {
+    "src": "img/fei-ngo-shan-2.jpg",
+    "t": "自杀崖",
+    "cap": "就是这几块伸出去的石头，下面直接是九龙的楼。很多人在这里拍照，也是出事最多的地方。",
+    "page": "https://commons.wikimedia.org/wiki/File:Suicide_Wall,_Kowloon_Peak_1.jpg",
+    "credit": "Minghong · CC BY-SA 4.0 · 维基共享资源",
+    "big": "img/big/fei-ngo-shan-2.jpg"
+   },
+   {
+    "src": "img/fei-ngo-shan-3.jpg",
+    "t": "崖上看出去",
+    "cap": "维港和整个九龙东。右边那个人站的位置可以感受一下高度。",
+    "page": "https://commons.wikimedia.org/wiki/File:20190910_140834_HDR.jpg",
+    "credit": "Jaccoob23 · CC BY-SA 4.0 · 维基共享资源",
+    "big": "img/big/fei-ngo-shan-3.jpg"
+   },
+   {
+    "src": "img/fei-ngo-shan-4.jpg",
+    "t": "不爬也能看",
+    "cap": "沿飞鹅山道走，路边就有这样的视野，这是最轻松的看法。",
+    "page": "https://commons.wikimedia.org/wiki/File:Fei_Ngo_Shan_KL.jpeg",
+    "credit": "Shanpeak · CC BY 4.0 · 维基共享资源",
+    "big": "img/big/fei-ngo-shan-4.jpg"
+   }
+  ],
+  "thumb": "img/t-fei-ngo-shan.jpg",
+  "hook": "九龙最高的山，自杀崖那几块石头是最险的打卡点。",
+  "routes": [
+   {
+    "name": "东线上山",
+    "tag": "经典",
+    "one_line": "从清水湾道沿飞鹅山道上，是上飞鹅山最温和的一边。",
+    "route": "清水湾道→飞鹅山道→飞鹅山顶一带（原路或环线回）",
+    "distance_km": 5.4,
+    "hours": 2.3,
+    "ascent_m": 460,
+    "difficulty": 2,
+    "difficulty_why": "东侧是四条上山路里最温和的，但仍有约 460 米爬升，山顶一带碎石陡坡，要有体力和防滑鞋。",
+    "transit": "西九龙站步行到柯士甸站，屯马线往乌溪沙方向到钻石山站，转搭巴士 91 号到清水湾道（Good Hope 学校附近）下车，再沿飞鹅山道步行上去。",
+    "transit_min": 60,
+    "back": "原路下到清水湾道，搭 91 号回钻石山站，再转屯马线回柯士甸站。",
+    "heads_up": "巴士不上飞鹅山道，要在清水湾道下车再走一段路上去；风大、雨后湿滑就别上山顶一带。"
+   },
+   {
+    "name": "倚天脊连走",
+    "tag": "进阶",
+    "one_line": "从彩虹站直上倚天脊，连走象山、东洋山，体力好的人玩。",
+    "route": "彩虹站 C2→永定道→平定道→札山道→倚天脊→象山→东山→东洋山→麦径第4段→石芽背→黄泥头",
+    "distance_km": 8.5,
+    "hours": 4.5,
+    "ascent_m": 799,
+    "difficulty": 3,
+    "difficulty_why": "倚天脊没有官方石级，约 900 米要爬升 360 米，全程累计爬升近 800 米，沿途没有补给。",
+    "transit": "西九龙站步行到柯士甸站，屯马线往乌溪沙方向到钻石山站，转观塘线（往调景岭方向）到彩虹站 C2 出口，再走去札山道上山。",
+    "transit_min": 40,
+    "back": "黄泥头公共运输交汇处搭 86 号到美孚，转屯马线回柯士甸站（也可搭 83K 到沙田市中心）。",
+    "heads_up": "这条线不登飞鹅山顶，在接近山顶处转去象山；倚天脊容易走错进鹅肚栈道，象山一带岔路多，要带地图；全程没有水源，自备食水。"
+   },
+   {
+    "name": "自杀崖",
+    "tag": "看日落",
+    "one_line": "走日落脊攀上自杀崖，景和险都是顶级，只给有经验的人。",
+    "route": "飞鹅山1号→天鹰石→鹦鹉咀石→自杀崖（往返）",
+    "distance_km": null,
+    "hours": 4,
+    "ascent_m": null,
+    "difficulty": 3,
+    "difficulty_why": "浮沙碎石的陡坡，约 45 度的窄崖壁，要拉绳爬一个多小时，新手勿试。",
+    "transit": "西九龙站步行到柯士甸站，屯马线往乌溪沙方向到钻石山站，转搭巴士 91 号到清水湾道，在飞鹅山1号一带下车起步。",
+    "transit_min": 60,
+    "back": "原路下撤到清水湾道，搭 91 号回钻石山站，再转屯马线回柯士甸站。",
+    "heads_up": "自杀崖是意外黑点，崖边没有围栏，拍照别站边上；路不好认，最好跟有经验的人；旧绳索风化，每一步都要自己检查；恐高、风大、湿滑都别去。"
+   }
+  ]
+ },
+ {
+  "id": "devils-peak",
+  "name_zh": "魔鬼山",
+  "name_full": "魔鬼山（鲤鱼门）",
+  "name_en": "Devil's Peak",
+  "region": "九龙近郊",
+  "lat": 22.2939,
+  "lng": 114.2439,
+  "peak_m": 222,
+  "views": [
+   "海",
+   "城市天际线",
+   "岛屿"
+  ],
+  "stories": [
+   {
+    "type": "冷知识",
+    "title": "魔鬼山当过海盗的瞭望台",
+    "text": "英国人 1898 年租借新界后，才选了这座山修炮台。在那之前，据英文维基，19 世纪这里被本地海盗占着，用来控制鲤鱼门这条进维港的水道。炮台不是平白无故修在这里，是因为这个位置谁占了谁就卡住了航道。",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Devil's_Peak,_Hong_Kong"
+    ],
+    "confidence": "已核"
+   },
+   {
+    "type": "冷知识",
+    "title": "三个名字，只有「魔鬼」说不清来历",
+    "text": "这座山有三个名字：官方叫炮台山，最早叫鸡婆山，大家嘴里是魔鬼山。炮台和鸡婆都说得通，唯独「魔鬼」从哪来，查了几份资料都没解释。路上要是有人讲得头头是道，先当他随口一说。",
+    "sources": [
+     "https://www.hk01.com/即時體育/913847/油塘行山-鯉魚門心願樹-石礦場打卡-登魔鬼山初行者不宜走捷徑",
+     "https://zh.wikipedia.org/wiki/魔鬼山"
+    ],
+    "confidence": "已核"
+   }
+  ],
+  "photos": [
+   {
+    "src": "img/devils-peak-1.jpg",
+    "t": "魔鬼山",
+    "cap": "山不高，守着鲤鱼门这条进维港的水道。",
+    "page": "https://commons.wikimedia.org/wiki/File:Devil%27s_Peak,_Hong_Kong.JPG",
+    "credit": "Mk2010 · CC BY-SA 3.0 · 维基共享资源",
+    "big": "img/big/devils-peak-1.jpg"
+   },
+   {
+    "src": "img/devils-peak-2.jpg",
+    "t": "山顶的堡垒",
+    "cap": "顶上是英军留下的石砌工事，可以沿这些石级钻进去走一圈。",
+    "page": "https://commons.wikimedia.org/wiki/File:Devil%27s_Peak_Redoubt_03.JPG",
+    "credit": "Gindrinkersline · CC BY-SA 3.0 · 维基共享资源",
+    "big": "img/big/devils-peak-2.jpg"
+   },
+   {
+    "src": "img/devils-peak-3.jpg",
+    "t": "路上看对岸",
+    "cap": "对面就是港岛东的西湾河、杏花邨一带，中间这段海就是鲤鱼门。",
+    "page": "https://commons.wikimedia.org/wiki/File:Devil%27s_Peak_hiking_trail.jpg",
+    "credit": "Free gems 6 at Chinese Wikip · CC BY-SA 4.0 · 维基共享资源",
+    "big": "img/big/devils-peak-3.jpg"
+   },
+   {
+    "src": "img/devils-peak-4.jpg",
+    "t": "山腰的炮台",
+    "cap": "山腰还有一组炮台遗迹，从高处看是这样的。",
+    "page": "https://commons.wikimedia.org/wiki/File:Gough_Battery.JPG",
+    "credit": "Gindrinkersline · CC BY-SA 3.0 · 维基共享资源",
+    "big": "img/big/devils-peak-4.jpg"
+   }
+  ],
+  "thumb": "img/t-devils-peak.jpg",
+  "hook": "守着鲤鱼门的小山，顶上有座可以钻进去的旧堡垒。",
+  "routes": [
+   {
+    "name": "经典线",
+    "tag": "经典",
+    "one_line": "油塘出发，过鲤鱼门渔村和石矿场再上魔鬼山，新手半天走完。",
+    "route": "油塘站 A2→三家村→鲤鱼门灯塔→石矿场→马背村→石级到华人永远坟场路→麦径第3段→炮台山（魔鬼山）→高超道→油塘",
+    "distance_km": 5.5,
+    "hours": 2,
+    "ascent_m": null,
+    "difficulty": 2,
+    "difficulty_why": "路程短，但山上是持续石级上坡；登顶的捷径比较险，初行者别走。",
+    "transit": "西九龙站步行到柯士甸站，屯马线往乌溪沙方向到何文田站，转观塘线（往调景岭方向）到油塘站 A2 出口。",
+    "transit_min": 45,
+    "back": "从高超道下山回到油塘站，观塘线（往黄埔方向）到何文田，转屯马线回柯士甸站。",
+    "heads_up": "登顶捷径湿滑、对初行者危险，雨天别走；沿途要穿过居民区，保持安静；下午早点下山。"
+   },
+   {
+    "name": "炮台探险线",
+    "tag": "进阶",
+    "one_line": "鲤鱼门石矿场加砵甸乍炮台，有一段要手脚并用，喜欢遗迹的人走。",
+    "route": "油塘站 A2→鲤鱼门牌坊→海鲜街→鲤鱼门灯塔→马环村新防波堤→天后宫→石矿场→绳索陡坡→观测站→探照灯工事→砵甸乍炮台（原路或经魔鬼山返回）",
+    "distance_km": 6.5,
+    "hours": 4,
+    "ascent_m": null,
+    "difficulty": 2,
+    "difficulty_why": "登砵甸乍炮台约 15 分钟要手脚并用，加上石矿场的绳索陡坡，体力和技术各约 2/5。",
+    "transit": "西九龙站步行到柯士甸站，屯马线往乌溪沙方向到何文田站，转观塘线（往调景岭方向）到油塘站 A2 出口，沿茶果岭道走约 5 分钟到鲤鱼门牌坊。",
+    "transit_min": 45,
+    "back": "回到油塘站，观塘线（往黄埔方向）到何文田，转屯马线回柯士甸站。",
+    "heads_up": "穿行山鞋、戴手套；部分建筑已倒塌，室内弹药库危险；村里有狗，天黑后别单独走；夏天雨后泥泞，建议秋冬去。"
+   }
+  ]
+ },
+ {
+  "id": "garden-hill",
+  "name_zh": "嘉顿山",
+  "name_full": "嘉顿山（深水埗）",
+  "name_en": "Garden Hill (Nam Mo Shan)",
+  "region": "九龙近郊",
+  "lat": 22.3365,
+  "lng": 114.1636,
+  "peak_m": 91,
+  "views": [
+   "城市天际线",
+   "日落",
+   "夜景"
+  ],
+  "stories": [
+   {
+    "type": "影视",
+    "title": "港剧港片的老外景",
+    "text": "嘉顿山是港产片的老熟人：80、90 年代的《喋血街头》《一本漫画闯天涯》、港台剧《性本善》、无线《男儿本色》都在这拍过。近年的《怒火街头》《十八年后的终极告白》《逆天奇案2》也来过。旧片里还能看到如今已拆掉的行车径和飞机信号灯塔。",
+    "sources": [
+     "https://zh.wikipedia.org/wiki/嘉頓山"
+    ],
+    "confidence": "已核"
+   },
+   {
+    "type": "冷知识",
+    "title": "「嘉顿山」不是正式名字，古称麒麟山",
+    "text": "这座山正式叫喃呒山，古称麒麟山，旧志有一句「山上昔有石如麒麟，故得是名也」。现在人人叫的嘉顿山，是因为山脚那座嘉顿面包厂，是约定俗成的叫法，政府没有正式认可，公众地图上连山名都不标。",
+    "sources": [
+     "https://zh.wikipedia.org/wiki/嘉頓山"
+    ],
+    "confidence": "已核"
+   }
+  ],
+  "photos": [
+   {
+    "src": "img/garden-hill-1.jpg",
+    "t": "就这么一座小山",
+    "cap": "夹在深水埗的楼中间的一个小山包，十几分钟就上去了。",
+    "page": "https://commons.wikimedia.org/wiki/File:Garden_hill_2017.jpg",
+    "credit": "Samsui300 · CC BY-SA 4.0 · 维基共享资源",
+    "big": "img/big/garden-hill-1.jpg"
+   },
+   {
+    "src": "img/garden-hill-2.jpg",
+    "t": "白天",
+    "cap": "上面看到的是这个：一层叠一层的旧楼，很深水埗。",
+    "page": "https://commons.wikimedia.org/wiki/File:HK_Sham_Shui_Po_Tai_Po_Road_%E6%A8%82%E5%B9%B4%E8%8A%B1%E5%9C%92_Cronin_Garden_Towers.JPG",
+    "credit": "Wueifodo · CC BY-SA 3.0 · 维基共享资源",
+    "big": "img/big/garden-hill-2.jpg"
+   },
+   {
+    "src": "img/garden-hill-3.jpg",
+    "t": "晚上",
+    "cap": "大家主要是来看这个的。街灯亮起来以后，脚下是一整片发光的街道。",
+    "page": "https://commons.wikimedia.org/wiki/File:%E5%98%89%E9%A0%93%E5%B1%B1%E5%A4%9C%E6%99%AF_Garden_Hill_Night_Scene_(1),_2018.jpg",
+    "credit": "Lord Jaraxxus · CC BY-SA 4.0 · 维基共享资源",
+    "big": "img/big/garden-hill-3.jpg"
+   },
+   {
+    "src": "img/garden-hill-4.jpg",
+    "t": "上山口：美荷楼",
+    "cap": "从这栋橙色的旧屋邨楼（现在是青年旅舍）后面上山。",
+    "page": "https://commons.wikimedia.org/wiki/File:Mei_Ho_House_in_2024.jpg",
+    "credit": "姒姓賢寧 · CC BY 4.0 · 维基共享资源",
+    "big": "img/big/garden-hill-4.jpg"
+   }
+  ],
+  "thumb": "img/t-garden-hill.jpg",
+  "hook": "深水埗楼缝里的小山包，十五分钟上去看旧区万家灯火。",
+  "routes": [
+   {
+    "name": "美荷楼上山",
+    "tag": "看夜景",
+    "one_line": "美荷楼旁上山，二十分钟登顶，傍晚看日落和夜景。",
+    "route": "石硖尾站 A 出口→窝仔街→白田街→巴域街→美荷楼旁上山口→嘉顿山顶（原路折返）",
+    "distance_km": null,
+    "hours": 1,
+    "ascent_m": null,
+    "difficulty": 1,
+    "difficulty_why": "山只有 90 多米，从美荷楼后沿石级上，约 15 分钟到顶，运动鞋就行。",
+    "transit": "西九龙站步行到柯士甸站，屯马线往乌溪沙方向到何文田站，转观塘线（往调景岭方向）到石硖尾站 A 出口。",
+    "transit_min": 30,
+    "back": "原路下山到石硖尾站，观塘线（往黄埔方向）到何文田，转屯马线回柯士甸站。",
+    "heads_up": "山上没路灯，看夜景要带电筒；有网友留言说山上治安一般，别太晚落单。"
+   }
+  ]
+ },
+ {
+  "id": "kam-shan",
+  "name_zh": "金山（马骝山）",
+  "name_full": "金山郊野公园（马骝山·九龙水塘）",
+  "name_en": "Kam Shan Country Park (Monkey Hill)",
+  "region": "九龙近郊",
+  "lat": 22.3519,
+  "lng": 114.1535,
+  "peak_m": 369,
+  "views": [
+   "水塘"
+  ],
+  "stories": [
+   {
+    "type": "冷知识",
+    "title": "这么多猴子是怎么来的：几个版本，没有定论",
+    "text": "金山为什么叫马骝山？一个说法是当年建九龙水塘，怕山上有毒的牛眼马钱掉进水里污染食水，就放猴子来吃。另一个说法是 1920 年有位陈姓水手把外国带回的猴子放生。几个版本都有人讲，维基也没有定论，当作传说听就好。",
+    "sources": [
+     "https://zh.wikipedia.org/wiki/金山郊野公園",
+     "https://en.wikipedia.org/wiki/Kam_Shan_Country_Park"
+    ],
+    "confidence": "已核"
+   },
+   {
+    "type": "冷知识",
+    "title": "入口有猴子纪念像，沿路还有给猴子做绝育的大铁笼",
+    "text": "金山入口立着一座猴子纪念像，部分路牌也画成猴子。沿路能看到渔护署用来给猴子做绝育的大铁笼。喂猴 1999 年就被禁，2006 年起开始绝育，维基说到 2011 年 8 月已有七成以上避孕或绝育。想看猴子，这里不用找。",
+    "sources": [
+     "https://fitz.hk/?p=62180",
+     "https://zh.wikipedia.org/wiki/金山郊野公園"
+    ],
+    "confidence": "已核"
+   }
+  ],
+  "photos": [
+   {
+    "src": "img/kam-shan-1.jpg",
+    "t": "入口",
+    "cap": "看到这块牌子就到了，下巴士走几步。",
+    "page": "https://commons.wikimedia.org/wiki/File:HK_KamShanCountryPark_Sign.JPG",
+    "credit": "Chong Fat · CC BY-SA 3.0 · 维基共享资源",
+    "big": "img/big/kam-shan-1.jpg"
+   },
+   {
+    "src": "img/kam-shan-2.jpg",
+    "t": "猴子",
+    "cap": "到处都是，就这样坐在石级上看你。",
+    "page": "https://commons.wikimedia.org/wiki/File:In_repose_(8551390668).jpg",
+    "credit": "istolethetv · CC BY 2.0 · 维基共享资源",
+    "big": "img/big/kam-shan-2.jpg"
+   },
+   {
+    "src": "img/kam-shan-3.jpg",
+    "t": "九龙副水塘的坝",
+    "cap": "下过雨来，能看到水从坝上漫下来。",
+    "page": "https://commons.wikimedia.org/wiki/File:Kowloon_Byewash_Reservoir_201707.jpg",
+    "credit": "Wpcpey · CC BY-SA 4.0 · 维基共享资源",
+    "big": "img/big/kam-shan-3.jpg"
+   },
+   {
+    "src": "img/kam-shan-4.jpg",
+    "t": "告示板上也有",
+    "cap": "别喂、别拎塑料袋、别对视。告示板顶上那只就在示范。",
+    "page": "https://commons.wikimedia.org/wiki/File:Not_bothered_(8550295465).jpg",
+    "credit": "istolethetv · CC BY 2.0 · 维基共享资源",
+    "big": "img/big/kam-shan-4.jpg"
+   }
+  ],
+  "thumb": "img/t-kam-shan.jpg",
+  "hook": "绕着水塘走的平路，沿途全是猴子。",
+  "routes": [
+   {
+    "name": "水塘环线",
+    "tag": "轻松",
+    "one_line": "绕四个水塘一圈，几乎平路，主要是看猴子，适合带家人。",
+    "route": "金山郊野公园入口→九龙副水塘→九龙接收水塘→石梨贝水塘→九龙水塘（顺时针环行）",
+    "distance_km": 5.4,
+    "hours": 3,
+    "ascent_m": null,
+    "difficulty": 1,
+    "difficulty_why": "沿水塘边走，上落坡幅不大，路况好走，家庭可以走。",
+    "transit": "西九龙站步行到柯士甸站，屯马线往屯门方向到美孚站，转荃湾线（往荃湾方向）到荔枝角站，搭巴士 72 号到石梨贝水塘站（也可从太子站搭 81 号）。",
+    "transit_min": 55,
+    "back": "石梨贝水塘站搭 81 号或 72 号回旺角、太子或荔枝角一带，再转港铁回柯士甸站。",
+    "heads_up": "猴子多且不怕人，会抢塑料袋：别拿袋子、别在猴子面前吃东西、别对视、别喂别摸；带够水和防晒。"
+   },
+   {
+    "name": "麦径六段",
+    "tag": "经典",
+    "one_line": "走麦径最短最轻松的一段，从水塘走到城门水塘，一路单程。",
+    "route": "大埔公路→九龙水塘主坝→金山路→石梨贝水塘→孖指径山路（经城门碉堡）→城门水塘",
+    "distance_km": 4.6,
+    "hours": 1.5,
+    "ascent_m": null,
+    "difficulty": 1,
+    "difficulty_why": "全段海拔不超过 300 米，是麦理浩径里起伏最小、最轻松的一段。",
+    "transit": "西九龙站步行到柯士甸站，屯马线往屯门方向到美孚站，转荃湾线（往荃湾方向）到荔枝角站，搭巴士 72 号（或太子站搭 81 号）到大埔公路九龙水塘一带。",
+    "transit_min": 55,
+    "back": "城门水塘步行到梨木树邨搭巴士，或在菠萝坝搭小巴 82 号到荃湾，再转港铁回柯士甸站。",
+    "heads_up": "猴子很多，不要拿塑料袋和食物；金山路有车，公众假期禁止公众车辆驶入；城门碉堡里面路线复杂，别随便进去。"
+   }
+  ]
+ },
+ {
+  "id": "tai-mo-shan",
+  "name_zh": "大帽山",
+  "name_full": "大帽山",
+  "name_en": "Tai Mo Shan",
+  "region": "九龙近郊",
+  "lat": 22.4101,
+  "lng": 114.1246,
+  "peak_m": 957,
+  "views": [
+   "山脊",
+   "城市天际线",
+   "日落"
+  ],
+  "stories": [
+   {
+    "type": "冷知识",
+    "title": "2016 年零下 6 度，一堆人上山看冰，结果被困",
+    "text": "2016 年 1 月 24 日寒潮，大帽山最低到零下 6 度，一大批人跑上去看难得的结冰。路面冻成溜冰场，逾百人被困，111 人获救，45 人送院。停车场的车身挂满冰柱成了打卡点，有人干脆像企鹅一样坐着滑下山。",
+    "sources": [
+     "https://www.hk01.com/天气/60315916/大帽山负6度10周年-附片-2016超强寒潮-观结冰市民屁股瀡落山"
+    ],
+    "confidence": "已核"
+   },
+   {
+    "type": "冷知识",
+    "title": "大帽山的名字，和它的另外两个叫法",
+    "text": "大帽山因形如古时冠帽得名，《新安县志》有记。民间叫它大雾山，清末《香港杂记》又写作大磨山。这座山每年三四月雾最浓，全年有 103 天算寒冷天，叫大雾山倒是名副其实。",
+    "sources": [
+     "https://zh.wikipedia.org/wiki/大帽山"
+    ],
+    "confidence": "已核"
+   },
+   {
+    "type": "冷知识",
+    "title": "山上有全港海拔最高的篮球场",
+    "text": "hk01 那篇游记提到，大帽山上有一个篮球场，作者说是香港海拔最高的。另外茶水亭的「莲姐」已成了本地地标，不少山友上去都会和她合影。真要比拼，九龙这边没人高得过它。",
+    "sources": [
+     "https://www.hk01.com/即時體育/311681/大帽山行山路線-行馬路登頂最簡單-看日出日落觀雲海勝地-經鉛礦坳落大埔"
+    ],
+    "confidence": "已核"
+   }
+  ],
+  "photos": [
+   {
+    "src": "img/tai-mo-shan-1.jpg",
+    "t": "山顶的白球",
+    "cap": "香港最高点。山顶那些白球是天文台的雷达站，人只能走到闸口为止。",
+    "page": "https://commons.wikimedia.org/wiki/File:R38943400718_Tai_Mo_Shan_Road_(%E5%A4%A7%E5%B8%BD%E5%B1%B1%E9%81%93),_and_Tai_Mo_Shan_peak_in_distance.JPG",
+    "credit": "C J B Scholten at English Wi · CC BY 2.5 · 维基共享资源",
+    "big": "img/big/tai-mo-shan-1.jpg"
+   },
+   {
+    "src": "img/tai-mo-shan-2.jpg",
+    "t": "上山的路",
+    "cap": "主要走这条盘山车路，一圈一圈绕上去，坡不陡但很长。",
+    "page": "https://commons.wikimedia.org/wiki/File:R38943437917_Upper_section_of_Tai_Mo_Shan_Road_meandering_up_the_mountain.JPG",
+    "credit": "C J B Scholten at English Wi · CC BY 2.5 · 维基共享资源",
+    "big": "img/big/tai-mo-shan-2.jpg"
+   },
+   {
+    "src": "img/tai-mo-shan-3.jpg",
+    "t": "发夹弯",
+    "cap": "路上最出名的一个弯，很多人专门来这里看云海和日出。",
+    "page": "https://commons.wikimedia.org/wiki/File:TaiMoShan1.jpg",
+    "credit": "山民主義 · CC BY-SA 4.0 · 维基共享资源",
+    "big": "img/big/tai-mo-shan-3.jpg"
+   }
+  ],
+  "thumb": "img/t-tai-mo-shan.jpg",
+  "hook": "香港最高的山，沿车路一圈圈绕上去，看云海和芒草。",
+  "routes": [
+   {
+    "name": "碗窑线",
+    "tag": "经典",
+    "one_line": "走马路上香港最高峰，再经铅矿坳下大埔，不走回头路。",
+    "route": "荃锦坳→大帽山道→扶轮公园→茶水亭→游客中心→闸口→四方亭→麦径第7段→铅矿坳→碗窑",
+    "distance_km": 12,
+    "hours": 5,
+    "ascent_m": 500,
+    "difficulty": 2,
+    "difficulty_why": "荃锦坳上最高可达处约 500 米持续上坡，主要走马路；难在长和天气多变，不在陡，体力约 3/5。",
+    "transit": "西九龙站步行到柯士甸站，屯马线往屯门方向到荃湾西站，转搭九巴 51 号（约 20 分钟）到郊野公园站，沿荃锦公路走到大帽山道。",
+    "transit_min": 50,
+    "back": "碗窑搭小巴 23K 到大埔墟站，东铁线往大围方向到大围，转屯马线往屯门方向回柯士甸站。",
+    "heads_up": "天气极不稳定，三四月雾最浓、冬季会结冰，带风褛；最后的补给点是茶水亭；山顶是禁区，普通人最高到约 920 米；上山的马路车多，周末尤其要靠边走；铅矿坳有猴子抢过食物。"
+   },
+   {
+    "name": "原路折返",
+    "tag": "轻松",
+    "one_line": "走马路上山，到顶后原路下，半天搞定，想先试试大帽山选这条。",
+    "route": "荃锦坳→大帽山道→扶轮公园→茶水亭→游客中心→闸口附近最高可达处（原路折返）",
+    "distance_km": null,
+    "hours": 3,
+    "ascent_m": 500,
+    "difficulty": 2,
+    "difficulty_why": "上山约 500 米，全程走马路，没有技术难度，主要是体力和天气。",
+    "transit": "西九龙站步行到柯士甸站，屯马线往屯门方向到荃湾西站，转搭九巴 51 号（约 20 分钟）到郊野公园站，沿荃锦公路走到大帽山道。",
+    "transit_min": 50,
+    "back": "原路下到荃锦坳，搭巴士 51 号回荃湾西站，再转屯马线回柯士甸站。",
+    "heads_up": "上山快的不到 1 小时，一家大小慢行约 2 小时；其余提醒同样：雾大、冬天结冰、马路车多、补给点只有茶水亭。"
+   }
+  ]
+ },
+ {
+  "id": "needle-grass-hill",
+  "name_zh": "针山·草山",
+  "name_full": "针山—草山（城门水塘）",
+  "name_en": "Needle Hill & Grassy Hill (Shing Mun)",
+  "region": "九龙近郊",
+  "lat": 22.3869,
+  "lng": 114.1606,
+  "peak_m": 646,
+  "views": [
+   "山脊",
+   "水塘",
+   "城市天际线"
+  ],
+  "stories": [
+   {
+    "type": "冷知识",
+    "title": "针山底下挖过钨矿，挖了快三十年",
+    "text": "针山看着只是座长满石级的山，其实 1935 年在山上发现过黑钨矿（钨矿的一种），从 1938 年一直采到 1967 年。矿现在废弃了。路过的时候你脚下是花岗岩，下面当年是有人天天下去挖的。",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Needle_Hill"
+    ],
+    "confidence": "已核"
+   },
+   {
+    "type": "冷知识",
+    "title": "针山原名「尖山峒」，是客家话把尖听成了针",
+    "text": "针山原名尖山峒，客家话里「尖」和「针」读音接近，后来被写成了针；因为靠近城门谷，也叫城门尖。至于英文维基说它「峰顶像针」，两种说法并存，哪个是真的没有定论。",
+    "sources": [
+     "https://zh.wikipedia.org/wiki/針山",
+     "https://en.wikipedia.org/wiki/Needle_Hill"
+    ],
+    "confidence": "已核"
+   }
+  ],
+  "photos": [
+   {
+    "src": "img/needle-grass-hill-1.jpg",
+    "t": "城门水塘",
+    "cap": "爬高以后回头看，起点的水塘在脚下。",
+    "page": "https://commons.wikimedia.org/wiki/File:Shing_Mun_Reservoir_1.jpg",
+    "credit": "Minghong · CC BY-SA 4.0 · 维基共享资源",
+    "big": "img/big/needle-grass-hill-1.jpg"
+   },
+   {
+    "src": "img/needle-grass-hill-2.jpg",
+    "t": "针山顶",
+    "cap": "532 米，四面没有遮挡，夏天会很晒。",
+    "page": "https://commons.wikimedia.org/wiki/File:Peak_of_Needle_Hill.jpg",
+    "credit": "Starcopter · CC BY-SA 4.0 · 维基共享资源",
+    "big": "img/big/needle-grass-hill-2.jpg"
+   },
+   {
+    "src": "img/needle-grass-hill-3.jpg",
+    "t": "草山顶",
+    "cap": "646 米，测量柱立在一块大石头上。",
+    "page": "https://commons.wikimedia.org/wiki/File:Grassy_Hill_(Hong_Kong)_02.jpg",
+    "credit": "Underwaterbuffalo · CC BY-SA 4.0 · 维基共享资源",
+    "big": "img/big/needle-grass-hill-3.jpg"
+   },
+   {
+    "src": "img/needle-grass-hill-4.jpg",
+    "t": "水塘边",
+    "cap": "起点和终点附近是这样的水边林地，可以歇一歇。",
+    "page": "https://commons.wikimedia.org/wiki/File:2013-04-28_DCHome_Trip_Shing_Mun_Reservoir_(77)_(8692127280).jpg",
+    "credit": "Pacific Chillino from Hong K · CC BY-SA 2.0 · 维基共享资源",
+    "big": "img/big/needle-grass-hill-4.jpg"
+   }
+  ],
+  "thumb": "img/t-needle-grass-hill.jpg",
+  "hook": "两千级石阶上针山再翻草山，很扎实的一段。",
+  "routes": [
+   {
+    "name": "针草连走",
+    "tag": "长线",
+    "one_line": "城门水塘上针山、过草山，下到碗窑，大埔那头出来，体力活。",
+    "route": "城门水塘烧烤场→城门主坝→针山(532m)→针草坳→草山(646m)→铅矿坳→碗窑",
+    "distance_km": 10,
+    "hours": 5,
+    "ascent_m": null,
+    "difficulty": 3,
+    "difficulty_why": "上针山初段约 2000 级石级要爬至少一小时，山顶没遮挡，下山石级高低不一又陡；体力约 3.5/5，路径清晰不易迷路。",
+    "transit": "西九龙站步行到柯士甸站，屯马线往屯门方向到荃湾西站，再到荃湾兆和街搭绿色小巴 82 号到菠萝坝，步行约 15 分钟到城门水塘烧烤场。",
+    "transit_min": 75,
+    "back": "碗窑搭小巴 23K 到大埔墟站，东铁线往大围方向到大围，转屯马线往屯门方向回柯士甸站。",
+    "heads_up": "针山顶几乎没遮挡，夏天容易中暑，秋凉去更合适；烧烤场是上山前最后补给点；落针山的石级两边没扶手；铅矿坳到碗窑下坡陡、乱石多，膝盖吃力；铅矿坳有猴子，别摊开吃东西；起点终点都没有直达公共交通，要留接驳时间。"
+   }
+  ]
+ },
+ {
+  "id": "ma-on-shan-tiu-shau-ngam",
+  "name_zh": "马鞍山·吊手岩",
+  "name_full": "马鞍山·吊手岩（经大金钟、昂平）",
+  "name_en": "Ma On Shan via Tiu Shau Ngam, Tai Kam Chung & Ngong Ping",
+  "region": "西贡新界",
+  "lat": 22.4089,
+  "lng": 114.2517,
+  "peak_m": 702,
+  "views": [
+   "山脊",
+   "海"
+  ],
+  "stories": [
+   {
+    "type": "冷知识",
+    "title": "昂平像个没有控制塔的机场",
+    "text": "有人在一个周日上昂平，看见遥控飞机、滑翔伞、风筝和航拍机同时在天上转，说自己「宛如到访机场」，还半开玩笑建议假日这里要设个控制塔。香港人把周末的天空也玩得很挤，大家在草坡上拍照，滑翔伞就在头顶一个个降落。",
+    "sources": [
+     "https://www.hk01.com/即時體育/60218277/01山記-馬鞍山昂平宛如飛機場-升降繁忙的低空消閒經濟中心"
+    ],
+    "confidence": "已核"
+   },
+   {
+    "type": "冷知识",
+    "title": "大金钟又叫金字塔山，昂平上还有牛",
+    "text": "大金钟远看有几分像金字塔，所以也有人叫它金字塔山。昂平这片高原草坡上是有牛的，所以走路要看脚下，有牛粪。傍晚太阳斜照，整片草原会变金黄色，夜里零星有萤火虫。听起来不像在香港，其实就在马鞍山上面。",
+    "sources": [
+     "https://www.hk01.com/article/449996",
+     "https://www.dcfever.com/column/read.php?id=4288"
+    ],
+    "confidence": "已核"
+   }
+  ],
+  "photos": [
+   {
+    "src": "img/ma-on-shan-tiu-shau-ngam-1.jpg",
+    "t": "从海边看马鞍山",
+    "cap": "山顶中间凹下去那一段就是「马鞍」。",
+    "page": "https://commons.wikimedia.org/wiki/File:HK_KamFungCourt.JPG",
+    "credit": "Chong Fat · Public domain · 维基共享资源",
+    "big": "img/big/ma-on-shan-tiu-shau-ngam-1.jpg"
+   },
+   {
+    "src": "img/ma-on-shan-tiu-shau-ngam-2.jpg",
+    "t": "吊手岩",
+    "cap": "这种要抓着绳子手脚并用的石坡就是吊手岩，也是这条路危险的地方。",
+    "page": "https://commons.wikimedia.org/wiki/File:%E5%90%8A%E6%89%8B%E5%B2%A9.JPG",
+    "credit": "Kyosar.cheung · CC BY-SA 4.0 · 维基共享资源",
+    "big": "img/big/ma-on-shan-tiu-shau-ngam-2.jpg"
+   },
+   {
+    "src": "img/ma-on-shan-tiu-shau-ngam-3.jpg",
+    "t": "往大金钟的山脊",
+    "cap": "过了最难的一段，后面是这样的草坡山脊，尖的那座是大金钟。",
+    "page": "https://commons.wikimedia.org/wiki/File:Pyramid_Hill_(Hong_Kong)_01.jpg",
+    "credit": "Underwaterbuffalo · CC BY-SA 4.0 · 维基共享资源",
+    "big": "img/big/ma-on-shan-tiu-shau-ngam-3.jpg"
+   },
+   {
+    "src": "img/ma-on-shan-tiu-shau-ngam-4.jpg",
+    "t": "昂平",
+    "cap": "最后下到这片大草坡，下面是西贡的海。滑翔伞就是从这里飞的。",
+    "page": "https://commons.wikimedia.org/wiki/File:Ngong_Ping_Plateau_and_Sai_Kung.jpg",
+    "credit": "IndentFirstParagraph · CC BY-SA 4.0 · 维基共享资源",
+    "big": "img/big/ma-on-shan-tiu-shau-ngam-4.jpg"
+   }
+  ],
+  "thumb": "img/t-ma-on-shan-tiu-shau-ngam.jpg",
+  "hook": "上面是一片大草坡，可以轻松上去吹风，也可以手脚并用爬吊手岩。",
+  "routes": [
+   {
+    "name": "昂平轻松线",
+    "tag": "轻松",
+    "one_line": "马鞍山村走石阶上昂平草原，看大金钟和滑翔伞，原路回。",
+    "route": "马鞍山村→马鞍山郊游径石阶→昂平高原，原路折返",
+    "distance_km": 4,
+    "hours": 2.5,
+    "ascent_m": 150,
+    "difficulty": 1,
+    "difficulty_why": "单程约2公里、上山不到1小时，全是石阶，没有手脚并用的路段，运动鞋也行。",
+    "transit": "西九龙站步行至柯士甸站，乘港铁屯马线到马鞍山站（新港城），转乘村巴 NR84 到马鞍山村；NR84 每天只有约8班，出发前要查时间表。",
+    "transit_min": 100,
+    "back": "原路下到马鞍山村，乘 NR84 回新港城/马鞍山站，再乘屯马线回市区。",
+    "heads_up": "昂平没有商店，水和吃的要自备；草原有牛群，保持距离；下山时村里很难叫到的士，别错过村巴。"
+   },
+   {
+    "name": "吊手岩进阶线",
+    "tag": "进阶",
+    "one_line": "过吊手岩登马鞍山再下昂平，刺激但新手别碰。",
+    "route": "马鞍山郊野公园烧烤场→吊手岩→牛押山→马鞍山顶→马鞍坳→大金钟→昂平→马鞍山村→锦英苑",
+    "distance_km": 10,
+    "hours": 6.5,
+    "ascent_m": null,
+    "difficulty": 3,
+    "difficulty_why": "吊手岩要手脚并用，路口有致命意外警告牌；全程约10公里要走6个多小时，来源体力和技术都给4星（满分5星）。",
+    "transit": "西九龙站步行至柯士甸站，乘港铁屯马线到马鞍山站，在新港城乘村巴 NR84 约20分钟到烧烤场；NR84 班次少，周末早点去排队。",
+    "transit_min": 100,
+    "back": "从锦英苑乘 86K（到沙田站）或 87D（到红磡站）回市区，再转港铁。",
+    "heads_up": "吊手岩路段有致命事故，别依赖他人留下的绳子，要用手扶岩石；累了可在马鞍山顶后放弃大金钟，改走家乐径/麦径下山。"
+   }
+  ]
+ },
+ {
+  "id": "pat-sin-leng",
+  "name_zh": "八仙岭",
+  "name_full": "八仙岭",
+  "name_en": "Pat Sin Leng",
+  "region": "西贡新界",
+  "lat": 22.4867,
+  "lng": 114.2238,
+  "peak_m": 590,
+  "views": [
+   "山脊",
+   "水塘"
+  ],
+  "stories": [
+   {
+    "type": "冷知识",
+    "title": "八座山头，一峰一仙",
+    "text": "八仙岭的名字是这样来的：村民看这一带有八座高度差不多的山头，就联想到八仙过海，于是每座峰各认一位仙。仙姑峰是何仙姑，湘子峰是韩湘子，最高的主峰纯阳峰是吕洞宾，也就是八仙里的领头人，走一趟等于把八仙点名一遍。",
+    "sources": [
+     "https://zh.wikipedia.org/wiki/八仙嶺",
+     "https://fitz.hk/?p=58378"
+    ],
+    "confidence": "已核"
+   }
+  ],
+  "photos": [
+   {
+    "src": "img/pat-sin-leng-1.jpg",
+    "t": "八仙岭和大美督",
+    "cap": "山顶那一排锯齿就是八座山头，山脚的村子和水边是起点大美督。",
+    "page": "https://commons.wikimedia.org/wiki/File:Pat_Sin_Leng_and_Tai_Mei_Tuk.jpg",
+    "credit": "Geographer · CC BY-SA 3.0 · 维基共享资源",
+    "big": "img/big/pat-sin-leng-1.jpg"
+   },
+   {
+    "src": "img/pat-sin-leng-2.jpg",
+    "t": "从海上看",
+    "cap": "一字排开的一排山头，全程就是把它们从头走到尾。",
+    "page": "https://commons.wikimedia.org/wiki/File:Pat_Sin_Leng_and_Plover_Cove_(East).JPG",
+    "credit": "Ceeseven · CC BY-SA 4.0 · 维基共享资源",
+    "big": "img/big/pat-sin-leng-2.jpg"
+   },
+   {
+    "src": "img/pat-sin-leng-3.jpg",
+    "t": "山脊上",
+    "cap": "路就在山脊顶上，一边是海。基本没有树荫。",
+    "page": "https://commons.wikimedia.org/wiki/File:Pat_Sin_Leng_Ridge.jpg",
+    "credit": "Nhk9 · CC BY-SA 4.0 · 维基共享资源",
+    "big": "img/big/pat-sin-leng-3.jpg"
+   }
+  ],
+  "thumb": "img/t-pat-sin-leng.jpg",
+  "hook": "一口气翻八座山头，一边是船湾的海。",
+  "routes": [
+   {
+    "name": "八峰经典线",
+    "tag": "经典",
+    "one_line": "翻过八仙岭整条山脊，体力要好，景最全。",
+    "route": "大美督→春风亭→八仙岭八峰→犁壁山→黄岭→屏风山→鹤薮水塘→鹤薮绿田园",
+    "distance_km": 12.4,
+    "hours": 6,
+    "ascent_m": null,
+    "difficulty": 3,
+    "difficulty_why": "八峰连走上落多，翻完山脊才走完约三分之一，来源给4星（满分4星）。",
+    "transit": "西九龙站步行至柯士甸站，乘港铁屯马线到大围站，转东铁线到大埔墟站，再乘专线小巴 20C 或巴士 20R/75K 到大美督总站。",
+    "transit_min": 100,
+    "back": "在鹤薮绿田园乘小巴 52B 到粉岭站，再乘东铁线回市区。",
+    "heads_up": "大部分路段没有遮阴，要防晒；要预留时间，天黑前下山。"
+   },
+   {
+    "name": "自然教育径",
+    "tag": "轻松",
+    "one_line": "不翻山脊，沿山腰看船湾淡水湖，2小时走完。",
+    "route": "大美督管理站旁入口→春风亭→八仙岭自然教育径→新娘潭路终点",
+    "distance_km": 4,
+    "hours": 2,
+    "ascent_m": null,
+    "difficulty": 1,
+    "difficulty_why": "全程约4公里、约2小时，综合难度2星（满分5星），起步有连续石阶会喘。",
+    "transit": "西九龙站步行至柯士甸站，乘港铁屯马线到大围站，转东铁线到大埔墟站，乘小巴 20C 或巴士 75K 到大美督总站，再沿新娘潭路走约10分钟到入口。",
+    "transit_min": 100,
+    "back": "在新娘潭路终点乘 75K（周日及假日还有 275R）回大埔墟站。",
+    "heads_up": "起步一段是连续石阶，比较累；遮阴一般。"
+   }
+  ]
+ },
+ {
+  "id": "tai-to-yan",
+  "name_zh": "大刀屻",
+  "name_full": "大刀屻",
+  "name_en": "Tai To Yan",
+  "region": "西贡新界",
+  "lat": 22.4503,
+  "lng": 114.1181,
+  "peak_m": 566,
+  "views": [
+   "山脊",
+   "城市天际线"
+  ],
+  "stories": [
+   {
+    "type": "冷知识",
+    "title": "名字其实是听错又译回来的",
+    "text": "这座山原本叫「剃刀屻」，山脊两边是崖，窄得像刀刃朝天。附近是客家村，港英官员按客家口音把「剃」记成 Tai，后来地图上的 Tai To Yan 又被翻回中文，就成了今天的「大刀屻」。一个口音，把一把剃刀变成了大刀。",
+    "sources": [
+     "https://www.dcfever.com/column/read.php?id=5634",
+     "https://zh.wikipedia.org/wiki/大刀屻"
+    ],
+    "confidence": "已核"
+   },
+   {
+    "type": "冷知识",
+    "title": "曾被叫做「天险」，现在满是栏杆",
+    "text": "早年这条山脊被叫作「天险」，两边都是斜坡，有人堕崖出过事。后来政府装上铁链栏杆，整理了容易滑的山径，现在走起来已经平易很多。不过山上天气是另一回事，有人在季风天气上去，能见度剩不到二十米，只好折返。",
+    "sources": [
+     "https://www.dcfever.com/column/read.php?id=5634"
+    ],
+    "confidence": "已核"
+   }
+  ],
+  "photos": [
+   {
+    "src": "img/tai-to-yan-1.jpg",
+    "t": "刀刃一样的山脊",
+    "cap": "名字就是这么来的：路在最顶上，两边都是往下掉的坡。",
+    "page": "https://commons.wikimedia.org/wiki/File:Blade1.jpg",
+    "credit": "山民主義 · CC BY-SA 4.0 · 维基共享资源",
+    "big": "img/big/tai-to-yan-1.jpg"
+   },
+   {
+    "src": "img/tai-to-yan-2.jpg",
+    "t": "路一直沿着山脊",
+    "cap": "大部分路段其实是这样的草坡小路，不吓人。",
+    "page": "https://commons.wikimedia.org/wiki/File:Tai_To_Yan_1.jpg",
+    "credit": "Minghong · CC BY-SA 4.0 · 维基共享资源",
+    "big": "img/big/tai-to-yan-2.jpg"
+   },
+   {
+    "src": "img/tai-to-yan-3.jpg",
+    "t": "回头看",
+    "cap": "走过的山脊从高处看是一条细细的线。",
+    "page": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E5%88%80%E5%B1%BB.JPG",
+    "credit": "LUFC · CC BY-SA 3.0 · 维基共享资源",
+    "big": "img/big/tai-to-yan-3.jpg"
+   },
+   {
+    "src": "img/tai-to-yan-4.jpg",
+    "t": "北大刀屻",
+    "cap": "走到这块牌子，最高的一段就过去了，后面一路下坡。",
+    "page": "https://commons.wikimedia.org/wiki/File:Pak_Tai_To_Yan_Summit.jpg",
+    "credit": "Nhk9 · CC BY-SA 4.0 · 维基共享资源",
+    "big": "img/big/tai-to-yan-4.jpg"
+   }
+  ],
+  "thumb": "img/t-tai-to-yan.jpg",
+  "hook": "走在刀刃一样的山脊上，两边是新界的平原。",
+  "routes": [
+   {
+    "name": "经典线",
+    "tag": "经典",
+    "one_line": "走一段有铁链的刀脊，约5公里，半天够用。",
+    "route": "嘉道理农场旁大刀屻径入口→大刀屻山顶→北大刀屻山顶→粉锦公路桥头巴士站",
+    "distance_km": 5,
+    "hours": 3,
+    "ascent_m": null,
+    "difficulty": 2,
+    "difficulty_why": "山脊两侧是陡坡，但已加铁链栏杆、修整过山径，主要是爬升持续和天气多变。",
+    "transit": "西九龙站步行至柯士甸站，乘港铁屯马线到元朗站，转乘巴士 64K 或 65K 到嘉道理农场站（粉岭方向站）下车，站后指示牌左边小径即入口。",
+    "transit_min": 85,
+    "back": "在粉锦公路桥头巴士站乘 77K 回元朗。",
+    "heads_up": "季风期容易起雾，有游记遇过能见度低于20米，风也大，要有折返准备，建议傍晚前下山。"
+   },
+   {
+    "name": "连粉岭长线",
+    "tag": "长线",
+    "one_line": "过完两座山头继续走箕勒仔到粉岭站，体力好再选。",
+    "route": "林锦公路（嘉道理农场）→大刀屻→北大刀屻→箕勒仔→蝴蝶山→粉岭站",
+    "distance_km": 9,
+    "hours": 5,
+    "ascent_m": null,
+    "difficulty": 3,
+    "difficulty_why": "路线较长，早段有陡阶和落叶湿滑的山径，还有一段很陡的深V谷，来源说体力要求高。",
+    "transit": "西九龙站步行至柯士甸站，乘港铁屯马线到元朗站，转乘巴士 64K 到嘉道理农场站下车。",
+    "transit_min": 85,
+    "back": "终点就在粉岭站，直接乘东铁线回市区。",
+    "heads_up": "这不是官方行山径，路线要量力而行；开阔路段很晒，要赶在天黑前走完。"
+   }
+  ]
+ },
+ {
+  "id": "sharp-peak-tai-long-wan",
+  "name_zh": "蚺蛇尖·大浪湾",
+  "name_full": "蚺蛇尖·大浪湾",
+  "name_en": "Sharp Peak (Nam She Tsim) & Tai Long Wan",
+  "region": "西贡新界",
+  "lat": 22.4309,
+  "lng": 114.3769,
+  "peak_m": 468,
+  "views": [
+   "海",
+   "山脊",
+   "岛屿"
+  ],
+  "stories": [
+   {
+    "type": "冷知识",
+    "title": "日本人把它当成香港的富士山",
+    "text": "前日航副总裁金子晴彦在香港住的时候发现了这座山，后来写了本《香港阿尔卑斯山》，在日本很受欢迎，之后一团团日本人专程飞来爬。他说日本人看到富士山会喊「瞧，富士山」，在香港看到蚺蛇尖就喊「瞧，蚺蛇尖」。他离港前，还特地安排上来辞行。",
+    "sources": [
+     "https://fitz.hk/sports/hiking/好撚鍾意蚺蛇尖的日本人"
+    ],
+    "confidence": "已核"
+   },
+   {
+    "type": "冷知识",
+    "title": "「蚺」字读 nam，所以其实是南蛇尖",
+    "text": "蚺蛇尖的「蚺」字，粤语本来读 jim4，但官方英文名却是 Nam She Tsim，用的是「南」的读法，街坊平时也多写成、说成南蛇尖。老地图上还标过「南蛇头」。所以你以为在爬一条蟒蛇，其实名字经过了好几次读音和写法的转换。",
+    "sources": [
+     "https://zh.wikipedia.org/wiki/蚺蛇尖"
+    ],
+    "confidence": "已核"
+   }
+  ],
+  "photos": [
+   {
+    "src": "img/sharp-peak-tai-long-wan-1.jpg",
+    "t": "蚺蛇尖",
+    "cap": "尖得很干脆。白色的那一条就是路，全是碎石，没有一棵树。",
+    "page": "https://commons.wikimedia.org/wiki/File:Sharp_peak_HK.jpg",
+    "credit": "Chingleung · Public domain · 维基共享资源",
+    "big": "img/big/sharp-peak-tai-long-wan-1.jpg"
+   },
+   {
+    "src": "img/sharp-peak-tai-long-wan-2.jpg",
+    "t": "山前的警告牌",
+    "cap": "上山前会经过这块牌子，提醒这不是正式的行山径。",
+    "page": "https://commons.wikimedia.org/wiki/File:%E8%9A%BA%E8%9B%87%E5%B0%96%E8%AD%A6%E5%91%8A%E7%89%8C_Warning_sign_in_front_of_Sharp_Peak_HK.jpg",
+    "credit": "Nhk9 · CC BY-SA 4.0 · 维基共享资源",
+    "big": "img/big/sharp-peak-tai-long-wan-2.jpg"
+   },
+   {
+    "src": "img/sharp-peak-tai-long-wan-3.jpg",
+    "t": "山和海湾",
+    "cap": "尖的那座是蚺蛇尖，下面是大浪湾的沙滩。",
+    "page": "https://commons.wikimedia.org/wiki/File:Tai_Long_Wan_-_Sai_Kung_(Hong_Kong).jpg",
+    "credit": "TK · CC BY-SA 4.0 · 维基共享资源",
+    "big": "img/big/sharp-peak-tai-long-wan-3.jpg"
+   },
+   {
+    "src": "img/sharp-peak-tai-long-wan-4.jpg",
+    "t": "咸田湾",
+    "cap": "下山可以绕到这片沙滩，左上角远处的尖顶就是刚才爬的山。",
+    "page": "https://commons.wikimedia.org/wiki/File:Ham_Tin_Wan_and_Sharp_Peak.jpg",
+    "credit": "Quince Pan · CC BY-SA 4.0 · 维基共享资源",
+    "big": "img/big/sharp-peak-tai-long-wan-4.jpg"
+   }
+  ],
+  "thumb": "img/t-sharp-peak-tai-long-wan.jpg",
+  "hook": "香港最尖的那座山，爬完碎石坡，下去就是大浪湾的沙滩。",
+  "routes": [
+   {
+    "name": "登顶经典线",
+    "tag": "经典",
+    "one_line": "香港三尖之一，碎石陡坡直上，景好但很吃力。",
+    "route": "北潭坳→赤径→大浪坳→蚺蛇坳→蚺蛇尖，原路折返",
+    "distance_km": 13,
+    "hours": 6.5,
+    "ascent_m": null,
+    "difficulty": 3,
+    "difficulty_why": "上山是陡峭碎石沙坡、没有树荫，来源给技术和体力均4星（满分5星）。",
+    "transit": "西九龙站步行至柯士甸站，乘港铁屯马线到钻石山站；周日及假日乘 96R 直达北潭坳，平日先到西贡市中心再乘 94 号巴士约20分钟到北潭坳（别在北潭坳管理站下）。",
+    "transit_min": 100,
+    "back": "平日乘 94 回西贡市中心，周日及假日乘 96R 回钻石山站。",
+    "heads_up": "上山没有遮阴、沿途无补给，中暑最常见，建议秋冬去，带手套下碎石坡；撑不住就早点折返。"
+   },
+   {
+    "name": "大浪湾海湾线",
+    "tag": "长线",
+    "one_line": "不登顶，沿麦径走过赤径、咸田湾、大浪西湾，风景换海边。",
+    "route": "北潭坳→赤径→大浪坳→咸田湾→大浪西湾→西湾亭",
+    "distance_km": 11,
+    "hours": 5,
+    "ascent_m": null,
+    "difficulty": 2,
+    "difficulty_why": "最高点大浪坳约240米，多为石屎路和石路，体力3星、技术2星（满分5星）。",
+    "transit": "西九龙站步行至柯士甸站，乘港铁屯马线到钻石山站；周日及假日乘 96R 到北潭坳，平日经西贡市中心乘 94 到北潭坳。",
+    "transit_min": 100,
+    "back": "在西湾亭乘村巴 NR29 回西贡市中心，再转车回钻石山站；尾班约18:00。",
+    "heads_up": "赤径到大浪村约两小时没有补给；村巴尾班约18:00，错过要多走约两个半小时，务必算好时间。"
+   }
+  ]
+ },
+ {
+  "id": "high-island-east-dam-po-pin-chau",
+  "name_zh": "万宜东坝·破边洲",
+  "name_full": "万宜水库东坝·破边洲",
+  "name_en": "High Island Reservoir East Dam & Po Pin Chau",
+  "region": "西贡新界",
+  "lat": 22.3584,
+  "lng": 114.3784,
+  "peak_m": null,
+  "views": [
+   "奇石",
+   "海",
+   "水塘"
+  ],
+  "stories": [
+   {
+    "type": "冷知识",
+    "title": "全球第一个用大坝把海围起来的水库",
+    "text": "万宜水库以前其实是一道海峡，叫官门海峡。上世纪七十年代，工程队在海里筑起东西两条大坝，把海水隔开、抽走，换成淡水，据说是全球第一个以大坝围封海岸建成的大型水库。你在东坝走的，就是当年的海面。",
+    "sources": [
+     "https://zh.wikipedia.org/wiki/萬宜水庫",
+     "https://en.wikipedia.org/wiki/High_Island_Reservoir"
+    ],
+    "confidence": "已核"
+   },
+   {
+    "type": "冷知识",
+    "title": "台风「万宜」是用这座水库命名的",
+    "text": "每年台风季你听到「万宜」这个台风名，来源就是这座水库。中文维基说，香港的台风名「万宜」正是源自万宜水库。所以天气报告里的台风和东坝边的风浪，指的是同一个名字。",
+    "sources": [
+     "https://zh.wikipedia.org/wiki/萬宜水庫"
+    ],
+    "confidence": "已核"
+   },
+   {
+    "type": "冷知识",
+    "title": "破边洲原本是花山的尾巴",
+    "text": "破边洲不是原本就在海里的岛。它本来是粮船湾花山伸进海里的一个海岬，被海浪冲了上亿年，硬生生跟花山断开，成了一座孤零零的海蚀柱。它身上那些六角形石柱，是一亿多年前火山爆发冷却出来的。",
+    "sources": [
+     "https://fitz.hk/?p=112505",
+     "https://zh.wikipedia.org/wiki/破邊洲"
+    ],
+    "confidence": "已核"
+   }
+  ],
+  "photos": [
+   {
+    "src": "img/high-island-east-dam-po-pin-chau-1.jpg",
+    "t": "东坝",
+    "cap": "车到这里，沿着坝顶走。左边是水库，右边是海。",
+    "page": "https://commons.wikimedia.org/wiki/File:East_Dam_of_High_Island_Reservoir_02-05-2025(8).jpg",
+    "credit": "LN9267 · CC BY-SA 4.0 · 维基共享资源",
+    "big": "img/big/high-island-east-dam-po-pin-chau-1.jpg"
+   },
+   {
+    "src": "img/high-island-east-dam-po-pin-chau-2.jpg",
+    "t": "六角形的石柱",
+    "cap": "坝边整面山壁都是这种柱子，一亿多年前火山灰冷却时裂出来的。",
+    "page": "https://commons.wikimedia.org/wiki/File:Hexagonal_volcanic_tuffs_at_East_Dam_of_High_Island_Reservoir_1.jpg",
+    "credit": "Minghong · CC BY-SA 4.0 · 维基共享资源",
+    "big": "img/big/high-island-east-dam-po-pin-chau-2.jpg"
+   },
+   {
+    "src": "img/high-island-east-dam-po-pin-chau-3.jpg",
+    "t": "被压弯的石柱",
+    "cap": "有一处石柱是弯的，是还没完全冷透的时候被挤歪的。",
+    "page": "https://commons.wikimedia.org/wiki/File:20260308_High_Island_Reservoir_(130147).jpg",
+    "credit": "Yumeto · CC BY-SA 4.0 · 维基共享资源",
+    "big": "img/big/high-island-east-dam-po-pin-chau-3.jpg"
+   },
+   {
+    "src": "img/high-island-east-dam-po-pin-chau-4.jpg",
+    "t": "破边洲",
+    "cap": "走上花山往下看：一座被海从陆地上切下来的小岛，断面像一排管风琴。",
+    "page": "https://commons.wikimedia.org/wiki/File:PoPinChau.JPG",
+    "credit": "ImMrDrake · Public domain · 维基共享资源",
+    "big": "img/big/high-island-east-dam-po-pin-chau-4.jpg"
+   }
+  ],
+  "thumb": "img/t-high-island-east-dam-po-pin-chau.jpg",
+  "hook": "不怎么用爬，看一亿多年前火山留下的六角石柱和破边洲。",
+  "routes": [
+   {
+    "name": "东坝地质线",
+    "tag": "轻松",
+    "one_line": "东坝走标尖角观景台看六角石柱，路平，适合第一次去。",
+    "route": "东坝公厕→标尖角观景台→东坝小巴站→破边洲对面山头→东坝小巴站",
+    "distance_km": 4.5,
+    "hours": 3,
+    "ascent_m": null,
+    "difficulty": 1,
+    "difficulty_why": "全程约4.5公里，最高点约100米，体力和技术都是2星（满分5星），多为石屎路。",
+    "transit": "西九龙站步行至柯士甸站，乘港铁屯马线到钻石山站，转乘巴士到西贡市中心，再乘的士约20分钟（约HK$120）到东坝；周日及假日下午也可在北潭涌乘专线小巴 9A。",
+    "transit_min": 110,
+    "back": "原路回东坝，周日及假日下午乘小巴 9A 回北潭涌，其他时间只能截的士。",
+    "heads_up": "假日东坝候车人很多；建议下午4点前离开，5点后的士供不应求。"
+   },
+   {
+    "name": "花山看破边洲",
+    "tag": "进阶",
+    "one_line": "上花山峭壁远看破边洲海蚀柱，路有起伏，要看海况。",
+    "route": "万宜水库东坝→锚形石纪念碑→花山山径→花山峭壁远看破边洲，原路折返",
+    "distance_km": null,
+    "hours": 3,
+    "ascent_m": null,
+    "difficulty": 2,
+    "difficulty_why": "要走花山山径上落，路面不平有碎石；沿海岸攀去破边洲则很危险，只建议站在花山峭壁远看。",
+    "transit": "同东坝地质线：屯马线到钻石山站，转巴士到西贡市中心，乘的士到东坝；周日及假日下午可用 9A 小巴。",
+    "transit_min": 110,
+    "back": "原路回东坝，乘 9A（限周日及假日下午）或的士回西贡。",
+    "heads_up": "不要攀上破边洲，登陆困难且危险；岩柱易碎别靠太近；浪大不要去。"
+   }
+  ]
+ },
+ {
+  "id": "tiu-yue-yung-high-junk-peak",
+  "name_zh": "钓鱼翁",
+  "name_full": "钓鱼翁",
+  "name_en": "High Junk Peak",
+  "region": "西贡新界",
+  "lat": 22.2958,
+  "lng": 114.2858,
+  "peak_m": 344,
+  "views": [
+   "海",
+   "岛屿",
+   "山脊"
+  ],
+  "stories": [
+   {
+    "type": "影视",
+    "title": "起点旁边就是《回魂夜》的取景地",
+    "text": "路线在布袋澳起步，旁边就是清水湾乡村俱乐部。HK01 这篇路线文章说，这个俱乐部名字出现在周星驰电影《回魂夜》的片尾鸣谢，片中那场「俄罗斯练胆大法」传炸弹的戏，据说就是在这里拍。想顺路看戏的人，起点先拍张照。",
+    "sources": [
+     "https://www.hk01.com/article/392878"
+    ],
+    "confidence": "已核"
+   },
+   {
+    "type": "冷知识",
+    "title": "钓鱼翁是钓鱼的老人，还是一只翠鸟",
+    "text": "山名有两个说法。维基百科说从侧面看，山尖像翠鸟长长的嘴和身体，而翠鸟的俗名正是「钓鱼翁」。HK01 文章则引坑口口述历史，说名字出自《六约西贡竹枝词》写坑口十八乡的一句「偶遇钓鱼公上台」。两种说法都有人讲。",
+    "sources": [
+     "https://zh.wikipedia.org/wiki/釣魚翁",
+     "https://www.hk01.com/article/392878"
+    ],
+    "confidence": "已核"
+   },
+   {
+    "type": "冷知识",
+    "title": "有人把诗写在山顶的三角测量柱上",
+    "text": "山顶有一根三角测量柱，中文维基说曾有行山客在柱上题了一首诗，开头是「举头望碧空」，最后一句写海面满是垃圾。风景那么好，诗的结尾却是这样，好像把这个年代的西贡山顶一次写完了。",
+    "sources": [
+     "https://zh.wikipedia.org/wiki/釣魚翁"
+    ],
+    "confidence": "已核"
+   }
+  ],
+  "photos": [
+   {
+    "src": "img/tiu-yue-yung-high-junk-peak-1.jpg",
+    "t": "钓鱼翁",
+    "cap": "一个很尖的山头，路就沿着山脊直直地上去。",
+    "page": "https://commons.wikimedia.org/wiki/File:High_Junk_Peak_3.jpg",
+    "credit": "Minghong · CC BY-SA 4.0 · 维基共享资源",
+    "big": "img/big/tiu-yue-yung-high-junk-peak-1.jpg"
+   },
+   {
+    "src": "img/tiu-yue-yung-high-junk-peak-2.jpg",
+    "t": "近看",
+    "cap": "走到跟前是这样，最后一段要用点手。",
+    "page": "https://commons.wikimedia.org/wiki/File:High_Junk_Peak_HK_02.jpg",
+    "credit": "Underwaterbuffalo · CC BY-SA 4.0 · 维基共享资源",
+    "big": "img/big/tiu-yue-yung-high-junk-peak-2.jpg"
+   },
+   {
+    "src": "img/tiu-yue-yung-high-junk-peak-3.jpg",
+    "t": "布袋澳",
+    "cap": "山脚的小渔村，起点在它上面。一个被山包住的海湾，里面全是鱼排。",
+    "page": "https://commons.wikimedia.org/wiki/File:Po_Toi_O_04.jpg",
+    "credit": "Underwaterbuffalo · CC BY-SA 4.0 · 维基共享资源",
+    "big": "img/big/tiu-yue-yung-high-junk-peak-3.jpg"
+   }
+  ],
+  "thumb": "img/t-tiu-yue-yung-high-junk-peak.jpg",
+  "hook": "清水湾的小尖山，一路沿山脊看两边的海。",
+  "routes": [
+   {
+    "name": "经典线",
+    "tag": "经典",
+    "one_line": "清水湾半岛小山脊，海岛景好，半天走完。",
+    "route": "大庙（布袋澳）→田下山→虾山笃→钓鱼翁→庙仔墩→上洋山→五块田",
+    "distance_km": 6,
+    "hours": 3.5,
+    "ascent_m": null,
+    "difficulty": 2,
+    "difficulty_why": "全程约6公里，大庙到田下山上升逾200米，要下降约100米再上钓鱼翁，体力约3.5星（满分5星）。",
+    "transit": "西九龙站步行至柯士甸站，乘港铁屯马线到钻石山站，转观塘线到调景岭，再转将军澳线到宝琳站，在宝琳小巴总站乘16号小巴到清水湾大坳门路（大庙）下车。",
+    "transit_min": 100,
+    "back": "在五块田乘 91 巴士或小巴 16/103/103M 回市区方向；也可沿清水湾道走约40分钟到坑口。",
+    "heads_up": "沿途没有补给；初段石阶多而陡，两侧有崖壁，拍照小心；五块田假日班次疏、常已满座，中途有撤出点。"
+   }
+  ]
+ },
+ {
+  "id": "castle-peak-tsing-shan",
+  "name_zh": "青山",
+  "name_full": "青山（屯门）",
+  "name_en": "Castle Peak (Tsing Shan)",
+  "region": "西贡新界",
+  "lat": 22.3884,
+  "lng": 113.9532,
+  "peak_m": 583,
+  "views": [
+   "海",
+   "城市天际线"
+  ],
+  "stories": [
+   {
+    "type": "都市传说",
+    "title": "相传杯渡禅师乘木杯渡海来到这座山",
+    "text": "传说南北朝时一位叫杯渡的和尚，常常乘着一只木杯渡水，最后来到屯门的这座山住下，山也因此叫过「杯渡山」。今天山脚的青山禅院、杯渡路、轻铁杯渡站，都和他有关。这只是传说，史书上没有谁真的看过那只杯子。",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Castle_Peak_(Hong_Kong)",
+     "https://www.hk01.com/藝文/668205/屯門歷史-杯渡庵-青雲觀與青山禪院歷史-蕭國健"
+    ],
+    "confidence": "已核"
+   },
+   {
+    "type": "冷知识",
+    "title": "石上「高山弟一」，据说是韩愈写的，但多半不是",
+    "text": "山上有块巨石刻着「高山弟一」，下面署名「退之」，也就是韩愈的字。旧说是他被贬南下时留下的，但研究的人多认为他根本没来过青山，字是北宋邓符摹刻的。古时「弟」和「第」通用，后人才改成了今天的「高山第一」。",
+    "sources": [
+     "https://fitz.hk/?p=16377",
+     "https://www.hk01.com/藝文/668205/屯門歷史-杯渡庵-青雲觀與青山禪院歷史-蕭國健"
+    ],
+    "confidence": "已核"
+   },
+   {
+    "type": "都市传说",
+    "title": "山脚下的麒麟石：每次要炸就出事（传闻）",
+    "text": "屯门三圣有块叫麒麟石的巨石，据说七十年代扩建青山公路，工人准备炸石的前一晚都病倒，后来炸过之后，石头竟然渗出像血一样的红色液体。最后政府据说让步，公路绕着它走。这是民间传闻。这块石在屯门区的麒麟岗公园，不在青山山上。",
+    "sources": [
+     "https://www.ourchinastory.com/zh/12622"
+    ],
+    "confidence": "已核"
+   }
+  ],
+  "photos": [
+   {
+    "src": "img/castle-peak-tsing-shan-1.jpg",
+    "t": "隔海看青山",
+    "cap": "从东涌那边望过来，屯门后面最尖的那座就是。",
+    "page": "https://commons.wikimedia.org/wiki/File:Castle_Peak,_Hong_Kong.jpg",
+    "credit": "Mk2010 · CC BY-SA 3.0 · 维基共享资源",
+    "big": "img/big/castle-peak-tsing-shan-1.jpg"
+   },
+   {
+    "src": "img/castle-peak-tsing-shan-2.jpg",
+    "t": "上山的路",
+    "cap": "一路都是这种铺好的石径加栏杆，很陡，但不用手。",
+    "page": "https://commons.wikimedia.org/wiki/File:Castle_Peak,_Hong_Kong_1.jpg",
+    "credit": "Minghong · CC BY-SA 4.0 · 维基共享资源",
+    "big": "img/big/castle-peak-tsing-shan-2.jpg"
+   },
+   {
+    "src": "img/castle-peak-tsing-shan-3.jpg",
+    "t": "山顶",
+    "cap": "顶上是发射站和一个小凉亭，脚下是光秃秃的花岗岩山。",
+    "page": "https://commons.wikimedia.org/wiki/File:Hiking_up_Castle_Peak_(Unsplash).jpg",
+    "credit": "Chester Ho chesterho · CC0 · 维基共享资源",
+    "big": "img/big/castle-peak-tsing-shan-3.jpg"
+   },
+   {
+    "src": "img/castle-peak-tsing-shan-4.jpg",
+    "t": "青山禅院",
+    "cap": "半山的老寺，上山会经过。李小龙的《龙争虎斗》在这里拍过。",
+    "page": "https://commons.wikimedia.org/wiki/File:HK_TsingShanMonastry_FrontGate.JPG",
+    "credit": "Chong Fat · CC BY-SA 3.0 · 维基共享资源",
+    "big": "img/big/castle-peak-tsing-shan-4.jpg"
+   },
+   {
+    "src": "img/castle-peak-tsing-shan-5.jpg",
+    "t": "「高山第一」",
+    "cap": "寺里这块是后来重刻的碑，署名「退之」，也就是韩愈。",
+    "page": "https://commons.wikimedia.org/wiki/File:HK_TsingShanMonastry_FirstHighMountain.JPG",
+    "credit": "Chong Fat · CC BY-SA 3.0 · 维基共享资源",
+    "big": "img/big/castle-peak-tsing-shan-5.jpg"
+   }
+  ],
+  "thumb": "img/t-castle-peak-tsing-shan.jpg",
+  "hook": "屯门后面那座尖山，石阶一路直上，半山有座老寺。",
+  "routes": [
+   {
+    "name": "青山寺径线",
+    "tag": "经典",
+    "one_line": "从青山禅院沿长石阶一路上到发射塔，原路回。",
+    "route": "轻铁青云站→屯门IVE→青山寺径→青山禅院→长石阶→山顶发射塔，原路下山",
+    "distance_km": null,
+    "hours": 3,
+    "ascent_m": null,
+    "difficulty": 2,
+    "difficulty_why": "从山脚到山顶是持续的石阶和石砌山径，没有手脚并用路段，但雨天湿滑、中段靠近悬崖。",
+    "transit": "西九龙站步行至柯士甸站，乘港铁屯马线到屯门站，转乘轻铁 610/615/615P 到青云站（也可乘港铁巴士 506 或九巴 57M/66X/258D 到青云站），再沿青山寺径上山。",
+    "transit_min": 85,
+    "back": "原路下山回青云站，轻铁回屯门站再转屯马线。",
+    "heads_up": "雨天不宜上山；半山一段近悬崖，官方立有免责警告牌；沿青山寺径上坡要留意车辆，山顶发射塔多不宜久留。"
+   }
+  ]
+ },
+ {
+  "id": "lantau-peak",
+  "name_zh": "凤凰山",
+  "name_full": "凤凰山",
+  "name_en": "Lantau Peak",
+  "region": "大屿山离岛",
+  "lat": 22.2493,
+  "lng": 113.9199,
+  "peak_m": 934,
+  "views": [
+   "山脊",
+   "水塘",
+   "海"
+  ],
+  "stories": [
+   {
+    "type": "冷知识",
+    "title": "「凤凰」台风，其实是这座山",
+    "text": "每次天文台说「凤凰」要来，很多人以为是神话里那只鸟。其实这个台风名是香港提供的，来源就是大屿山这座凤凰山。名字是山的，风是借来用的。",
+    "sources": [
+     "https://zh.wikipedia.org/wiki/鳳凰山_(香港)"
+    ],
+    "confidence": "已核"
+   },
+   {
+    "type": "冷知识",
+    "title": "Lantau 这个英文名，是外国人听错「烂头」",
+    "text": "凤凰山还有个土名叫「烂头山」。据说早年英国人听当地人这么叫，音译成了 Lantau，山叫 Lantau Peak，整个大屿山的英文名也跟着这么来。「烂头」的原意不太好听，但这座岛的英文名就这样留下来了。",
+    "sources": [
+     "https://zh.wikipedia.org/wiki/鳳凰山_(香港)"
+    ],
+    "confidence": "已核"
+   },
+   {
+    "type": "冷知识",
+    "title": "远看像张开嘴的乌鸦，所以叫「鸦雀口山」",
+    "text": "从远处看，凤凰山的轮廓像一只张着嘴的乌鸦，所以它还有个别名叫「鸦雀口山」。下次从东涌那边回头看，可以对着山顶找找那张嘴。至于这个形状你看不看得出来，因人而异。",
+    "sources": [
+     "https://zh.wikipedia.org/wiki/鳳凰山_(香港)"
+    ],
+    "confidence": "已核"
+   }
+  ],
+  "photos": [
+   {
+    "src": "img/lantau-peak-1.jpg",
+    "t": "从昂坪看凤凰山",
+    "cap": "右边是天坛大佛，后面那座就是凤凰山。下山就是下到大佛这一边。",
+    "page": "https://commons.wikimedia.org/wiki/File:Lantau_Peak,_Hongkong.jpg",
+    "credit": "Ngchikit · Public domain · 维基共享资源",
+    "big": "img/big/lantau-peak-1.jpg"
+   },
+   {
+    "src": "img/lantau-peak-2.jpg",
+    "t": "快到顶",
+    "cap": "最后一段是这样的石阶，两边没有任何遮挡。",
+    "page": "https://commons.wikimedia.org/wiki/File:Lantau_Peak_Summit.jpg",
+    "credit": "Nhk9 · CC BY-SA 4.0 · 维基共享资源",
+    "big": "img/big/lantau-peak-2.jpg"
+   },
+   {
+    "src": "img/lantau-peak-3.jpg",
+    "t": "山顶 934 米",
+    "cap": "香港第二高。很多人半夜上来，就为了在这块牌子旁边等日出。",
+    "page": "https://commons.wikimedia.org/wiki/File:Lantau_Peak_Information.jpg",
+    "credit": "Holger leipzig · CC BY-SA 4.0 · 维基共享资源",
+    "big": "img/big/lantau-peak-3.jpg"
+   },
+   {
+    "src": "img/lantau-peak-4.jpg",
+    "t": "心经简林",
+    "cap": "下山到昂坪会经过这些刻着《心经》的大木柱，背后就是刚下来的山。",
+    "page": "https://commons.wikimedia.org/wiki/File:Photo_of_wisdom_path.jpg",
+    "credit": "A5879146 · Copyrighted free use · 维基共享资源",
+    "big": "img/big/lantau-peak-4.jpg"
+   }
+  ],
+  "thumb": "img/t-lantau-peak.jpg",
+  "hook": "香港第二高，很多人半夜出发，上山顶等日出。",
+  "routes": [
+   {
+    "name": "经典线",
+    "tag": "经典",
+    "one_line": "伯公坳上山、昂坪下山，最多人走的一条，要有体力。",
+    "route": "伯公坳→南天门→凤凰山顶→天梯→斩柴坳→心经简林→昂坪市集",
+    "distance_km": 5.7,
+    "hours": 5,
+    "ascent_m": null,
+    "difficulty": 3,
+    "difficulty_why": "从约340米爬到934米，石阶高而窄，天梯一段最陡，几乎没有遮挡。",
+    "transit": "从西九龙高铁站步行（天桥/隧道）到九龙站，转港铁东涌线到东涌站，乘屿巴3M（往梅窝）、11（往大澳）或23（往昂坪）到伯公坳下车，要先跟司机说一声。",
+    "transit_min": 70,
+    "back": "昂坪市集乘屿巴23回东涌站（也可乘昂坪360缆车）。",
+    "heads_up": "全程几乎没树荫没补给，山顶风大、多雾；别独行、别夜行，下山石阶很伤膝盖。"
+   },
+   {
+    "name": "昂坪看日出",
+    "tag": "进阶",
+    "one_line": "从昂坪摸黑上山看日出，全是石阶，体力和意志的考验。",
+    "route": "昂坪心经简林（凤凰观日牌坊）→天梯→斩柴坳→凤凰山顶，原路下山",
+    "distance_km": null,
+    "hours": 4,
+    "ascent_m": null,
+    "difficulty": 3,
+    "difficulty_why": "昂坪出发几乎全是石阶、没有平路缓冲，还要夜里走天梯。",
+    "transit": "前一晚到昂坪：从西九龙高铁站步行到九龙站，转东涌线到东涌站，乘屿巴23到昂坪（或昂坪360缆车）。要在昂坪过夜，凌晨才能出发。",
+    "transit_min": 90,
+    "back": "原路下山回昂坪，再乘屿巴23回东涌站。",
+    "heads_up": "夜里要带头灯和保暖衣；部分石板松动易绊脚；挑北风、无云的日子，山上常起雾；别独行。想少爬点可改从伯公坳起步，约2小时到顶。"
+   }
+  ]
+ },
+ {
+  "id": "sunset-peak",
+  "name_zh": "大东山",
+  "name_full": "大东山（烂头营）",
+  "name_en": "Sunset Peak (Lan Tau Ying)",
+  "region": "大屿山离岛",
+  "lat": 22.2572,
+  "lng": 113.9527,
+  "peak_m": 869,
+  "views": [
+   "山脊",
+   "日落",
+   "海"
+  ],
+  "stories": [
+   {
+    "type": "粤语歌",
+    "title": "为什么网上叫它「陈奕迅山」",
+    "text": "大东山被叫做「陈奕迅山」，是因为陈奕迅2010年一张专辑《Taste the Atmosphere》的封面，据报道拍的是这里的芒草。十几年后，内地游客拿着小红书上的封面图来原地复刻，芒草季人多得很。",
+    "sources": [
+     "https://www.dcfever.com/column/read.php?id=5974",
+     "https://www.thestandard.com.hk/news/article/316965/Xiaohongshu-trend-sparks-tourist-influx-at-Sunset-Peak-coinciding-with-trail-running-race"
+    ],
+    "confidence": "已核"
+   },
+   {
+    "type": "冷知识",
+    "title": "Sunset Peak 的名字是「相传」来的",
+    "text": "英文名叫日落山，说法是欧洲人占了香港以后，在港岛西边（山顶、西高山一带）看到的日落，正好落在大东山那一带。这是维基写的「相传」，不是板上钉钉的考证；中文原名是大崠山，崠和峒都是指山脊参差不齐。",
+    "sources": [
+     "https://zh.wikipedia.org/wiki/大東山"
+    ],
+    "confidence": "已核"
+   },
+   {
+    "type": "冷知识",
+    "title": "烂头营的石屋墙上，有树蛙的泡泡窝",
+    "text": "烂头营那二十多间百年石屋里，有记者去的时候在墙上、地上、树上看到一团团泡沫，是斑腿泛树蛙的卵泡，还撞见一对正在交配，完全不理会围观的人。另外，一块被凿平的大石头顶上有个像「魔法阵」的刻痕，向导猜可能是日晷或指方向用的。",
+    "sources": [
+     "https://www.hk01.com/article/60233542"
+    ],
+    "confidence": "已核"
+   }
+  ],
+  "photos": [
+   {
+    "src": "img/sunset-peak-1.jpg",
+    "t": "烂头营的早晨",
+    "cap": "山上散着二十来间石屋，有人在旁边扎营等日出。",
+    "page": "https://commons.wikimedia.org/wiki/File:Sunset_Peak,_Hong_Kong.jpg",
+    "credit": "Samson Ng . D201@EAL · CC BY-SA 4.0 · 维基共享资源",
+    "big": "img/big/sunset-peak-1.jpg"
+   },
+   {
+    "src": "img/sunset-peak-2.jpg",
+    "t": "石屋和芒草坡",
+    "cap": "秋冬整面山坡的芒草变成金黄色，陈奕迅那张专辑封面拍的就是这种景。",
+    "page": "https://commons.wikimedia.org/wiki/File:Lantau_Camp_part_28_in_December_2022.jpg",
+    "credit": "姒姓賢寧 · CC BY-SA 4.0 · 维基共享资源",
+    "big": "img/big/sunset-peak-2.jpg"
+   },
+   {
+    "src": "img/sunset-peak-3.jpg",
+    "t": "远看",
+    "cap": "石屋一间间散在山脊上。这里没有树，风很大。",
+    "page": "https://commons.wikimedia.org/wiki/File:Lantau_Camp_part_10_in_December_2022.jpg",
+    "credit": "姒姓賢寧 · CC BY-SA 4.0 · 维基共享资源",
+    "big": "img/big/sunset-peak-3.jpg"
+   },
+   {
+    "src": "img/sunset-peak-4.jpg",
+    "t": "山顶",
+    "cap": "869 米，香港第三高。",
+    "page": "https://commons.wikimedia.org/wiki/File:Sunset_Peak_Triangulation_station_in_December_2022.jpg",
+    "credit": "姒姓賢寧 · CC BY-SA 4.0 · 维基共享资源",
+    "big": "img/big/sunset-peak-4.jpg"
+   }
+  ],
+  "thumb": "img/t-sunset-peak.jpg",
+  "hook": "满山芒草和二十几间石屋，也就是网上说的「陈奕迅山」。",
+  "routes": [
+   {
+    "name": "伯公坳往返",
+    "tag": "经典",
+    "one_line": "最短最好走的上大东山路线，适合第一次、看芒草。",
+    "route": "伯公坳→凤凰径第2段→烂头营石屋→大东山顶→原路回伯公坳",
+    "distance_km": 6,
+    "hours": 4,
+    "ascent_m": 529,
+    "difficulty": 2,
+    "difficulty_why": "伯公坳到烂头营约2.2公里爬约480米，石阶不少，但已是几条上山路里最好走的。",
+    "transit": "从西九龙高铁站步行到九龙站，转东涌线到东涌站（B出口），乘屿巴3M往梅窝约20分钟，在伯公坳站下车。",
+    "transit_min": 70,
+    "back": "过马路在对面站乘屿巴11、3M或23回东涌站，周末黄昏可能要站着或排队。",
+    "heads_up": "山上没补给，至少带两公升水；秋冬日落约下午5点多，下午3点左右就该开始下山；芒草季人多。"
+   },
+   {
+    "name": "连走南山",
+    "tag": "进阶",
+    "one_line": "上山后探天池，从南山下，走的人少但路难。",
+    "route": "伯公坳→大东山顶→烂头营→天池→双东坳→南山",
+    "distance_km": 8,
+    "hours": 6,
+    "ascent_m": null,
+    "difficulty": 3,
+    "difficulty_why": "石阶大、登顶一段很陡，去天池的小路隐蔽，hk01体力和技术都给4/5。",
+    "transit": "从西九龙高铁站步行到九龙站，转东涌线到东涌站，乘屿巴3M或11到伯公坳站下车（约20分钟），路口步行约2分钟到起点。",
+    "transit_min": 70,
+    "back": "南山沿屿南道过马路，乘屿巴3M回东涌站，或对面乘3M到梅窝转船。",
+    "heads_up": "全程无补给，要自带饮食；去天池的小路隐蔽、下坡陡，新手不建议；时间紧可原路回伯公坳。"
+   }
+  ]
+ },
+ {
+  "id": "kau-nga-ling",
+  "name_zh": "狗牙岭",
+  "name_full": "狗牙岭",
+  "name_en": "Kau Nga Ling (Dog's Teeth Ridge)",
+  "region": "大屿山离岛",
+  "lat": 22.2422,
+  "lng": 113.9174,
+  "peak_m": 539,
+  "views": [
+   "山脊",
+   "海",
+   "岛屿"
+  ],
+  "stories": [
+   {
+    "type": "冷知识",
+    "title": "名字就是「狗牙」，而且是三排牙",
+    "text": "狗牙岭因为山脊高低不齐、又窄又尖，像狗的牙齿而得名。它分西、中、东三条山脊，主峰539米在中狗牙。把三条山脊一口气走完叫「三牙全走」，是香港山友心里「四大考牌路线」之一。",
+    "sources": [
+     "https://zh.wikipedia.org/wiki/狗牙嶺",
+     "https://www.dcfever.com/column/read.php?id=5616"
+    ],
+    "confidence": "已核"
+   },
+   {
+    "type": "冷知识",
+    "title": "「一线生机」：窄到只容一个人",
+    "text": "西狗牙和中狗牙交接的那一段，窄得只能容一个人通过，山友给它起了个名字叫「一线生机」。名字听着像玩笑，但它也是这座山最险的地方，2017年11月有山友在这里失足坠崖身亡。",
+    "sources": [
+     "https://zh.wikipedia.org/wiki/狗牙嶺",
+     "https://www.hk01.com/%E8%B7%91%E6%AD%A5/467959/%E7%8B%97%E7%89%99%E5%B6%BA-%E8%A1%8C%E5%B1%B1%E6%84%8F%E5%A4%96%E9%A0%BB%E7%94%9F-%E7%B6%93%E9%A9%97%E5%B1%B1%E5%8F%8B%E9%83%BD%E8%A6%81%E5%9A%B4%E5%AE%88%E5%85%AB%E5%A4%A7%E6%BA%96%E5%89%87-hikipedia"
+    ],
+    "confidence": "已核"
+   }
+  ],
+  "photos": [
+   {
+    "src": "img/kau-nga-ling-1.jpg",
+    "t": "山脊",
+    "cap": "一排尖尖的山脊伸向海里，像狗的牙齿，名字就是这么来的。",
+    "page": "https://commons.wikimedia.org/wiki/File:Kau_Nga_Ling_Sunset.jpg",
+    "credit": "Nhk9 · CC BY-SA 4.0 · 维基共享资源",
+    "big": "img/big/kau-nga-ling-1.jpg"
+   },
+   {
+    "src": "img/kau-nga-ling-2.jpg",
+    "t": "路在脊上",
+    "cap": "看得到路的那一条就是要走的，起伏很大。",
+    "page": "https://commons.wikimedia.org/wiki/File:Kau_Nga_Ling_1.jpg",
+    "credit": "Minghong · CC BY-SA 4.0 · 维基共享资源",
+    "big": "img/big/kau-nga-ling-2.jpg"
+   },
+   {
+    "src": "img/kau-nga-ling-3.jpg",
+    "t": "从山下看",
+    "cap": "从山下的沙滩望上去，后面那一整排就是凤凰山和狗牙岭。",
+    "page": "https://commons.wikimedia.org/wiki/File:Lantau_Peak_and_Kau_Nga_Ling.jpg",
+    "credit": "Nhk9 · CC BY-SA 4.0 · 维基共享资源",
+    "big": "img/big/kau-nga-ling-3.jpg"
+   }
+  ],
+  "thumb": "img/t-kau-nga-ling.jpg",
+  "hook": "凤凰山南边的一排尖脊，要手脚并用，新手别来。",
+  "routes": [
+   {
+    "name": "西狗牙线",
+    "tag": "进阶",
+    "one_line": "香港最难的野线之一，要手脚并用，只给有经验的结伴去。",
+    "route": "石壁警岗→石壁郊游径→西狗牙→一线生机→阎王壁→小鸟回头→斩柴坳→心经简林→昂坪",
+    "distance_km": null,
+    "hours": 6,
+    "ascent_m": null,
+    "difficulty": 3,
+    "difficulty_why": "连续爬陡山脊，多处要手脚并用，「一线生机」一段出过事故，没有官方路径。",
+    "transit": "从西九龙高铁站步行到九龙站，转东涌线到东涌站，乘屿巴11（往大澳）到石壁一带下车，再走到石壁警岗。",
+    "transit_min": 80,
+    "back": "昂坪乘屿巴23回东涌站，或乘昂坪360缆车。",
+    "heads_up": "不适合新手，别独自去；没有补给和快速撤离点，要结伴、带够水和干粮；天气不好别上。"
+   }
+  ]
+ },
+ {
+  "id": "tai-o-fu-shan",
+  "name_zh": "大澳虎山",
+  "name_full": "大澳虎山",
+  "name_en": "Fu Shan (Tiger Hill), Tai O",
+  "region": "大屿山离岛",
+  "lat": 22.2593,
+  "lng": 113.8572,
+  "peak_m": 75,
+  "views": [
+   "日落",
+   "海",
+   "岛屿"
+  ],
+  "stories": [
+   {
+    "type": "影视",
+    "title": "大澳是TVB和港片的老熟客",
+    "text": "站在虎山上看下去的这片水乡，拍过周星驰的《龙的传人》，也是TVB《大澳的天空》（1998年首播）的外景，2021年ViuTV的《大叔的爱》也在这里拍。你在山上看到的棚屋，不少人早在荧幕上见过。",
+    "sources": [
+     "https://zh.wikipedia.org/wiki/大澳"
+    ],
+    "confidence": "已核"
+   },
+   {
+    "type": "冷知识",
+    "title": "「没有老虎的虎山」",
+    "text": "游记作者拿「明知山有虎，偏向虎山行」开玩笑，说这座虎山没有老虎。至于为什么叫虎山，查了一圈也没找到可靠说法。",
+    "sources": [
+     "https://www.dcfever.com/column/read.php?id=4447"
+    ],
+    "confidence": "已核"
+   }
+  ],
+  "photos": [
+   {
+    "src": "img/tai-o-fu-shan-1.jpg",
+    "t": "虎山的路",
+    "cap": "红栏杆的小路沿着山脊走，远处海上那条线是港珠澳大桥。",
+    "page": "https://commons.wikimedia.org/wiki/File:Fu_Shan_25-06-2022(2).jpg",
+    "credit": "LN9267 · CC BY-SA 4.0 · 维基共享资源",
+    "big": "img/big/tai-o-fu-shan-1.jpg"
+   },
+   {
+    "src": "img/tai-o-fu-shan-2.jpg",
+    "t": "山上看大澳",
+    "cap": "下面是大澳的海堤和渔船。",
+    "page": "https://commons.wikimedia.org/wiki/File:See_Tai_O_Promenade_from_Fu_Shan_25-06-2022.jpg",
+    "credit": "LN9267 · CC BY-SA 4.0 · 维基共享资源",
+    "big": "img/big/tai-o-fu-shan-2.jpg"
+   },
+   {
+    "src": "img/tai-o-fu-shan-3.jpg",
+    "t": "棚屋",
+    "cap": "下山去看的就是这个：架在水上的屋子，退潮时露出一根根木桩。",
+    "page": "https://commons.wikimedia.org/wiki/File:Tai_O_stilt_houses_03.jpg",
+    "credit": "Underwaterbuffalo · CC BY-SA 4.0 · 维基共享资源",
+    "big": "img/big/tai-o-fu-shan-3.jpg"
+   },
+   {
+    "src": "img/tai-o-fu-shan-4.jpg",
+    "t": "将军石",
+    "cap": "在虎山西北面的海崖边，要绕到海边才看得到。",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Admiral%27s_Rock,_Tai_O_(Hong_Kong).jpg",
+    "credit": "Mk2010 · CC BY-SA 3.0 · 维基共享资源",
+    "big": "img/big/tai-o-fu-shan-4.jpg"
+   }
+  ],
+  "thumb": "img/t-tai-o-fu-shan.jpg",
+  "hook": "大澳边上的小山包，半小时上去看水乡和日落。",
+  "routes": [
+   {
+    "name": "虎山看日落",
+    "tag": "看日落",
+    "one_line": "一小时就能登顶，看大澳海景和港珠澳大桥，新手也行。",
+    "route": "大澳石仔埗街→少林武术文化中心后山径→虎山观景台→原路折返",
+    "distance_km": null,
+    "hours": 1,
+    "ascent_m": null,
+    "difficulty": 1,
+    "difficulty_why": "山只有75米高，来回约一小时，石径好走。",
+    "transit": "从西九龙高铁站步行到九龙站，转东涌线到东涌站，B出口乘屿巴11到大澳（约45-50分钟），沿石仔埗街步行到少林武术文化中心后面上山。",
+    "transit_min": 100,
+    "back": "原路下山，回大澳巴士总站乘屿巴11回东涌站。",
+    "heads_up": "路上没补给；想看日落要算好回程巴士时间，别摸黑下山；东面山脊沙石松散，不适合带小孩。"
+   }
+  ]
+ },
+ {
+  "id": "lamma-family-trail",
+  "name_zh": "南丫岛",
+  "name_full": "南丫岛家乐径（榕树湾—索罟湾）",
+  "name_en": "Lamma Island Family Trail (Yung Shue Wan – Sok Kwu Wan)",
+  "region": "大屿山离岛",
+  "lat": 22.205,
+  "lng": 114.1317,
+  "peak_m": null,
+  "views": [
+   "海",
+   "岛屿"
+  ],
+  "stories": [
+   {
+    "type": "冷知识",
+    "title": "「Lamma」其实是地图上被抄错的一句话",
+    "text": "英文维基写，Lamma 这个名字来自18世纪60年代 Dalrymple 一张海图被误读：那个「Lama」原本是葡萄牙语写海底泥的批注，不是岛名。一个笔误，让这座岛有了今天的英文名。",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Lamma_Island"
+    ],
+    "confidence": "已核"
+   },
+   {
+    "type": "冷知识",
+    "title": "周润发是在这座岛长大的",
+    "text": "周润发就是南丫岛人。英文维基写他在榕树湾附近的横龙村长大，家里亲戚开过一家叫「秀记」的海鲜店；中文维基说他1955年生在这座岛上。",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Lamma_Island",
+     "https://zh.wikipedia.org/wiki/南丫島"
+    ],
+    "confidence": "已核"
+   },
+   {
+    "type": "都市传说",
+    "title": "索罟湾山边的「神风洞」",
+    "text": "索罟湾附近山边有几个洞，被叫做「神风洞」，传说是二战时日军挖的，用来藏放震洋自杀艇。这只是一个流传的说法：英文维基写的是日军挖来放弹药和自杀艇的洞，但具体是不是都有用过，没有更多证据。",
+    "sources": [
+     "https://zh.wikipedia.org/wiki/南丫島",
+     "https://en.wikipedia.org/wiki/Lamma_Island"
+    ],
+    "confidence": "已核"
+   }
+  ],
+  "photos": [
+   {
+    "src": "img/lamma-family-trail-1.jpg",
+    "t": "家乐径",
+    "cap": "全程基本是这种铺好的石板路，沿着海边的小山坡走。",
+    "page": "https://commons.wikimedia.org/wiki/File:Lamma_Family_Trail.JPG",
+    "credit": "Exploringlife · CC BY-SA 4.0 · 维基共享资源",
+    "big": "img/big/lamma-family-trail-1.jpg"
+   },
+   {
+    "src": "img/lamma-family-trail-2.jpg",
+    "t": "榕树湾",
+    "cap": "下船就是这条海边的街，吃的喝的都在这里，出发前补给好。",
+    "page": "https://commons.wikimedia.org/wiki/File:Yung_Shue_Wan_Main_Street.jpg",
+    "credit": "Exploringlife · CC BY-SA 4.0 · 维基共享资源",
+    "big": "img/big/lamma-family-trail-2.jpg"
+   },
+   {
+    "src": "img/lamma-family-trail-3.jpg",
+    "t": "大风车",
+    "cap": "岛上的风力发电机，稍微绕一点路可以走到它脚下。",
+    "page": "https://commons.wikimedia.org/wiki/File:Lamma_wind_turbine_1.JPG",
+    "credit": ".mw-parser-output .ubx-float · CC BY-SA 3.0 · 维基共享资源",
+    "big": "img/big/lamma-family-trail-3.jpg"
+   },
+   {
+    "src": "img/lamma-family-trail-4.jpg",
+    "t": "索罟湾",
+    "cap": "走到终点前从高处看到的海湾，码头边一排海鲜酒家，回程的船在这里坐。",
+    "page": "https://commons.wikimedia.org/wiki/File:Sok_Kwu_Wan_(full_view).JPG",
+    "credit": "Exploringlife · CC BY-SA 4.0 · 维基共享资源",
+    "big": "img/big/lamma-family-trail-4.jpg"
+   }
+  ],
+  "thumb": "img/t-lamma-family-trail.jpg",
+  "hook": "没有车的小岛，从一个渔村走到另一个渔村，终点吃海鲜。",
+  "routes": [
+   {
+    "name": "家乐径",
+    "tag": "轻松",
+    "one_line": "榕树湾走到索罟湾，平缓看海，终点吃海鲜。",
+    "route": "榕树湾码头→榕树湾大街→洪圣爷湾泳滩→观景台→索罟湾码头",
+    "distance_km": null,
+    "hours": 2.5,
+    "ascent_m": null,
+    "difficulty": 1,
+    "difficulty_why": "沿海碎石水泥路为主，起伏不大，运动鞋可走。",
+    "transit": "从西九龙高铁站步行到九龙站，乘机场快线到香港站，步行到中环4号码头，乘港九小轮到榕树湾（约30分钟）。",
+    "transit_min": 80,
+    "back": "索罟湾码头乘港九小轮回中环（约30分钟），班次比榕树湾疏，出发前查好末班船。",
+    "heads_up": "沿路有暴晒路段；索罟湾回中环的船较疏，周日及公众假期班次也不同。"
+   }
+  ]
+ },
+ {
+  "id": "po-toi",
+  "name_zh": "蒲台岛",
+  "name_full": "蒲台岛",
+  "name_en": "Po Toi Island",
+  "region": "大屿山离岛",
+  "lat": 22.1691,
+  "lng": 114.2634,
+  "peak_m": 242,
+  "views": [
+   "奇石",
+   "海",
+   "岛屿"
+  ],
+  "stories": [
+   {
+    "type": "都市传说",
+    "title": "巫家大屋：据说一家人一夜之间不见了",
+    "text": "岛上有间废弃的巫氏大屋，被叫做「鬼屋」。据说主人巫少棠建好大屋后，一家人有一天离奇失踪，屋后还有块像棺材的石头。这是行山客之间流传的说法，没有官方记录。",
+    "sources": [
+     "https://www.hk01.com/旅遊/466426/蒲台島一日遊-9大好去處-行山睇奇石-蒲台島燈塔-附交通船期",
+     "https://en.wikipedia.org/wiki/Po_Toi_Island"
+    ],
+    "confidence": "已核"
+   },
+   {
+    "type": "冷知识",
+    "title": "香港最南的岛，却不接电网",
+    "text": "蒲台岛有「香港南极」的外号，是香港最南、有常住人口的岛。中文维基还写，它是香港唯一没接上电网的有人岛，岛上靠柴油发电机。",
+    "sources": [
+     "https://zh.wikipedia.org/wiki/蒲台島"
+    ],
+    "confidence": "已核"
+   },
+   {
+    "type": "影视",
+    "title": "间谍小说《荣誉学生》的高潮就在这里",
+    "text": "英国作家约翰·勒卡雷的间谍小说《The Honourable Schoolboy》，故事高潮写在蒲台岛上。不是电影，是书；你在岛上走的这些路，被写进了英国的冷战小说里。",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Po_Toi_Island"
+    ],
+    "confidence": "已核"
+   }
+  ],
+  "photos": [
+   {
+    "src": "img/po-toi-1.jpg",
+    "t": "南角咀的灯塔",
+    "cap": "岛的最南端。小路绕着大块的花岗岩上去，再往外就是南海。",
+    "page": "https://commons.wikimedia.org/wiki/File:Po_Toi_2023082015.jpg",
+    "credit": "Huangdan2060 · CC BY 4.0 · 维基共享资源",
+    "big": "img/big/po-toi-1.jpg"
+   },
+   {
+    "src": "img/po-toi-2.jpg",
+    "t": "岛上的路",
+    "cap": "铺好的小路在石头和灌木之间绕，全程没有树荫。",
+    "page": "https://commons.wikimedia.org/wiki/File:Po_Toi_2023082005.jpg",
+    "credit": "Huangdan2060 · CC BY 4.0 · 维基共享资源",
+    "big": "img/big/po-toi-2.jpg"
+   },
+   {
+    "src": "img/po-toi-3.jpg",
+    "t": "凉亭",
+    "cap": "半路的歇脚点，回头能看到对面的港岛南。",
+    "page": "https://commons.wikimedia.org/wiki/File:Pavilion,_Po_Toi_2023082001.jpg",
+    "credit": "Huangdan2060 · CC BY 4.0 · 维基共享资源",
+    "big": "img/big/po-toi-3.jpg"
+   },
+   {
+    "src": "img/po-toi-4.jpg",
+    "t": "码头",
+    "cap": "下船的地方，旁边有几家卖紫菜和海带的小摊。回程也在这里等船。",
+    "page": "https://commons.wikimedia.org/wiki/File:A_Po_Toi_public_pier_in_Po_Toi.jpg",
+    "credit": "Peachyeung316 · CC BY-SA 4.0 · 维基共享资源",
+    "big": "img/big/po-toi-4.jpg"
+   }
+  ],
+  "thumb": "img/t-po-toi.jpg",
+  "hook": "香港最南的小岛，满岛怪石，船很少。",
+  "routes": [
+   {
+    "name": "蒲台环岛",
+    "tag": "经典",
+    "one_line": "看奇石、石刻和最南灯塔，要赶船期，适合想走远点的人。",
+    "route": "蒲台码头→蒲台石刻→佛手岩→南角咀→126灯塔→灵龟上山石→僧人石→牛湖顶→巫氏古宅→天后庙→响螺石→码头",
+    "distance_km": 4,
+    "hours": 3,
+    "ascent_m": null,
+    "difficulty": 2,
+    "difficulty_why": "全程约4公里有起伏，几乎没有树荫，长石排一带岩石较滑。",
+    "transit": "到香港仔码头乘街渡（周二、四、六、日及公众假期开航，约1小时；赤柱卜公码头只有周六日及公众假期，约30分钟）。",
+    "transit_min": 150,
+    "back": "原码头乘街渡回香港仔或赤柱，必须赶上当天回程班次。",
+    "heads_up": "班次很少，错过尾班船可能要等到下一个开航日；先查运输署最新船期，带足水和防晒，穿防滑鞋。"
+   }
+  ]
+ },
+ {
+  "id": "cheung-chau",
+  "name_zh": "长洲",
+  "name_full": "长洲（环岛 / 张保仔洞 / 小长城）",
+  "name_en": "Cheung Chau (Cheung Po Tsai Cave / Mini Great Wall)",
+  "region": "大屿山离岛",
+  "lat": 22.2003,
+  "lng": 114.0175,
+  "peak_m": 95,
+  "views": [
+   "奇石",
+   "海",
+   "岛屿"
+  ],
+  "stories": [
+   {
+    "type": "影视",
+    "title": "「长洲就是马尔代夫」",
+    "text": "《麦兜故事》里，麦兜想去马尔代夫，麦太太哄他说「长洲就是马尔代夫」。这句善意的谎话，让长洲在香港人心里多了一层「蓝天白云、椰林树影」的滤镜。下次坐船去，可以想想这句话。",
+    "sources": [
+     "https://www.36kr.com/p/3705178627846529"
+    ],
+    "confidence": "已核"
+   },
+   {
+    "type": "都市传说",
+    "title": "张保仔的宝藏，据说就藏在这个洞里",
+    "text": "西湾崖边的张保仔洞，传说清朝海盗张保仔曾躲在这里藏宝。洞大约90米长，要顺着铁梯单人一个一个下去，里面有蝙蝠和蚊子。至今没有人在里面找到过宝藏。",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Cheung_Po_Tsai_Cave",
+     "https://zh.wikipedia.org/wiki/長洲_(香港)"
+    ],
+    "confidence": "已核"
+   }
+  ],
+  "photos": [
+   {
+    "src": "img/cheung-chau-1.jpg",
+    "t": "长洲",
+    "cap": "从高处看整个岛：两头大、中间细，中间那一段就是码头和街市。",
+    "page": "https://commons.wikimedia.org/wiki/File:Blick_%C3%BCber_Cheung_Chau.JPG",
+    "credit": "Man77 · CC BY-SA 3.0 · 维基共享资源",
+    "big": "img/big/cheung-chau-1.jpg"
+   },
+   {
+    "src": "img/cheung-chau-2.jpg",
+    "t": "小长城",
+    "cap": "其实是一段海边的石栏杆步道，沿路有一堆被起了名字的怪石。",
+    "page": "https://commons.wikimedia.org/wiki/File:Mini_Great_Wall.jpeg",
+    "credit": "Wearenotgay · CC BY-SA 4.0 · 维基共享资源",
+    "big": "img/big/cheung-chau-2.jpg"
+   },
+   {
+    "src": "img/cheung-chau-3.jpg",
+    "t": "张保仔洞",
+    "cap": "洞口就是石头缝，上面写着一个「洞」字，要侧身钻下去。",
+    "page": "https://commons.wikimedia.org/wiki/File:Cheung_Po_Tsai_Cave_1.jpg",
+    "credit": "Minghong · CC BY-SA 3.0 · 维基共享资源",
+    "big": "img/big/cheung-chau-3.jpg"
+   },
+   {
+    "src": "img/cheung-chau-4.jpg",
+    "t": "避风塘",
+    "cap": "码头边停满了渔船，下船第一眼看到的就是这个。",
+    "page": "https://commons.wikimedia.org/wiki/File:Cheung_Chau_Typhoon_Shelter3.JPG",
+    "credit": "Millevache · CC BY-SA 3.0 · 维基共享资源",
+    "big": "img/big/cheung-chau-4.jpg"
+   }
+  ],
+  "thumb": "img/t-cheung-chau.jpg",
+  "hook": "坐船去的小岛，看怪石，钻海盗洞。",
+  "routes": [
+   {
+    "name": "小长城线",
+    "tag": "轻松",
+    "one_line": "沿海看奇石的环线，几乎平路，带小朋友也行。",
+    "route": "长洲码头→东湾泳滩→长洲石刻→小长城→花瓶石→玉玺石→南氹湾→长洲码头",
+    "distance_km": 4,
+    "hours": 1.75,
+    "ascent_m": null,
+    "difficulty": 1,
+    "difficulty_why": "沿海步道，起伏很小，运动鞋可走。",
+    "transit": "从西九龙高铁站步行到九龙站，乘机场快线到香港站，步行到中环5号码头乘渡轮到长洲（快船约35-40分钟，普通船约55-60分钟）。",
+    "transit_min": 100,
+    "back": "长洲码头乘渡轮回中环5号码头。",
+    "heads_up": "周末和节假日回程船很挤；班次约每30-45分钟一班，出发前看好末班。"
+   },
+   {
+    "name": "张保仔洞线",
+    "tag": "亲子",
+    "one_line": "走去西面钻张保仔洞，短途好玩，适合带小孩。",
+    "route": "长洲码头→长洲街市→沿指示牌→张保仔洞→原路返码头",
+    "distance_km": null,
+    "hours": 1.5,
+    "ascent_m": null,
+    "difficulty": 1,
+    "difficulty_why": "平路走约20分钟到洞口，洞里窄、暗、湿滑但很短。",
+    "transit": "从西九龙高铁站步行到九龙站，乘机场快线到香港站，步行到中环5号码头乘渡轮到长洲（快船约35-40分钟）。",
+    "transit_min": 100,
+    "back": "原路回长洲码头乘渡轮回中环。",
+    "heads_up": "洞内阴暗湿滑，带手电筒、穿方便活动的衣服；不想走路可在公众码头坐小艇（约5分钟，$5）。"
+   }
+  ]
+ }
+]
