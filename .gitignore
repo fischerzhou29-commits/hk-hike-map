@@ -4,3 +4,4 @@ img_raw/
 geo_raw/
 __pycache__/
 .DS_Store
+build/*.bak_*

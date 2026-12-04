@@ -172,7 +172,7 @@ def main():
                 os.makedirs(os.path.join(ROOT, 'img'), exist_ok=True)
                 fn = f"{h['id']}-{k+1}.jpg"
                 if os.path.exists(raw):  # 没有候选原图（比如从 GitHub 拉下来的）就沿用 img/ 里现成的
-                    Image.open(raw).convert('RGB').save(os.path.join(ROOT, 'img', fn), quality=78, optimize=True, progressive=True)
+                    im = Image.open(raw).convert('RGB'); im.thumbnail((760, 760)); im.save(os.path.join(ROOT, 'img', fn), quality=70, optimize=True, progressive=True)
                 photos.append(dict(src='img/' + fn, t=title, cap=cap, page=c.get('page'),
                                    credit=' · '.join(x for x in [(c.get('artist') or '')[:28], c.get('license') or '', '维基共享资源'] if x)))
             out['photos'] = photos
