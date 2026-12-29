@@ -167,26 +167,52 @@ aside.detail .list,aside.detail .foot{display:none}
   .list{padding:10px 16px 30px}.foot{padding:0 16px 28px}
   .legend{display:none}
 }
+/* 香港行山 · 野外图册 */
+:root{--sea:#afd1ce;--land:#f2ebd3;--coast:#829c83;--ink:#153d34;--sub:#55695e;--bg:#faf7ed;--line:#d9d6c5;--easy:#31805a;--mid:#bd7813;--hard:#c14a30;--accent:#ffb64f}
+h1,.li b,.card h2,.cover strong,.story h4{font-family:Georgia,'Songti SC','Noto Serif CJK SC',serif;font-weight:800}
+header{background:var(--ink);color:var(--bg);padding:15px 24px;gap:12px 24px}
+h1{font-size:26px;line-height:1.2;letter-spacing:.07em;margin-right:auto}h1 small{display:block;margin:4px 0 0;font:10px monospace;letter-spacing:.17em;color:#ebd7ae}
+.logo{width:58px;margin-right:-12px}.dice{color:#183529;border-radius:4px}.dice small{opacity:1}
+.filters{order:4;flex:1 0 100%;border-top:1px solid #ffffff36;padding-top:11px;gap:8px 26px}.grp>span{color:#dedac3;letter-spacing:.12em}.chip,.rt,.story,.rbox,.stats{border-radius:4px}.filters .chip,#locate{background:transparent;color:inherit;border-color:#ffffff47}.filters .chip[aria-pressed=true],#locate[aria-pressed=true]{background:var(--bg);color:var(--ink)}
+#locate{min-height:42px;font-weight:600}.live{color:#225d70;font:600 12px/1.8 monospace;display:block}.live:empty,#status:empty{display:none}#status{font-size:12px;background:#fff9df;padding:5px 10px;position:absolute;bottom:55px;right:12px;max-width:85%;border-radius:3px}
+.mapwrap{background-image:linear-gradient(#35695518 1px,transparent 1px),linear-gradient(90deg,#35695518 1px,transparent 1px);background-size:52px 52px}.place{fill:#6b816b}.regions .chip,.legend,.zoom{background:#fffcf0;border-radius:3px;border-color:transparent;box-shadow:0 2px 6px #153d341a}.zoom button{width:40px;height:40px}.north{position:absolute;right:21px;top:108px;text-align:center;font:bold 14px Georgia;pointer-events:none}.north svg{display:block;width:22px}.scale{position:absolute;right:14px;bottom:15px;text-align:center;border:solid var(--ink);border-width:0 1px 2px;font:12px/1.5 monospace;pointer-events:none}
+.cover{margin:-14px -22px 14px;padding:26px 22px 14px;min-height:190px;background:linear-gradient(0deg,#0a291fea,transparent 95%),url(img/dragons-back-1.jpg) center 45%/cover;display:flex;flex-direction:column;justify-content:end;color:white}.cover strong{font-size:34px;letter-spacing:.08em}.cover small,.rg code{font: bold 11px monospace;letter-spacing:.14em;color:#ffc670}.cover a{font-size:10px;align-self:flex-end}.list .rg{border-block:2px solid var(--ink);border-bottom-width:1px;color:var(--ink);font-weight:700;font-size:15px;padding:6px 0;margin-bottom:0}.rg code{color:#ab452b;margin-right:10px}.li{padding:14px 0}.li:hover{background:#eee9d8}.li img{width:94px;height:78px;border-radius:2px}.li b{font-size:19px;line-height:1.35}.li p{margin-top:5px;font-size:13px}.li em{font-variant-numeric:tabular-nums}.card h2{font-size:32px}.story h4{font-size:18px}
+@media(max-width:820px){header{padding:9px 12px;gap:8px}.logo{display:none}h1{font-size:19px}h1 small{font-size:8px;letter-spacing:.07em}.dice{font-size:13px;gap:4px;padding:8px;margin:0}.dice small{display:none}#locate{min-height:34px}.chip{padding:5px 8px;font-size:12px}.filters{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin;gap:16px;padding-top:7px}.grp{flex:none}.mapwrap{height:85vw;min-height:300px}.regions{left:8px;top:8px;max-width:calc(100% - 12px);gap:4px}.regions .chip{padding:5px 6px}.zoom{top:auto;bottom:12px;right:8px}.north{top:59px;right:16px}.scale{left:12px;right:auto}#status{bottom:8px;right:56px;max-width:62%}.cover{margin:-10px -16px 12px;min-height:150px;padding:20px 16px 8px}.cover strong{font-size:29px}.li img{width:23vw;max-width:106px}.li b{font-size:17px}}
+@media(max-width:365px){h1 small,.cube{display:none}.regions .chip{font-size:11px;padding:5px 4px}}
+.atlas{min-height:0;display:flex;flex-direction:column}.atlas .mapwrap{flex:1}.atlasbar{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:7px 14px;background:#fff1ce;border-bottom:1px solid #d6cfb4;color:#72401b;font-size:14px;font-weight:600;font-variant-numeric:tabular-nums}.atlasbar button{border:1px solid #b37a42;background:transparent;color:inherit;border-radius:4px;padding:5px 12px}.atlasbar button[aria-pressed=true]{background:#873e1b;color:white}.atlasbar a{font-weight:400;font-size:13px}.north{top:148px}.mk.dim{opacity:.12}.mk.sel{opacity:1}.sunmode .mk:not(.dim) .ring{opacity:1;stroke:#e27a22}.sunmode .mk.sel .ring{stroke:var(--ink)}
+.field{border:1px solid #d7ceb1;border-radius:5px;overflow:hidden;font-size:14px;margin:16px 0;scroll-margin-top:14px}.sunbox,.weather{padding:13px 15px}.sunbox{background:linear-gradient(115deg,#fff1cf,#ffd099);color:#603516}.sunbox small:first-child{font-weight:700;letter-spacing:.12em}.field small{display:block;font-size:12px;line-height:1.6}.sunbox p{margin:3px 0 8px}.sunbox strong{font-size:17px}.field button{background:none;border:0;text-decoration:underline;padding:0 4px}#retryWeather{float:right}.weather{background:#f1f5ef}.weather small{color:var(--sub);margin-top:5px}#sunTime{margin-bottom:6px}#sunTime b{font:700 34px Georgia;margin-right:7px}.li .sunspot{color:#914417;font-size:12px;display:block;margin-top:4px}.steps{list-style:none;padding:0;margin:0;counter-reset:way}.steps li{position:relative;padding:0 0 11px 32px;counter-increment:way}.steps li:before{content:counter(way);position:absolute;left:0;top:0;background:var(--ink);color:white;width:22px;text-align:center;border-radius:50%;font:12px/22px monospace}.steps li:not(:last-child):after{content:'';position:absolute;top:22px;bottom:0;left:10px;border-left:2px dotted #9aae99}.steps li:last-child{padding-bottom:0}.jump{display:none}#routeStart{scroll-margin-top:14px}
+@media(max-width:820px){.atlas{display:block}.atlasbar{padding:6px 10px;font-size:13px}.atlasbar button{padding:6px 9px}.atlasbar a{font-size:12px}.north{top:52px}.north svg{width:17px}.atlas .zoom button{height:38px}.regions .chip{min-height:32px}.detail .jump{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:6;padding:5px 8px calc(5px + env(safe-area-inset-bottom));background:var(--ink);box-shadow:0 -2px 12px #10251d33}.jump button{background:transparent;border:0;color:white;flex:1;padding:10px 0;font-size:14px}.jump button:last-child{color:#ffcb76}.detail .card{padding-bottom:calc(64px + env(safe-area-inset-bottom))}.field,#routeStart,#list,#card{scroll-margin-top:var(--nav-height,115px)}.rt{min-height:60px}.rt b{font-size:15px}.back{padding:6px 0}.stats b{font-size:15px}.gal .ph{aspect-ratio:16/9}.grp .chip{min-height:34px}.row{font-size:15px;line-height:1.7}.rbox{padding:12px}.gal .nav{font-size:32px}}
+#expandFilters{display:none}.sunbox a{color:inherit;font-size:12px;margin-left:8px}.sunIntro{padding:14px 0;font:700 23px Georgia,'Songti SC',serif;color:#873e1b}
+@media(max-width:820px){.filters:not(.expanded) .grp:not(:first-child){display:none}#expandFilters{display:block;margin-left:auto;background:var(--ink);color:#ffcb76;border:0;padding:5px 0;white-space:nowrap;font-size:13px}.filters:has(.grp:not(:first-child) [aria-pressed=true]) #expandFilters:before{content:'● '} .filters.expanded{flex-wrap:wrap;overflow:visible;gap:8px}.expanded #expandFilters{position:absolute;top:61px;right:12px;box-shadow:none}.filters.expanded .grp{width:100%}.expanded .grp>span{min-width:28px}.filters.expanded .grp:last-of-type{padding-left:36px}.filters.expanded .chip{padding-inline:10px}.filters{scrollbar-width:none}}
 </style>
 </head>
 <body>
 <div class="app">
   <header>
-    <h1>今天爬哪座<small>香港行山地图</small></h1>
+    <svg class="logo" viewBox="0 0 64 48" aria-hidden="true"><circle cx="43" cy="13" r="10" fill="#ffb64f"/><path d="M2 43L23 9 39 34 48 23 62 43Z M16 21L23 24 28 18" stroke="currentColor" fill="var(--ink)" stroke-width="3"/></svg>
+    <h1>今天爬哪座<small>HONG KONG · TRAIL ATLAS</small></h1>
+    <button class="chip" id="locate" aria-pressed="false">◎ 实时距离</button>
     <div class="filters">
       <div class="grp" id="fDiff"><span>难度</span></div>
       <div class="grp" id="fTime"><span>用时</span></div>
       <div class="grp"><button class="chip" id="fSkip" aria-pressed="false">先不看爬过的</button><button class="chip" id="fWish" aria-pressed="false">只看想爬的</button></div>
+      <button id="expandFilters" aria-expanded="false">更多筛选⌄</button>
     </div>
-    <button class="dice" id="dice"><span class="cube">🎲</span><span>摇一座</span><small id="diceN"></small></button>
+    <button class="dice" id="dice"><span class="cube">⚄</span><span>摇一座</span><small id="diceN"></small></button>
   </header>
+  <div class="atlas">
+    <div class="atlasbar"><button id="sunFilter" aria-pressed="false">☀ 日落点</button><span id="nextSun"></span><a href="https://www.hko.gov.hk/tc/wxinfo/warning/warn.htm" target="_blank" rel="noopener">天气警告 ↗</a></div>
   <div class="mapwrap">
     <svg id="map" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet"></svg>
+    <div class="north" aria-hidden="true">N<svg viewBox="0 0 24 36"><path d="M12 2L2 33 12 26 22 33Z" fill="#fff9eb" stroke="currentColor"/><path d="M12 2L2 33 12 26Z" fill="currentColor"/></svg></div>
+    <div id="scale" class="scale"></div><div id="status" role="status"></div>
     <div class="regions" id="regions"></div>
-    <div class="zoom"><button id="zIn" aria-label="放大">+</button><button id="zOut" aria-label="缩小">−</button></div>
+    <div class="zoom"><button id="zIn" aria-label="放大">+</button><button id="zOut" aria-label="缩小">−</button><button id="resetMap" aria-label="回到全港" title="回到全港">⤢</button></div>
     <div class="legend"><span><i style="background:var(--easy)"></i>轻松</span><span><i style="background:var(--mid)"></i>中等</span><span><i style="background:var(--hard)"></i>虐</span><span><i style="background:var(--lit);border-radius:3px;width:14px"></i>爬过的地方</span></div>
   </div>
+  </div>
   <aside id="side">
+    <nav class="jump" aria-label="行山快捷导航"><button data-jump="list">山峰列表</button><button data-jump="map">看地图</button><button data-jump="routeStart">走路线</button><button data-jump="field">天气日落</button></nav>
     <div class="card" id="card"></div>
     <div class="list" id="list"></div>
     <div class="foot">用时和交通是估算，从西九龙高铁站起算；班次、船期出发前再查一次。</div>
@@ -217,7 +243,8 @@ var store={done:{},wish:{}};
 try{var raw=localStorage.getItem("hkhike.v1");if(raw)store=JSON.parse(raw);}catch(e){}
 function save(){try{localStorage.setItem("hkhike.v1",JSON.stringify(store));}catch(e){}}
 
-var state={diff:{},time:{},skip:false,wishOnly:false,sel:null,ri:0,region:"全港"};
+/*FIELD*/
+var state={sun:false,diff:{},time:{},skip:false,wishOnly:false,sel:null,ri:0,region:"全港"};
 var svg=document.getElementById("map");
 var AR=GEO.W/GEO.H,FULL=[0,0,GEO.W,GEO.H],vb=FULL.slice();
 svg.setAttribute("viewBox",vb.join(" "));
@@ -231,22 +258,82 @@ el("path",{d:GEO.path,fill:"none",stroke:"var(--coast)","stroke-width":.8,"vecto
 [["深 圳",114.06,22.56],["新 界",114.12,22.46],["九 龙",114.172,22.322],["香 港 岛",114.185,22.262],["大 屿 山",113.94,22.262],["西 贡",114.31,22.40]].forEach(function(p){
   var q=px({lng:p[1],lat:p[2]});var t=el("text",{x:q[0],y:q[1],"class":"place","text-anchor":"middle"},svg);t.textContent=p[0];
 });
+var ray=el('g',{'pointer-events':'none',display:'none'},svg);
+el('path',{d:'M0 -14V-55',stroke:'#ae4a13','stroke-width':2,'stroke-dasharray':'4 3'},ray);
+el('circle',{cy:-62,r:7,fill:'#f99320',stroke:'#fff','stroke-width':2},ray);
+function alignSun(s){
+  var h=BYID[state.sel];
+  ray.setAttribute('display',h?'inline':'none');
+  if(h)ray.setAttribute('transform','translate('+h._p.join(' ')+') scale('+s+') rotate('+ray.dataset.bearing+')');
+}
 var gM=el("g",{},svg),marks={};
 HIKES.forEach(function(h){
   var p=px(h);h._p=p;
   var g=el("g",{"class":"mk","data-id":h.id,transform:"translate("+p[0].toFixed(1)+","+p[1].toFixed(1)+")"},gM);
   var inner=el("g",{"class":"sc"},g);
   el("circle",{"class":"ring",r:12},inner);
-  el("circle",{"class":"pin",r:6.5,fill:DIFF[h.routes[0].difficulty].c,stroke:"#fff"},inner);
+  el("circle",{"class":"pin",r:8,fill:DIFF[h.routes[0].difficulty].c,stroke:"#fff"},inner);
+  el('path',{d:'M-4 3L0 -4 4 3Z',fill:'#fff'},inner);
   var t=el("text",{x:11,y:4},inner);t.textContent=h.name_zh;
   marks[h.id]=g;
   glows[h.id]=el("circle",{cx:p[0].toFixed(1),cy:p[1].toFixed(1),r:46,fill:"url(#glow)",opacity:0,style:"transition:opacity .6s"},gLit);
 });
 
+/* 定位只保留在当前页面，不写入打卡记录。 */
+var locate=document.getElementById('locate'),notice=document.getElementById('status');
+var position=null,watchId=null,expiry,session=0;
+var userDot=el('g',{display:'none','pointer-events':'none'},svg);
+el('circle',{r:14,fill:'#1769bd',opacity:.22},userDot);
+el('circle',{r:6,fill:'#1769bd',stroke:'white','stroke-width':2},userDot);
+function distanceText(h){
+  if(!position)return '';
+  var rad=Math.PI/180;
+  var a=Math.sin((h.lat-position.lat)*rad/2)**2+Math.cos(position.lat*rad)*Math.cos(h.lat*rad)*Math.sin((h.lng-position.lng)*rad/2)**2;
+  var km=12742*Math.asin(Math.sqrt(Math.min(1,a)));
+  return '直线约 '+(km<1?Math.round(km*100)*10+' m':km.toFixed(1)+' km');
+}
+function distanceTag(h){return '<span class="live" data-peak="'+h.id+'">'+distanceText(h)+'</span>';}
+function updateDistances(point,message){
+  position=point;notice.textContent=message;
+  userDot.setAttribute('display',point?'inline':'none');
+  if(point)userDot.setAttribute('transform','translate('+px(point).join(' ')+') scale('+unit()+')');
+  document.querySelectorAll('[data-peak]').forEach(function(node){node.textContent=distanceText(BYID[node.dataset.peak]);});
+}
+function stopLocation(message){
+  session++;clearTimeout(expiry);
+  if(watchId!==null)navigator.geolocation.clearWatch(watchId);
+  watchId=null;locate.textContent='◎ 实时距离';locate.setAttribute('aria-pressed','false');
+  updateDistances(null,message);
+}
+locate.addEventListener('click',function(){
+  if(watchId!==null)return stopLocation('');
+  if(!window.isSecureContext||!navigator.geolocation)return stopLocation('请用支持定位的浏览器，在 HTTPS 或 localhost 打开。');
+  var current=++session;
+  locate.textContent='◎ 关闭定位';locate.setAttribute('aria-pressed','true');
+  notice.textContent='正在定位，计算到山峰标记的直线距离…';
+  watchId=navigator.geolocation.watchPosition(function(fix){
+    if(current!==session)return;
+    var c=fix.coords;
+    updateDistances({lat:c.latitude,lng:c.longitude},'到山峰标记的直线距离 · 定位精度约 '+Math.round(c.accuracy)+' m');
+    clearTimeout(expiry);
+    expiry=setTimeout(function(){updateDistances(null,'位置已过期，等待更新…');},60000);
+  },function(err){
+    if(current!==session)return;
+    if(err.code===1)return stopLocation('请允许浏览器访问位置，再点实时距离。');
+    updateDistances(null,'暂时无法定位，等待更新或关闭后重试。');
+  },{enableHighAccuracy:true,maximumAge:5000,timeout:20000});
+});
+window.addEventListener('pagehide',function(){stopLocation('');});
+
 /* ---------- 地图：拖动、缩放 ---------- */
 function unit(){var box=svg.getBoundingClientRect();return Math.max(vb[2]/Math.max(box.width,1),vb[3]/Math.max(box.height,1));} /* 1 屏幕像素 = 多少地图单位 */
 function rescale(){
   var s=Math.max(unit(),0.0001);
+  alignSun(s);
+  var kmPerPixel=111.195*s/GEO.S,scale=document.getElementById('scale');
+  var km=[.2,.5,1,2,5,10,20,50].filter(function(k){return k/kmPerPixel<=90;}).pop()||.2;
+  scale.style.width=km/kmPerPixel+'px';scale.textContent=km+' km';
+  if(position)userDot.setAttribute('transform','translate('+px(position).join(' ')+') scale('+s+')');
   var list=gM.querySelectorAll(".sc");for(var i=0;i<list.length;i++)list[i].setAttribute("transform","scale("+s.toFixed(4)+")");
   var pl=svg.querySelectorAll(".place");for(var j=0;j<pl.length;j++)pl[j].style.fontSize=(13*s).toFixed(2)+"px";
   svg.classList.toggle("labels",vb[2]/GEO.W<0.62);
@@ -291,7 +378,7 @@ svg.addEventListener("pointerdown",function(e){
   ptrs[e.pointerId]={x:e.clientX,y:e.clientY};stopAnim();
   var ids=Object.keys(ptrs);
   if(ids.length===1){dragStart={x:e.clientX,y:e.clientY,vb:vb.slice(),u:unit()};moved=false;}
-  else if(ids.length===2){var a=ptrs[ids[0]],b=ptrs[ids[1]];pinch={d:Math.hypot(a.x-b.x,a.y-b.y),w:vb[2]};dragStart=null;moved=true;}
+  else if(ids.length===2){var a=ptrs[ids[0]],b=ptrs[ids[1]];pinch={d:Math.hypot(a.x-b.x,a.y-b.y),w:vb[2],anchor:toSvg((a.x+b.x)/2,(a.y+b.y)/2)};dragStart=null;moved=true;}
 });
 svg.addEventListener("pointermove",function(e){
   if(!ptrs[e.pointerId])return;ptrs[e.pointerId]={x:e.clientX,y:e.clientY};
@@ -303,7 +390,11 @@ svg.addEventListener("pointermove",function(e){
     setVB([dragStart.vb[0]-dx*dragStart.u,dragStart.vb[1]-dy*dragStart.u,dragStart.vb[2],dragStart.vb[3]]);
   }else if(ids.length===2&&pinch){
     var a=ptrs[ids[0]],b=ptrs[ids[1]],d=Math.hypot(a.x-b.x,a.y-b.y);
-    if(d>0){var want=pinch.w*pinch.d/d;zoomAt((a.x+b.x)/2,(a.y+b.y)/2,want/vb[2],false);}
+    if(d>0){
+      var w=Math.min(GEO.W,Math.max(GEO.W/12,pinch.w*pinch.d/d)),m=mid(),u=unit()*w/vb[2];
+      var x=pinch.anchor.x-((a.x+b.x)/2-m[0])*u,y=pinch.anchor.y-((a.y+b.y)/2-m[1])*u;
+      setVB([x-w/2,y-w/AR/2,w,w/AR]);
+    }
   }
 });
 function ptrEnd(e){delete ptrs[e.pointerId];svg.classList.remove("drag");if(Object.keys(ptrs).length<2)pinch=null;if(!Object.keys(ptrs).length)dragStart=null;}
@@ -312,9 +403,9 @@ svg.addEventListener("wheel",function(e){e.preventDefault();zoomAt(e.clientX,e.c
 /* 点地图：选离手指最近的那个点（点挤在一起时不会点错） */
 svg.addEventListener("click",function(e){
   if(moved){moved=false;return;}
-  var q=toSvg(e.clientX,e.clientY),lim=26*unit(),best=null,bd=1e9,bestAny=null,bdAny=1e9;
-  HIKES.forEach(function(h){var d=Math.hypot(h._p[0]-q.x,h._p[1]-q.y);if(d<bdAny){bdAny=d;bestAny=h;}if(match(h)&&d<bd){bd=d;best=h;}});
-  if(best&&bd<=lim)select(best.id,{scroll:true});else if(bestAny&&bdAny<=lim*0.6)select(bestAny.id,{scroll:true});
+  var q=toSvg(e.clientX,e.clientY),lim=26*unit(),best=null,bd=1e9;
+  HIKES.forEach(function(h){var d=Math.hypot(h._p[0]-q.x,h._p[1]-q.y);if(match(h)&&d<bd){bd=d;best=h;}});
+  if(best&&bd<=lim)select(best.id,{scroll:true,fly:true});
 });
 function mid(){var b=svg.getBoundingClientRect();return [b.left+b.width/2,b.top+b.height/2];}
 document.getElementById("zIn").addEventListener("click",function(){var m=mid();zoomAt(m[0],m[1],0.62,true);});
@@ -323,15 +414,28 @@ document.getElementById("zOut").addEventListener("click",function(){var m=mid();
 /* ---------- 筛选 ---------- */
 function chip(parent,label,on,fn,dot){var b=document.createElement("button");b.className="chip";b.setAttribute("aria-pressed",on?"true":"false");
   b.innerHTML=(dot?'<span class="dot" style="background:'+dot+'"></span>':"")+esc(label);b.addEventListener("click",function(){fn(b);});parent.appendChild(b);return b;}
-function toggleSet(set,key,b){if(set[key])delete set[key];else set[key]=1;b.setAttribute("aria-pressed",set[key]?"true":"false");refresh();if(state.sel)renderCard();}
+function applyFilters(){
+  var h=BYID[state.sel];
+  if(h&&!match(h)){clearSel();return;}
+  if(h&&!routeOk(h.routes[state.ri]))state.ri=okRoutes(h)[0];
+  refresh();if(h)renderCard();
+}
+function toggleSet(set,key,b){if(set[key])delete set[key];else set[key]=1;b.setAttribute("aria-pressed",set[key]?"true":"false");applyFilters();}
 [1,2,3].forEach(function(d){chip(document.getElementById("fDiff"),DIFF[d].n,false,function(b){toggleSet(state.diff,d,b);},DIFF[d].c);});
 ["a","b","c"].forEach(function(k){var b=chip(document.getElementById("fTime"),TIME[k],false,function(b){toggleSet(state.time,k,b);});b.title=TIMEHINT[k];});
-document.getElementById("fSkip").addEventListener("click",function(){state.skip=!state.skip;this.setAttribute("aria-pressed",state.skip?"true":"false");refresh();});
-document.getElementById("fWish").addEventListener("click",function(){state.wishOnly=!state.wishOnly;this.setAttribute("aria-pressed",state.wishOnly?"true":"false");refresh();});
+document.getElementById("fSkip").addEventListener("click",function(){state.skip=!state.skip;this.setAttribute("aria-pressed",state.skip?"true":"false");applyFilters();});
+document.getElementById("fWish").addEventListener("click",function(){state.wishOnly=!state.wishOnly;this.setAttribute("aria-pressed",state.wishOnly?"true":"false");applyFilters();});
 var regionBtns={};
 REGIONS.forEach(function(r){regionBtns[r]=chip(document.getElementById("regions"),r,r==="全港",function(){setRegion(r);});});
-function setRegion(r){state.region=r;REGIONS.forEach(function(x){regionBtns[x].setAttribute("aria-pressed",x===r?"true":"false");});zoomTo(regionBox(r));refresh();}
+function setRegion(r){if(state.sel)clearSel();state.region=r;REGIONS.forEach(function(x){regionBtns[x].setAttribute("aria-pressed",x===r?"true":"false");});zoomTo(regionBox(r));refresh();}
 
+document.getElementById('resetMap').onclick=function(){setRegion('全港');};
+var sunFilter=document.getElementById('sunFilter');
+function filterSun(on){
+  state.sun=on;sunFilter.setAttribute('aria-pressed',String(on));svg.classList.toggle('sunmode',on);
+  setRegion(state.region);
+}
+sunFilter.onclick=function(){filterSun(!state.sun);};
 function any(o){for(var k in o)return true;return false;}
 function routeOk(r){ /* 这条路线符不符合难度、用时 */
   if(any(state.diff)&&!state.diff[r.difficulty])return false;
@@ -339,11 +443,15 @@ function routeOk(r){ /* 这条路线符不符合难度、用时 */
   return true;
 }
 function okRoutes(h){var o=[];h.routes.forEach(function(r,i){if(routeOk(r))o.push(i);});return o;}
-function match(h){if(state.wishOnly&&!store.wish[h.id])return false;return okRoutes(h).length>0;}
-function pool(){return HIKES.filter(function(h){return match(h)&&(state.region==="全港"||h.region===state.region)&&!(state.skip&&store.done[h.id]);});}
+function match(h){
+  return (!state.sun||!!spots[h.id])&&(!state.wishOnly||store.wish[h.id])&&
+    (state.region==='全港'||h.region===state.region)&&!(state.skip&&store.done[h.id])&&okRoutes(h).length>0;
+}
+function pool(){return HIKES.filter(match);}
 
 function refresh(){
   var p=pool();
+  sunFilter.textContent='☀ 日落点 · '+p.filter(function(h){return spots[h.id];}).length;
   HIKES.forEach(function(h){var g=marks[h.id],ok=okRoutes(h),r=h.routes[ok.length?ok[0]:0];g.classList.toggle("dim",!match(h));g.classList.toggle("done",!!store.done[h.id]);glows[h.id].setAttribute("opacity",store.done[h.id]?1:0);g.classList.toggle("sel",state.sel===h.id);
     var pin=g.querySelector(".pin");pin.setAttribute("fill",DIFF[r.difficulty].c);pin.setAttribute("stroke","#fff");});
   var d=document.getElementById("dice");d.disabled=p.length===0;
@@ -362,12 +470,15 @@ function renderList(){
   var box=document.getElementById("list"),html="",n=0,nd=HIKES.filter(function(h){return store.done[h.id];}).length;
   REGIONS.slice(1).forEach(function(r){
     var hs=HIKES.filter(function(h){return h.region===r&&match(h);});if(!hs.length)return;
-    html+='<div class="rg">'+r+'</div>';
+    html+='<div class="rg"><code>NO. 0'+REGIONS.indexOf(r)+'</code>'+r+'</div>';
     hs.forEach(function(h){n++;var ok=okRoutes(h),r0=h.routes[ok[0]];
       html+='<button class="li'+(store.done[h.id]?" done":"")+'" data-id="'+h.id+'">'+(h.thumb?'<img loading="lazy" src="'+esc(h.thumb)+'" alt="">':"")
-        +'<span class="tx"><b><i style="background:'+DIFF[r0.difficulty].c+'"></i>'+esc(h.name_zh)+(store.done[h.id]?'<span class="ck">✓</span>':"")+(store.wish[h.id]?" ★":"")+'</b><p>'+esc(h.hook||"")+'</p></span><em>'+span(h,ok)+(h.routes.length>1?'<br>'+h.routes.length+' 条路线':"")+'</em></button>';});
+        +'<span class="tx"><b><i style="background:'+DIFF[r0.difficulty].c+'"></i>'+esc(h.name_zh)+(store.done[h.id]?'<span class="ck">✓</span>':"")+(store.wish[h.id]?" ★":"")+'</b><p>'+esc(h.hook||"")+'</p>'+(spots[h.id]?'<span class="sunspot">☀ '+(state.sun?esc(spots[h.id][0]):'可看日落')+'</span>':'')+'</span><em>'+distanceTag(h)+span(h,ok)+(h.routes.length>1?'<br>'+h.routes.length+' 条路线':"")+'</em></button>';});
   });
-  box.innerHTML='<div class="intro">'+(n===HIKES.length?"不想选就摇一座，或者从下面挑。":"符合条件的 "+n+" 座：")+(nd?' <span style="white-space:nowrap">已经爬过 '+nd+" / "+HIKES.length+" 座，地图上亮起来的就是。</span>":"")+'</div>'+(html||'<div class="nostory" style="padding:16px 4px">这个条件下没有路线，放宽一点试试。</div>');
+  var cover=BYID['dragons-back'].photos[0];
+  var heading='<div class="cover"><small>FIELD GUIDE &nbsp; / &nbsp; '+HIKES.length+' PEAKS</small><strong>香港行山地图</strong><a target="_blank" rel="noopener" href="'+esc(cover.page)+'">龙脊 · '+esc(cover.credit)+'</a></div>';
+  if(state.sun)heading='<div class="sunIntro">日落观景点 · '+n+' 处</div>';
+  box.innerHTML=heading+'<div class="intro">'+(n===HIKES.length?"不想选就摇一座，或者从下面挑。":"符合条件的 "+n+" 座：")+(nd?' <span style="white-space:nowrap">已经爬过 '+nd+" / "+HIKES.length+" 座，地图上亮起来的就是。</span>":"")+'</div>'+(html||'<div class="nostory" style="padding:16px 4px">这个条件下没有路线，放宽一点试试。</div>');
 }
 document.getElementById("list").addEventListener("click",function(e){var b=e.target.closest(".li");if(b)select(b.getAttribute("data-id"),{scroll:true,fly:true});});
 
@@ -397,7 +508,7 @@ function routeBox(h,r){
    +'<span class="badge" style="background:'+DIFF[r.difficulty].c+'">'+DIFF[r.difficulty].n+'</span><span class="region">'+TIME[tb(r)]+'</span>'
    +'<div class="why">'+esc(r.difficulty_why||"")+'</div>'
    +'<div class="stats">'+st.map(function(x){return "<div><b>"+x[1]+"</b><span>"+x[0]+"</span></div>";}).join("")+'</div>'
-   +'<div class="row"><span>怎么走</span><span>'+esc(r.route||"")+'</span></div>'
+   +'<div class="row"><span>怎么走</span><ol class="steps">'+(r.route||'').split('→').map(function(stop){return '<li>'+esc(stop.trim())+'</li>';}).join('')+'</ol></div>'
    +'<div class="row"><span>怎么去</span><span>'+esc(r.transit||"")+(r.transit_min?' <em>到起点约 '+fmtMin(r.transit_min)+'</em>':"")+'</span></div>'
    +(r.back?'<div class="row"><span>怎么回</span><span>'+esc(r.back)+'</span></div>':"")
    +(r.heads_up?'<div class="warn">'+esc(r.heads_up)+'</div>':"")+'</div>';
@@ -406,15 +517,15 @@ function renderCard(){
   var c=document.getElementById("card"),side=document.getElementById("side");
   var h=BYID[state.sel];
   side.classList.toggle("detail",!!h);
-  if(!h){c.innerHTML="";c.removeAttribute("data-id");return;}
+  if(!h){paintField();c.innerHTML="";c.removeAttribute("data-id");return;}
   if(state.ri>=h.routes.length)state.ri=0;
   var r=h.routes[state.ri];
   var s=gallery(h)+'<button class="back" id="bBack">‹ 全部山</button><div class="region">'+esc(h.region)+(h.views&&h.views.length?" · 看"+h.views.join("、"):"")+'</div><h2>'+esc(h.name_zh)+'</h2><div class="en">'+esc(h.name_en||"")+'</div>'
-   +'<p class="hook">'+esc(h.hook||"")+'</p>'
+   +distanceTag(h)+'<p class="hook">'+esc(h.hook||"")+'</p>'
    +'<div class="acts" style="margin-top:0"><button class="chip" id="bDone" aria-pressed="'+(store.done[h.id]?"true":"false")+'">'+(store.done[h.id]?"✓ 爬过了":"爬过了")+'</button>'
    +'<button class="chip" id="bWish" aria-pressed="'+(store.wish[h.id]?"true":"false")+'">'+(store.wish[h.id]?"★ 想爬":"☆ 想爬")+'</button>'
    +'<a class="chip" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query='+h.lat+','+h.lng+'">在地图里打开</a></div>';
-  s+='<h3>'+(h.routes.length>1?"怎么走 · "+h.routes.length+" 条路线":"怎么走")+'</h3>';
+  s+=fieldPanel(h)+'<h3 id="routeStart">'+(h.routes.length>1?"怎么走 · "+h.routes.length+" 条路线":"怎么走")+'</h3>';
   if(h.routes.length>1){s+='<div class="routes">'+h.routes.map(function(x,i){
     return '<button class="rt'+(routeOk(x)?"":" off")+'" data-i="'+i+'" aria-pressed="'+(i===state.ri?"true":"false")+'"><b>'+esc(x.name||("路线 "+(i+1)))+'</b><span><i style="background:'+DIFF[x.difficulty].c+'"></i>'+DIFF[x.difficulty].n+" · "+fmtH(x.hours)+'</span></button>';}).join("")+'</div>';}
   s+=routeBox(h,r)+'<h3>这座山的故事</h3>';
@@ -425,23 +536,44 @@ function renderCard(){
   s+='<div style="height:26px"></div>';
   var old=c.querySelector(".track"),keep=old?old.scrollLeft:0,same=c.getAttribute("data-id")===h.id;
   c.innerHTML=s;c.setAttribute("data-id",h.id);
+  paintField();
+  document.getElementById('retryWeather').onclick=function(){paintField(true);};
+  var find=c.querySelector('.findSun');if(find)find.onclick=function(){state.region='全港';filterSun(true);};
   wireGallery(h);if(same&&keep){var tr=c.querySelector(".track");if(tr)tr.scrollLeft=keep;}
   document.getElementById("bBack").addEventListener("click",function(){clearSel();});
   document.getElementById("bDone").addEventListener("click",function(){if(store.done[h.id])delete store.done[h.id];else store.done[h.id]=Date.now();save();renderCard();refresh();});
   document.getElementById("bWish").addEventListener("click",function(){if(store.wish[h.id])delete store.wish[h.id];else store.wish[h.id]=1;save();renderCard();refresh();});
   var rts=c.querySelectorAll(".rt");for(var i=0;i<rts.length;i++)rts[i].addEventListener("click",function(){state.ri=+this.getAttribute("data-i");renderCard();});
 }
+function navOffset(){document.documentElement.style.setProperty('--nav-height',(document.querySelector('header').offsetHeight+8)+'px');}
+navOffset();window.addEventListener('resize',navOffset);
+function expandFilters(on){
+  var b=document.getElementById('expandFilters');
+  b.setAttribute('aria-expanded',String(on));b.textContent=on?'收起⌃':'更多筛选⌄';
+  b.parentElement.classList.toggle('expanded',on);navOffset();
+}
+document.getElementById('expandFilters').onclick=function(){expandFilters(this.getAttribute('aria-expanded')!=='true');};
+document.querySelector('.jump').onclick=function(e){
+  var target=e.target.dataset.jump;if(!target)return;
+  if(target==='map'){flyTo(BYID[state.sel]);window.scrollTo({top:0,behavior:'smooth'});return;}
+  if(target==='list')clearSel(false,true);
+  document.getElementById(target).scrollIntoView({behavior:'smooth',block:'start'});
+};
 function select(id,o){
   o=o||{};var h=BYID[id];if(!h)return;
-  if(state.sel!==id){var ok=okRoutes(h);state.ri=ok.length?ok[0]:0;}
+  expandFilters(false);
+  if(state.sel!==id){var ok=okRoutes(h);state.ri=ok.length?ok[0]:0;
+    if(state.sun&&id==='mount-davis'&&ok.includes(1))state.ri=1;
+  }
   state.sel=id;gM.appendChild(marks[id]);renderCard();refresh();
   if(o.fly)flyTo(h);
   if(!o.fromHash){try{if(location.hash.slice(1)!==id)history.pushState(null,"","#"+id);}catch(e){}}
   if(o.scroll){if(isPhone())document.getElementById("card").scrollIntoView({behavior:"smooth",block:"start"});else document.getElementById("side").scrollTop=0;}
 }
-function clearSel(viaHash){
+function clearSel(viaHash,stay){
   state.sel=null;renderCard();refresh();
   if(!viaHash){try{history.pushState(null,"",location.pathname+location.search);}catch(e){}}
+  if(stay)return;
   if(isPhone())window.scrollTo({top:0,behavior:"smooth"});else document.getElementById("side").scrollTop=0;
 }
 function fromHash(){var id=decodeURIComponent(location.hash.slice(1));if(BYID[id]){if(id!==state.sel)select(id,{fromHash:true,fly:true});}else if(state.sel)clearSel(true);}

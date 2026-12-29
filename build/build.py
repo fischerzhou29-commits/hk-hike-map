@@ -121,6 +121,7 @@ def simp(x):
 
 from photos import PHOTOS  # 每座山选哪几张候选图、标题和说明
 from hooks import HOOKS
+from stories import STORIES
 try:
     from routes_ov import ROUTE_OV  # 路线的取舍和改写
 except ImportError:
@@ -152,7 +153,8 @@ def main():
                 text = s['text']
                 for a, c in TEXT_FIX:
                     text = text.replace(a, c)
-                stories.append(dict(type=s['type'], title=s['title'], text=text.strip(),
+                title, text = STORIES.get(h['id'], {}).get(i, (s['title'], text.strip()))
+                stories.append(dict(type=s['type'], title=title, text=text,
                                     sources=[u for u in s.get('sources', []) if u.startswith('http')][:2],
                                     confidence=s.get('confidence', '')))
             out = dict(id=h['id'], name_zh=ov.pop('short'), name_full=h['name_zh'], name_en=h.get('name_en'),
@@ -214,7 +216,8 @@ def main():
     geo = open(os.path.join(HERE, 'geo.js'), encoding='utf-8').read()
     data = 'const HIKES=' + json.dumps(hikes, ensure_ascii=False).replace('</', '<\\/') + ';'
     tpl = open(os.path.join(HERE, 'template.html'), encoding='utf-8').read()
-    html = tpl.replace('/*GEO*/', geo).replace('/*DATA*/', data)
+    field = open(os.path.join(HERE, 'field.js'), encoding='utf-8').read()
+    html = tpl.replace('/*FIELD*/', field).replace('/*GEO*/', geo).replace('/*DATA*/', data)
     open(os.path.join(ROOT, 'index.html'), 'w', encoding='utf-8').write(html)
     json.dump(hikes, open(os.path.join(ROOT, 'hikes.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     n = sum(len(h['stories']) for h in hikes)
